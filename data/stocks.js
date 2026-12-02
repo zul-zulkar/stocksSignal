@@ -258,7 +258,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Public reporting"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 0.78, payoutRatio: 37.3, marketCapB: 1010 },
+    fundamentals: { dividendYield: 0.78, payoutRatio: 37.3, marketCapB: 1008 },
     signals: { technical: 38, momentum: 36, sentiment: 72, news: 0, policy: 5, profile: 40, valuation: -58 }
   },
   {
@@ -1104,7 +1104,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.41, payoutRatio: 32.5, marketCapB: 151 },
+    fundamentals: { dividendYield: 1.41, payoutRatio: 32.8, marketCapB: 151 },
     signals: { technical: -40, momentum: -38, sentiment: 65, news: 0, policy: 0, profile: 40, valuation: -11 }
   },
   {
@@ -1754,7 +1754,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 3.85, payoutRatio: 58.0, marketCapB: 102 },
-    signals: { technical: 43, momentum: 22, sentiment: 23, news: 0, policy: 0, profile: 60, valuation: 22 }
+    signals: { technical: 43, momentum: 22, sentiment: 23, news: 0, policy: 0, profile: 60, valuation: 26 }
   },
   {
     ticker: "CDNS", name: "Cadence Design Systems, Inc.", sector: "Technology",
@@ -4097,7 +4097,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 1.16, payoutRatio: 29.3, marketCapB: 35 },
-    signals: { technical: 39, momentum: 4, sentiment: 36, news: 0, policy: 0, profile: 35, valuation: 13 }
+    signals: { technical: 39, momentum: 4, sentiment: 36, news: 0, policy: 0, profile: 35, valuation: 15 }
   },
   {
     ticker: "NMR", name: "Nomura Holdings, Inc.", sector: "Financial Services",
@@ -4658,7 +4658,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0, payoutRatio: 0, marketCapB: 7 },
-    signals: { technical: -47, momentum: -100, sentiment: 58, news: 0, policy: 0, profile: -25, valuation: -26 }
+    signals: { technical: -47, momentum: -100, sentiment: 58, news: 0, policy: 0, profile: -25, valuation: -8 }
   },
   {
     ticker: "BEN", name: "Franklin Resources, Inc.", sector: "Financial Services",
