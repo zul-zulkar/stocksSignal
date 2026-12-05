@@ -612,7 +612,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 5.3, payoutRatio: 64.1, marketCapB: 48 },
-    signals: { technical: -44, momentum: -62, sentiment: 36, news: 0, policy: 0, profile: -20, valuation: 40 }
+    signals: { technical: -44, momentum: -62, sentiment: 38, news: 0, policy: 0, profile: -20, valuation: 40 }
   },
   {
     ticker: "GM", name: "General Motors", sector: "Consumer Cyclical",
@@ -1061,7 +1061,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 2.18, payoutRatio: 28.5, marketCapB: 173 },
-    signals: { technical: 47, momentum: -80, sentiment: 19, news: 0, policy: 0, profile: 60, valuation: 20 }
+    signals: { technical: 47, momentum: -80, sentiment: 19, news: 0, policy: 0, profile: 60, valuation: 19 }
   },
   {
     ticker: "AMGN", name: "Amgen Inc.", sector: "Healthcare",
@@ -2095,7 +2095,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0, payoutRatio: 0, marketCapB: 138 },
-    signals: { technical: 45, momentum: 100, sentiment: 56, news: 0, policy: 0, profile: -15, valuation: 0 }
+    signals: { technical: 45, momentum: 100, sentiment: 55, news: 0, policy: 0, profile: -15, valuation: 0 }
   },
   {
     ticker: "DASH", name: "DoorDash, Inc.", sector: "Consumer Cyclical",
@@ -2810,7 +2810,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0, payoutRatio: 0, marketCapB: 24 },
-    signals: { technical: -20, momentum: -100, sentiment: 56, news: 0, policy: 0, profile: -15, valuation: -47 }
+    signals: { technical: -20, momentum: -100, sentiment: 56, news: 0, policy: 0, profile: -15, valuation: -50 }
   },
   {
     ticker: "DDOG", name: "Datadog, Inc.", sector: "Technology",
@@ -4317,7 +4317,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0, payoutRatio: 0, marketCapB: 18 },
-    signals: { technical: -47, momentum: -84, sentiment: 34, news: 0, policy: 0, profile: -25, valuation: 0 }
+    signals: { technical: -47, momentum: -84, sentiment: 38, news: 0, policy: 0, profile: -25, valuation: 0 }
   },
   {
     ticker: "SNA", name: "Snap-on Incorporated", sector: "Industrials",
@@ -6484,7 +6484,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0, payoutRatio: 0, marketCapB: 2 },
-    signals: { technical: -48, momentum: -100, sentiment: 10, news: 0, policy: 0, profile: -45, valuation: 0 }
+    signals: { technical: -49, momentum: -100, sentiment: 10, news: 0, policy: 0, profile: -45, valuation: 0 }
   },
   {
     ticker: "EPR", name: "EPR Properties", sector: "Real Estate",
@@ -8024,7 +8024,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 3.42, payoutRatio: 22.3, marketCapB: 0 },
-    signals: { technical: -20, momentum: -100, sentiment: 84, news: 0, policy: 0, profile: -5, valuation: 45 }
+    signals: { technical: -20, momentum: -100, sentiment: 84, news: 0, policy: 0, profile: -5, valuation: 43 }
   },
   {
     ticker: "BYND", name: "Beyond Meat, Inc.", sector: "Consumer Defensive",
@@ -8244,7 +8244,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0, payoutRatio: 0, marketCapB: 0 },
-    signals: { technical: -29, momentum: -96, sentiment: 0, news: 0, policy: 0, profile: -60, valuation: 0 }
+    signals: { technical: -30, momentum: -98, sentiment: 0, news: 0, policy: 0, profile: -60, valuation: 0 }
   },
   {
     ticker: "ARQQ", name: "Arqit Quantum Inc.", sector: "Technology",
