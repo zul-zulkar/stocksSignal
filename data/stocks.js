@@ -2106,7 +2106,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0, payoutRatio: 0, marketCapB: 79 },
-    signals: { technical: -45, momentum: 60, sentiment: 78, news: 0, policy: 0, profile: 15, valuation: -13 }
+    signals: { technical: -45, momentum: 60, sentiment: 78, news: 0, policy: 0, profile: 15, valuation: -11 }
   },
   {
     ticker: "MNST", name: "Monster Beverage Corporation", sector: "Consumer Defensive",
