@@ -5977,7 +5977,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 4.21, payoutRatio: 119.1, marketCapB: 7 },
+    fundamentals: { dividendYield: 4.38, payoutRatio: 119.1, marketCapB: 7 },
     signals: { technical: -37, momentum: -7, sentiment: -15, news: 0, policy: 0, profile: 10, valuation: 24 }
   },
   {
