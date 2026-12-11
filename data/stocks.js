@@ -660,7 +660,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 5.62, payoutRatio: 222.3, marketCapB: 56 },
-    signals: { technical: -40, momentum: -4, sentiment: 24, news: 0, policy: 5, profile: 45, valuation: -50 }
+    signals: { technical: -40, momentum: -4, sentiment: 24, news: 0, policy: 5, profile: 45, valuation: -53 }
   },
 
   // ---------- ETF ----------
@@ -819,7 +819,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0.29, payoutRatio: 4.6, marketCapB: 183 },
-    signals: { technical: -45, momentum: -70, sentiment: 73, news: 0, policy: 0, profile: 50, valuation: -18 }
+    signals: { technical: -45, momentum: -70, sentiment: 73, news: 0, policy: 0, profile: 50, valuation: -19 }
   },
   {
     ticker: "AZN", name: "AstraZeneca PLC", sector: "Healthcare",
@@ -830,7 +830,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 1.74, payoutRatio: 45.4, marketCapB: 285 },
-    signals: { technical: -42, momentum: 26, sentiment: 66, news: 0, policy: 0, profile: 50, valuation: 10 }
+    signals: { technical: -42, momentum: 26, sentiment: 66, news: 0, policy: 0, profile: 50, valuation: 11 }
   },
   {
     ticker: "NVS", name: "Novartis AG", sector: "Healthcare",
@@ -885,7 +885,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 2.92, payoutRatio: 42.0, marketCapB: 249 },
-    signals: { technical: 43, momentum: -13, sentiment: 47, news: 0, policy: 0, profile: 60, valuation: 17 }
+    signals: { technical: 43, momentum: -13, sentiment: 47, news: 0, policy: 0, profile: 60, valuation: 20 }
   },
   {
     ticker: "SHEL", name: "Shell plc", sector: "Energy",
@@ -896,7 +896,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 3.19, payoutRatio: 26.2, marketCapB: 275 },
-    signals: { technical: 40, momentum: 64, sentiment: 40, news: 0, policy: 0, profile: 50, valuation: 34 }
+    signals: { technical: 40, momentum: 64, sentiment: 40, news: 0, policy: 0, profile: 50, valuation: 33 }
   },
   {
     ticker: "WFC", name: "Wells Fargo & Company", sector: "Financial Services",
@@ -995,7 +995,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 2.9, payoutRatio: 39.3, marketCapB: 171 },
-    signals: { technical: -41, momentum: -31, sentiment: 66, news: 0, policy: 0, profile: 35, valuation: 25 }
+    signals: { technical: -41, momentum: -31, sentiment: 66, news: 0, policy: 0, profile: 35, valuation: 26 }
   },
   {
     ticker: "TTE", name: "TotalEnergies SE", sector: "Energy",
@@ -1028,7 +1028,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 5.36, payoutRatio: 68.8, marketCapB: 188 },
-    signals: { technical: -46, momentum: -45, sentiment: 12, news: 0, policy: 0, profile: 50, valuation: 12 }
+    signals: { technical: -46, momentum: -45, sentiment: 12, news: 0, policy: 0, profile: 50, valuation: 15 }
   },
   {
     ticker: "SAP", name: "SAP SE", sector: "Technology",
@@ -1204,7 +1204,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 1.07, payoutRatio: 36.0, marketCapB: 171 },
-    signals: { technical: 36, momentum: 50, sentiment: 52, news: 0, policy: 0, profile: 35, valuation: -12 }
+    signals: { technical: 36, momentum: 50, sentiment: 52, news: 0, policy: 0, profile: 35, valuation: -11 }
   },
   {
     ticker: "ABT", name: "Abbott Laboratories", sector: "Healthcare",
@@ -1303,7 +1303,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0.17, payoutRatio: 15.0, marketCapB: 131 },
-    signals: { technical: 32, momentum: -100, sentiment: 78, news: 0, policy: 0, profile: 40, valuation: 10 }
+    signals: { technical: 32, momentum: -100, sentiment: 78, news: 0, policy: 0, profile: 40, valuation: 9 }
   },
   {
     ticker: "SCCO", name: "Southern Copper Corporation", sector: "Basic Materials",
@@ -1512,7 +1512,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0.97, payoutRatio: 11.9, marketCapB: 112 },
-    signals: { technical: 33, momentum: 41, sentiment: 66, news: 0, policy: 0, profile: 50, valuation: 26 }
+    signals: { technical: 33, momentum: 41, sentiment: 66, news: 0, policy: 0, profile: 50, valuation: 27 }
   },
   {
     ticker: "SONY", name: "Sony Group Corporation", sector: "Technology",
@@ -1556,7 +1556,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 4.63, payoutRatio: 120.6, marketCapB: 125 },
-    signals: { technical: 40, momentum: 77, sentiment: 60, news: 0, policy: 0, profile: 40, valuation: 44 }
+    signals: { technical: 40, momentum: 77, sentiment: 60, news: 0, policy: 0, profile: 40, valuation: 31 }
   },
   {
     ticker: "CEG", name: "Constellation Energy Corporation", sector: "Utilities",
@@ -2084,7 +2084,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 1.56, payoutRatio: 46.4, marketCapB: 84 },
-    signals: { technical: 41, momentum: 39, sentiment: 52, news: 0, policy: 0, profile: 35, valuation: 2 }
+    signals: { technical: 41, momentum: 39, sentiment: 52, news: 0, policy: 0, profile: 35, valuation: 3 }
   },
   {
     ticker: "NET", name: "Cloudflare, Inc.", sector: "Technology",
@@ -2216,7 +2216,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0.36, payoutRatio: 8.2, marketCapB: 107 },
-    signals: { technical: 34, momentum: 100, sentiment: 60, news: 0, policy: 0, profile: 50, valuation: 17 }
+    signals: { technical: 34, momentum: 100, sentiment: 60, news: 0, policy: 0, profile: 50, valuation: 16 }
   },
   {
     ticker: "ECL", name: "Ecolab Inc.", sector: "Basic Materials",
@@ -2282,7 +2282,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 3.72, payoutRatio: 72.8, marketCapB: 71 },
-    signals: { technical: 42, momentum: 18, sentiment: 48, news: 0, policy: 0, profile: 35, valuation: -4 }
+    signals: { technical: 42, momentum: 18, sentiment: 48, news: 0, policy: 0, profile: 35, valuation: -3 }
   },
   {
     ticker: "RCL", name: "Royal Caribbean Cruises Ltd.", sector: "Consumer Cyclical",
@@ -2359,7 +2359,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 8.48, payoutRatio: 527.0, marketCapB: 42 },
-    signals: { technical: -43, momentum: -100, sentiment: 38, news: 0, policy: 0, profile: 10, valuation: 42 }
+    signals: { technical: -43, momentum: -100, sentiment: 38, news: 0, policy: 0, profile: 10, valuation: 43 }
   },
   {
     ticker: "BKR", name: "Baker Hughes Company", sector: "Energy",
@@ -2546,7 +2546,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0, payoutRatio: 0, marketCapB: 50 },
-    signals: { technical: -41, momentum: 22, sentiment: 74, news: 0, policy: 0, profile: 25, valuation: 10 }
+    signals: { technical: -41, momentum: 22, sentiment: 74, news: 0, policy: 0, profile: 25, valuation: 9 }
   },
   {
     ticker: "FANG", name: "Diamondback Energy, Inc.", sector: "Energy",
@@ -2876,7 +2876,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 5.59, payoutRatio: 58.8, marketCapB: 39 },
-    signals: { technical: -49, momentum: -17, sentiment: 65, news: 0, policy: 0, profile: 45, valuation: 33 }
+    signals: { technical: -49, momentum: -17, sentiment: 65, news: 0, policy: 0, profile: 45, valuation: 34 }
   },
   {
     ticker: "GRMN", name: "Garmin Ltd.", sector: "Technology",
@@ -3030,7 +3030,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0, payoutRatio: 0, marketCapB: 45 },
-    signals: { technical: 33, momentum: 37, sentiment: 70, news: 0, policy: 0, profile: 10, valuation: 18 }
+    signals: { technical: 33, momentum: 37, sentiment: 70, news: 0, policy: 0, profile: 10, valuation: 19 }
   },
   {
     ticker: "DHI", name: "D.R. Horton, Inc.", sector: "Consumer Cyclical",
@@ -3041,7 +3041,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 1.4, payoutRatio: 17.8, marketCapB: 38 },
-    signals: { technical: -38, momentum: -6, sentiment: 9, news: 0, policy: 0, profile: 25, valuation: 19 }
+    signals: { technical: -38, momentum: -6, sentiment: 9, news: 0, policy: 0, profile: 25, valuation: 20 }
   },
   {
     ticker: "BDX", name: "Becton, Dickinson and Company", sector: "Healthcare",
@@ -3129,7 +3129,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 3.79, payoutRatio: 62.9, marketCapB: 36 },
-    signals: { technical: -45, momentum: -8, sentiment: 76, news: 0, policy: 0, profile: 20, valuation: 40 }
+    signals: { technical: -45, momentum: -8, sentiment: 76, news: 0, policy: 0, profile: 20, valuation: 41 }
   },
   {
     ticker: "TTWO", name: "Take-Two Interactive Software, Inc.", sector: "Communication Services",
@@ -3140,7 +3140,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0, payoutRatio: 0, marketCapB: 42 },
-    signals: { technical: -42, momentum: 39, sentiment: 90, news: 0, policy: 0, profile: -15, valuation: -5 }
+    signals: { technical: -42, momentum: 39, sentiment: 90, news: 0, policy: 0, profile: -15, valuation: -4 }
   },
   {
     ticker: "ALNY", name: "Alnylam Pharmaceuticals, Inc.", sector: "Healthcare",
@@ -3206,7 +3206,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 1.55, payoutRatio: 28.7, marketCapB: 58 },
-    signals: { technical: 33, momentum: -13, sentiment: 52, news: 0, policy: 0, profile: 25, valuation: 38 }
+    signals: { technical: 33, momentum: -13, sentiment: 52, news: 0, policy: 0, profile: 25, valuation: 37 }
   },
   {
     ticker: "IRM", name: "Iron Mountain Incorporated", sector: "Real Estate",
@@ -3404,7 +3404,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0, payoutRatio: 0, marketCapB: 27 },
-    signals: { technical: -46, momentum: -10, sentiment: 77, news: 0, policy: 0, profile: 25, valuation: 29 }
+    signals: { technical: -46, momentum: -10, sentiment: 77, news: 0, policy: 0, profile: 25, valuation: 27 }
   },
   {
     ticker: "PAYX", name: "Paychex, Inc.", sector: "Technology",
@@ -3987,7 +3987,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0, payoutRatio: 0, marketCapB: 27 },
-    signals: { technical: 38, momentum: 100, sentiment: 62, news: 0, policy: 0, profile: 15, valuation: 1 }
+    signals: { technical: 38, momentum: 100, sentiment: 62, news: 0, policy: 0, profile: 15, valuation: 0 }
   },
   {
     ticker: "ALB", name: "Albemarle Corporation", sector: "Basic Materials",
@@ -3998,7 +3998,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 2.1, payoutRatio: 39.2, marketCapB: 9 },
-    signals: { technical: -45, momentum: -100, sentiment: 59, news: 0, policy: 0, profile: 25, valuation: 28 }
+    signals: { technical: -45, momentum: -100, sentiment: 59, news: 0, policy: 0, profile: 25, valuation: 26 }
   },
   {
     ticker: "FSLR", name: "First Solar, Inc.", sector: "Technology",
@@ -4306,7 +4306,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 1.16, payoutRatio: 178.6, marketCapB: 23 },
-    signals: { technical: 34, momentum: 100, sentiment: 41, news: 0, policy: 0, profile: -5, valuation: 44 }
+    signals: { technical: 34, momentum: 100, sentiment: 41, news: 0, policy: 0, profile: -5, valuation: 43 }
   },
   {
     ticker: "RIVN", name: "Rivian Automotive, Inc.", sector: "Consumer Cyclical",
@@ -4339,7 +4339,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0.81, payoutRatio: 20.1, marketCapB: 26 },
-    signals: { technical: 42, momentum: 85, sentiment: 3, news: 0, policy: 0, profile: 15, valuation: -5 }
+    signals: { technical: 42, momentum: 85, sentiment: 3, news: 0, policy: 0, profile: 15, valuation: -2 }
   },
   {
     ticker: "PKG", name: "Packaging Corporation of America", sector: "Consumer Cyclical",
@@ -4405,7 +4405,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 1.76, payoutRatio: 35.1, marketCapB: 20 },
-    signals: { technical: 41, momentum: -15, sentiment: 27, news: 0, policy: 0, profile: 20, valuation: 32 }
+    signals: { technical: 41, momentum: -15, sentiment: 27, news: 0, policy: 0, profile: 20, valuation: 31 }
   },
   {
     ticker: "CF", name: "CF Industries Holdings, Inc.", sector: "Basic Materials",
@@ -4449,7 +4449,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0, payoutRatio: 0, marketCapB: 22 },
-    signals: { technical: 53, momentum: 9, sentiment: 12, news: 0, policy: 0, profile: 35, valuation: 2 }
+    signals: { technical: 53, momentum: 9, sentiment: 12, news: 0, policy: 0, profile: 35, valuation: 1 }
   },
   {
     ticker: "BEKE", name: "KE Holdings Inc.", sector: "Real Estate",
@@ -4504,7 +4504,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0, payoutRatio: 0, marketCapB: 24 },
-    signals: { technical: 37, momentum: 88, sentiment: 73, news: 0, policy: 0, profile: 15, valuation: -71 }
+    signals: { technical: 37, momentum: 88, sentiment: 73, news: 0, policy: 0, profile: 15, valuation: -69 }
   },
   {
     ticker: "LI", name: "Li Auto Inc.", sector: "Consumer Cyclical",
@@ -4515,7 +4515,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0, payoutRatio: 0, marketCapB: 10 },
-    signals: { technical: -44, momentum: -67, sentiment: 30, news: 0, policy: 0, profile: -25, valuation: -83 }
+    signals: { technical: -44, momentum: -67, sentiment: 30, news: 0, policy: 0, profile: -25, valuation: -22 }
   },
   {
     ticker: "VTRS", name: "Viatris Inc.", sector: "Healthcare",
@@ -4647,7 +4647,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0.92, payoutRatio: 24.2, marketCapB: 20 },
-    signals: { technical: 38, momentum: 77, sentiment: 34, news: 0, policy: 0, profile: 5, valuation: 25 }
+    signals: { technical: 38, momentum: 77, sentiment: 34, news: 0, policy: 0, profile: 5, valuation: 24 }
   },
   {
     ticker: "NIO", name: "NIO Inc.", sector: "Consumer Cyclical",
@@ -4845,7 +4845,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 2.33, payoutRatio: 29.8, marketCapB: 17 },
-    signals: { technical: -41, momentum: 56, sentiment: 52, news: 0, policy: 0, profile: 35, valuation: 28 }
+    signals: { technical: -41, momentum: 56, sentiment: 52, news: 0, policy: 0, profile: 35, valuation: 29 }
   },
   {
     ticker: "ARCC", name: "Ares Capital Corporation", sector: "Financial Services",
@@ -4900,7 +4900,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0, payoutRatio: 0, marketCapB: 34 },
-    signals: { technical: 49, momentum: 100, sentiment: 66, news: 0, policy: 0, profile: 25, valuation: -74 }
+    signals: { technical: 49, momentum: 100, sentiment: 66, news: 0, policy: 0, profile: 25, valuation: -72 }
   },
   {
     ticker: "ALLY", name: "Ally Financial Inc.", sector: "Financial Services",
@@ -5153,7 +5153,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 4.01, payoutRatio: 105.7, marketCapB: 13 },
-    signals: { technical: 39, momentum: 13, sentiment: 50, news: 0, policy: 0, profile: 35, valuation: -81 }
+    signals: { technical: 39, momentum: 13, sentiment: 50, news: 0, policy: 0, profile: 35, valuation: -72 }
   },
   {
     ticker: "GDDY", name: "GoDaddy Inc.", sector: "Technology",
@@ -5252,7 +5252,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 1.2, payoutRatio: 28.2, marketCapB: 9 },
-    signals: { technical: -43, momentum: -56, sentiment: 86, news: 0, policy: 0, profile: 15, valuation: 1 }
+    signals: { technical: -43, momentum: -56, sentiment: 86, news: 0, policy: 0, profile: 15, valuation: 0 }
   },
   {
     ticker: "AFG", name: "American Financial Group, Inc.", sector: "Financial Services",
@@ -5351,7 +5351,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0, payoutRatio: 186.8, marketCapB: 18 },
-    signals: { technical: 33, momentum: 23, sentiment: -2, news: 0, policy: 0, profile: 0, valuation: 29 }
+    signals: { technical: 33, momentum: 23, sentiment: -2, news: 0, policy: 0, profile: 0, valuation: 30 }
   },
   {
     ticker: "ZG", name: "Zillow Group, Inc.", sector: "Communication Services",
@@ -5505,7 +5505,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0, payoutRatio: 0, marketCapB: 15 },
-    signals: { technical: 40, momentum: 100, sentiment: 13, news: 0, policy: 0, profile: 15, valuation: 11 }
+    signals: { technical: 40, momentum: 100, sentiment: 13, news: 0, policy: 0, profile: 15, valuation: 12 }
   },
   {
     ticker: "CNM", name: "Core & Main, Inc.", sector: "Industrials",
@@ -5571,7 +5571,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0, payoutRatio: 0, marketCapB: 5 },
-    signals: { technical: -51, momentum: -85, sentiment: 81, news: 0, policy: 0, profile: 0, valuation: 29 }
+    signals: { technical: -51, momentum: -85, sentiment: 81, news: 0, policy: 0, profile: 0, valuation: 30 }
   },
   {
     ticker: "BAX", name: "Baxter International Inc.", sector: "Healthcare",
@@ -5758,7 +5758,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0, payoutRatio: 0, marketCapB: 8 },
-    signals: { technical: -49, momentum: -52, sentiment: 40, news: 0, policy: 0, profile: -25, valuation: 27 }
+    signals: { technical: -49, momentum: -52, sentiment: 40, news: 0, policy: 0, profile: -25, valuation: 28 }
   },
   {
     ticker: "NUVL", name: "Nuvalent, Inc.", sector: "Healthcare",
@@ -5867,8 +5867,8 @@ window.STOCK_UNIVERSE = [
       sources: ["Company HQ: Tel Aviv, Israel", "Who Profits", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 4.31, payoutRatio: 82.4, marketCapB: 6 },
-    signals: { technical: -41, momentum: -54, sentiment: 0, news: 0, policy: 0, profile: 10, valuation: 30 }
+    fundamentals: { dividendYield: 4.31, payoutRatio: 82.4, marketCapB: 0 },
+    signals: { technical: -41, momentum: -54, sentiment: 0, news: 0, policy: 0, profile: -10, valuation: 30 }
   },
   {
     ticker: "RIOT", name: "Riot Platforms, Inc.", sector: "Financial Services",
@@ -5934,7 +5934,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0, payoutRatio: 0, marketCapB: 4 },
-    signals: { technical: -54, momentum: -100, sentiment: 84, news: 0, policy: 0, profile: -25, valuation: -100 }
+    signals: { technical: -54, momentum: -100, sentiment: 84, news: 0, policy: 0, profile: -25, valuation: -84 }
   },
   {
     ticker: "HIMS", name: "Hims & Hers Health, Inc.", sector: "Healthcare",
@@ -6407,7 +6407,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 3.86, payoutRatio: 73.1, marketCapB: 3 },
-    signals: { technical: -47, momentum: -69, sentiment: 70, news: 0, policy: 0, profile: 10, valuation: 39 }
+    signals: { technical: -47, momentum: -69, sentiment: 70, news: 0, policy: 0, profile: 10, valuation: 40 }
   },
   {
     ticker: "CVLT", name: "Commvault Systems, Inc.", sector: "Technology",
@@ -6517,7 +6517,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0, payoutRatio: 0, marketCapB: 8 },
-    signals: { technical: 46, momentum: 100, sentiment: 29, news: 0, policy: 0, profile: -25, valuation: -92 }
+    signals: { technical: 46, momentum: 100, sentiment: 29, news: 0, policy: 0, profile: -25, valuation: -85 }
   },
   {
     ticker: "LBTYK", name: "Liberty Global Ltd.", sector: "Communication Services",
@@ -6913,7 +6913,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0, payoutRatio: 0, marketCapB: 5 },
-    signals: { technical: 35, momentum: 30, sentiment: 61, news: 0, policy: 0, profile: 25, valuation: 2 }
+    signals: { technical: 35, momentum: 30, sentiment: 61, news: 0, policy: 0, profile: 25, valuation: 1 }
   },
   {
     ticker: "WU", name: "The Western Union Company", sector: "Financial Services",
@@ -7012,7 +7012,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 6.06, payoutRatio: 100.9, marketCapB: 2 },
-    signals: { technical: -37, momentum: -47, sentiment: 84, news: 0, policy: 0, profile: 25, valuation: 27 }
+    signals: { technical: -37, momentum: -47, sentiment: 84, news: 0, policy: 0, profile: 25, valuation: 29 }
   },
   {
     ticker: "BRZE", name: "Braze, Inc.", sector: "Technology",
@@ -7397,7 +7397,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0, payoutRatio: 0, marketCapB: 2 },
-    signals: { technical: -56, momentum: -100, sentiment: 40, news: 0, policy: 0, profile: -45, valuation: 0 }
+    signals: { technical: -56, momentum: -100, sentiment: 34, news: 0, policy: 0, profile: -45, valuation: 0 }
   },
   {
     ticker: "FMC", name: "FMC Corporation", sector: "Basic Materials",
@@ -7529,7 +7529,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0, payoutRatio: 0, marketCapB: 2 },
-    signals: { technical: 37, momentum: 60, sentiment: 17, news: 0, policy: 0, profile: -60, valuation: 4 }
+    signals: { technical: 37, momentum: 60, sentiment: 17, news: 0, policy: 0, profile: -60, valuation: 6 }
   },
   {
     ticker: "GCT", name: "GigaCloud Technology Inc.", sector: "Technology",
@@ -8024,7 +8024,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 4.48, payoutRatio: 22.3, marketCapB: 0 },
-    signals: { technical: -49, momentum: -100, sentiment: 84, news: 0, policy: 0, profile: -5, valuation: 41 }
+    signals: { technical: -49, momentum: -100, sentiment: 84, news: 0, policy: 0, profile: -5, valuation: 38 }
   },
   {
     ticker: "BYND", name: "Beyond Meat, Inc.", sector: "Consumer Defensive",
@@ -8321,7 +8321,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0, payoutRatio: 0, marketCapB: 0 },
-    signals: { technical: -56, momentum: -100, sentiment: 0, news: 0, policy: 0, profile: -5, valuation: 0 }
+    signals: { technical: -56, momentum: -100, sentiment: 0, news: 0, policy: 0, profile: -45, valuation: 0 }
   },
   {
     ticker: "BYRN", name: "Byrna Technologies Inc.", sector: "Industrials",
