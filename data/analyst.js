@@ -7,7 +7,7 @@ window.STOCK_ANALYST = {
     "targetMean": 349.41,
     "targetHigh": 425.0,
     "targetLow": 250.0,
-    "price": 341.43,
+    "price": 338.65,
     "currency": "USD"
   },
   "MSFT": {
@@ -17,7 +17,7 @@ window.STOCK_ANALYST = {
     "targetMean": 636.55,
     "targetHigh": 870.0,
     "targetLow": 440.0,
-    "price": 441.6,
+    "price": 439.91,
     "currency": "USD"
   },
   "GOOGL": {
@@ -27,7 +27,7 @@ window.STOCK_ANALYST = {
     "targetMean": 392.16,
     "targetHigh": 500.0,
     "targetLow": 300.0,
-    "price": 271.98,
+    "price": 268.85,
     "currency": "USD"
   },
   "AMZN": {
@@ -37,7 +37,7 @@ window.STOCK_ANALYST = {
     "targetMean": 326.65,
     "targetHigh": 405.0,
     "targetLow": 230.0,
-    "price": 249.89,
+    "price": 252.39,
     "currency": "USD"
   },
   "META": {
@@ -47,17 +47,17 @@ window.STOCK_ANALYST = {
     "targetMean": 842.92,
     "targetHigh": 1050.0,
     "targetLow": 685.0,
-    "price": 649.34,
+    "price": 687.34,
     "currency": "USD"
   },
   "NVDA": {
     "rating": "buy",
     "ratingMean": 1.66,
-    "numAnalysts": 59,
-    "targetMean": 232.6,
+    "numAnalysts": 58,
+    "targetMean": 233.16,
     "targetHigh": 350.0,
-    "targetLow": 130.0,
-    "price": 125.57,
+    "targetLow": 135.0,
+    "price": 127.53,
     "currency": "USD"
   },
   "INTC": {
@@ -67,7 +67,7 @@ window.STOCK_ANALYST = {
     "targetMean": 88.71,
     "targetHigh": 160.0,
     "targetLow": 60.0,
-    "price": 53.28,
+    "price": 54.65,
     "currency": "USD"
   },
   "AMD": {
@@ -77,77 +77,77 @@ window.STOCK_ANALYST = {
     "targetMean": 646.19,
     "targetHigh": 1250.0,
     "targetLow": 500.0,
-    "price": 407.45,
+    "price": 420.28,
     "currency": "USD"
   },
   "ORCL": {
     "rating": "strong_buy",
     "ratingMean": 1.49,
     "numAnalysts": 41,
-    "targetMean": 226.03,
+    "targetMean": 224.33,
     "targetHigh": 400.0,
     "targetLow": 100.0,
-    "price": 96.76,
+    "price": 97.18,
     "currency": "USD"
   },
   "IBM": {
     "rating": "buy",
     "ratingMean": 2.27,
     "numAnalysts": 24,
-    "targetMean": 263.52,
-    "targetHigh": 325.0,
+    "targetMean": 272.48,
+    "targetHigh": 345.0,
     "targetLow": 174.0,
-    "price": 278.38,
+    "price": 275.3,
     "currency": "USD"
   },
   "CRM": {
     "rating": "buy",
     "ratingMean": 1.65,
     "numAnalysts": 52,
-    "targetMean": 252.34,
+    "targetMean": 250.41,
     "targetHigh": 475.0,
     "targetLow": 165.0,
-    "price": 169.42,
+    "price": 164.55,
     "currency": "USD"
   },
   "ADBE": {
     "rating": "hold",
-    "ratingMean": 2.97,
-    "numAnalysts": 32,
-    "targetMean": 236.75,
-    "targetHigh": 365.0,
+    "ratingMean": 3.03,
+    "numAnalysts": 33,
+    "targetMean": 233.03,
+    "targetHigh": 360.0,
     "targetLow": 140.0,
-    "price": 204.01,
+    "price": 207.89,
     "currency": "USD"
   },
   "TSM": {
-    "rating": "none",
-    "ratingMean": null,
+    "rating": "strong_buy",
+    "ratingMean": 1.38,
     "numAnalysts": 20,
     "targetMean": 590.09,
     "targetHigh": 1000.0,
     "targetLow": 440.0,
-    "price": 324.26,
+    "price": 330.97,
     "currency": "USD"
   },
   "BABA": {
     "rating": "strong_buy",
     "ratingMean": 1.32,
     "numAnalysts": 40,
-    "targetMean": 157.24,
-    "targetHigh": 204.9,
-    "targetLow": 77.87,
-    "price": 85.29,
+    "targetMean": 157.27,
+    "targetHigh": 204.95,
+    "targetLow": 77.88,
+    "price": 87.22,
     "currency": "USD"
   },
   "ASML": {
     "rating": "strong_buy",
     "ratingMean": 1.37,
     "numAnalysts": 16,
-    "targetMean": 2072.25,
-    "targetHigh": 2847.23,
-    "targetLow": 838.0,
-    "price": 1247.01,
+    "targetMean": 2064.42,
+    "targetHigh": 2836.48,
+    "targetLow": 834.83,
+    "price": 1313.11,
     "currency": "USD"
   },
   "SBUX": {
@@ -157,7 +157,7 @@ window.STOCK_ANALYST = {
     "targetMean": 111.58,
     "targetHigh": 141.0,
     "targetLow": 82.0,
-    "price": 104.19,
+    "price": 102.76,
     "currency": "USD"
   },
   "MCD": {
@@ -167,7 +167,7 @@ window.STOCK_ANALYST = {
     "targetMean": 297.97,
     "targetHigh": 360.0,
     "targetLow": 230.0,
-    "price": 283.32,
+    "price": 283.78,
     "currency": "USD"
   },
   "KO": {
@@ -177,7 +177,7 @@ window.STOCK_ANALYST = {
     "targetMean": 100.64,
     "targetHigh": 112.0,
     "targetLow": 88.0,
-    "price": 95.18,
+    "price": 94.18,
     "currency": "USD"
   },
   "PEP": {
@@ -187,27 +187,27 @@ window.STOCK_ANALYST = {
     "targetMean": 141.36,
     "targetHigh": 165.0,
     "targetLow": 106.0,
-    "price": 134.17,
+    "price": 133.97,
     "currency": "USD"
   },
   "DIS": {
     "rating": "buy",
-    "ratingMean": 1.56,
+    "ratingMean": 1.58,
     "numAnalysts": 32,
-    "targetMean": 134.3,
+    "targetMean": 135.21,
     "targetHigh": 170.0,
     "targetLow": 86.0,
-    "price": 132.41,
+    "price": 131.7,
     "currency": "USD"
   },
   "NFLX": {
     "rating": "buy",
     "ratingMean": 1.94,
     "numAnalysts": 44,
-    "targetMean": 84.1,
+    "targetMean": 83.99,
     "targetHigh": 126.0,
     "targetLow": 57.0,
-    "price": 59.99,
+    "price": 61.89,
     "currency": "USD"
   },
   "WMT": {
@@ -217,27 +217,27 @@ window.STOCK_ANALYST = {
     "targetMean": 136.8,
     "targetHigh": 155.0,
     "targetLow": 81.0,
-    "price": 124.62,
+    "price": 124.17,
     "currency": "USD"
   },
   "COST": {
     "rating": "buy",
     "ratingMean": 2.0,
     "numAnalysts": 36,
-    "targetMean": 1104.19,
+    "targetMean": 1105.14,
     "targetHigh": 1315.0,
     "targetLow": 770.0,
-    "price": 1066.32,
+    "price": 1048.88,
     "currency": "USD"
   },
   "TGT": {
     "rating": "hold",
-    "ratingMean": 2.54,
+    "ratingMean": 2.59,
     "numAnalysts": 35,
     "targetMean": 172.11,
     "targetHigh": 210.0,
     "targetLow": 130.0,
-    "price": 164.99,
+    "price": 164.3,
     "currency": "USD"
   },
   "HD": {
@@ -247,7 +247,7 @@ window.STOCK_ANALYST = {
     "targetMean": 375.19,
     "targetHigh": 420.0,
     "targetLow": 310.0,
-    "price": 345.15,
+    "price": 346.02,
     "currency": "USD"
   },
   "LOW": {
@@ -257,7 +257,7 @@ window.STOCK_ANALYST = {
     "targetMean": 250.39,
     "targetHigh": 290.0,
     "targetLow": 190.0,
-    "price": 228.39,
+    "price": 228.63,
     "currency": "USD"
   },
   "NKE": {
@@ -267,7 +267,7 @@ window.STOCK_ANALYST = {
     "targetMean": 36.42,
     "targetHigh": 60.0,
     "targetLow": 19.0,
-    "price": 34.09,
+    "price": 34.16,
     "currency": "USD"
   },
   "PG": {
@@ -277,7 +277,7 @@ window.STOCK_ANALYST = {
     "targetMean": 178.57,
     "targetHigh": 197.0,
     "targetLow": 151.0,
-    "price": 173.73,
+    "price": 173.06,
     "currency": "USD"
   },
   "CL": {
@@ -287,7 +287,7 @@ window.STOCK_ANALYST = {
     "targetMean": 102.05,
     "targetHigh": 112.0,
     "targetLow": 88.0,
-    "price": 98.18,
+    "price": 96.65,
     "currency": "USD"
   },
   "KMB": {
@@ -297,27 +297,27 @@ window.STOCK_ANALYST = {
     "targetMean": 118.12,
     "targetHigh": 162.0,
     "targetLow": 90.0,
-    "price": 103.77,
+    "price": 104.65,
     "currency": "USD"
   },
   "CVX": {
     "rating": "buy",
     "ratingMean": 1.62,
     "numAnalysts": 24,
-    "targetMean": 243.46,
+    "targetMean": 243.17,
     "targetHigh": 272.0,
     "targetLow": 202.0,
-    "price": 210.08,
+    "price": 198.47,
     "currency": "USD"
   },
   "XOM": {
     "rating": "buy",
     "ratingMean": 2.42,
     "numAnalysts": 22,
-    "targetMean": 184.5,
+    "targetMean": 184.27,
     "targetHigh": 213.0,
     "targetLow": 162.0,
-    "price": 161.01,
+    "price": 152.54,
     "currency": "USD"
   },
   "LMT": {
@@ -327,7 +327,7 @@ window.STOCK_ANALYST = {
     "targetMean": 665.92,
     "targetHigh": 835.0,
     "targetLow": 498.0,
-    "price": 618.35,
+    "price": 610.34,
     "currency": "USD"
   },
   "RTX": {
@@ -337,7 +337,7 @@ window.STOCK_ANALYST = {
     "targetMean": 227.67,
     "targetHigh": 250.0,
     "targetLow": 200.0,
-    "price": 204.72,
+    "price": 206.04,
     "currency": "USD"
   },
   "BA": {
@@ -347,7 +347,7 @@ window.STOCK_ANALYST = {
     "targetMean": 233.07,
     "targetHigh": 305.0,
     "targetLow": 153.0,
-    "price": 158.04,
+    "price": 159.87,
     "currency": "USD"
   },
   "GD": {
@@ -357,7 +357,7 @@ window.STOCK_ANALYST = {
     "targetMean": 418.87,
     "targetHigh": 480.0,
     "targetLow": 320.0,
-    "price": 377.08,
+    "price": 372.24,
     "currency": "USD"
   },
   "NOC": {
@@ -367,17 +367,17 @@ window.STOCK_ANALYST = {
     "targetMean": 638.24,
     "targetHigh": 815.0,
     "targetLow": 430.0,
-    "price": 573.97,
+    "price": 568.49,
     "currency": "USD"
   },
   "CAT": {
     "rating": "buy",
-    "ratingMean": 1.93,
+    "ratingMean": 1.97,
     "numAnalysts": 26,
-    "targetMean": 802.84,
+    "targetMean": 798.22,
     "targetHigh": 1027.0,
     "targetLow": 575.0,
-    "price": 530.2,
+    "price": 530.0,
     "currency": "USD"
   },
   "JPM": {
@@ -387,7 +387,7 @@ window.STOCK_ANALYST = {
     "targetMean": 372.92,
     "targetHigh": 425.0,
     "targetLow": 312.0,
-    "price": 303.18,
+    "price": 302.9,
     "currency": "USD"
   },
   "BAC": {
@@ -397,7 +397,7 @@ window.STOCK_ANALYST = {
     "targetMean": 61.59,
     "targetHigh": 71.0,
     "targetLow": 54.0,
-    "price": 45.32,
+    "price": 45.33,
     "currency": "USD"
   },
   "V": {
@@ -407,7 +407,7 @@ window.STOCK_ANALYST = {
     "targetMean": 458.29,
     "targetHigh": 500.0,
     "targetLow": 358.0,
-    "price": 430.51,
+    "price": 429.4,
     "currency": "USD"
   },
   "MA": {
@@ -417,7 +417,7 @@ window.STOCK_ANALYST = {
     "targetMean": 732.21,
     "targetHigh": 800.0,
     "targetLow": 570.0,
-    "price": 663.34,
+    "price": 661.33,
     "currency": "USD"
   },
   "BRK.B": {
@@ -427,7 +427,7 @@ window.STOCK_ANALYST = {
     "targetMean": 564.67,
     "targetHigh": 628.0,
     "targetLow": 510.0,
-    "price": 563.55,
+    "price": 560.72,
     "currency": "USD"
   },
   "JNJ": {
@@ -437,7 +437,7 @@ window.STOCK_ANALYST = {
     "targetMean": 284.67,
     "targetHigh": 320.0,
     "targetLow": 220.0,
-    "price": 257.19,
+    "price": 258.48,
     "currency": "USD"
   },
   "PFE": {
@@ -447,7 +447,7 @@ window.STOCK_ANALYST = {
     "targetMean": 30.45,
     "targetHigh": 37.0,
     "targetLow": 25.0,
-    "price": 28.05,
+    "price": 27.82,
     "currency": "USD"
   },
   "MRK": {
@@ -457,7 +457,7 @@ window.STOCK_ANALYST = {
     "targetMean": 161.18,
     "targetHigh": 186.0,
     "targetLow": 105.0,
-    "price": 139.48,
+    "price": 139.17,
     "currency": "USD"
   },
   "ABBV": {
@@ -467,7 +467,7 @@ window.STOCK_ANALYST = {
     "targetMean": 319.56,
     "targetHigh": 350.0,
     "targetLow": 237.0,
-    "price": 293.04,
+    "price": 290.78,
     "currency": "USD"
   },
   "UNH": {
@@ -477,27 +477,27 @@ window.STOCK_ANALYST = {
     "targetMean": 471.96,
     "targetHigh": 531.0,
     "targetLow": 354.03,
-    "price": 346.02,
+    "price": 341.69,
     "currency": "USD"
   },
   "NVO": {
     "rating": "hold",
     "ratingMean": 2.86,
     "numAnalysts": 13,
-    "targetMean": 44.97,
-    "targetHigh": 63.14,
-    "targetLow": 38.85,
-    "price": 40.57,
+    "targetMean": 44.78,
+    "targetHigh": 62.88,
+    "targetLow": 38.69,
+    "price": 40.67,
     "currency": "USD"
   },
   "T": {
     "rating": "buy",
     "ratingMean": 2.12,
     "numAnalysts": 23,
-    "targetMean": 27.26,
+    "targetMean": 27.22,
     "targetHigh": 34.0,
     "targetLow": 19.0,
-    "price": 22.47,
+    "price": 22.53,
     "currency": "USD"
   },
   "VZ": {
@@ -507,17 +507,17 @@ window.STOCK_ANALYST = {
     "targetMean": 50.0,
     "targetHigh": 56.0,
     "targetLow": 40.0,
-    "price": 48.01,
+    "price": 47.93,
     "currency": "USD"
   },
   "TSLA": {
     "rating": "buy",
-    "ratingMean": 2.33,
+    "ratingMean": 2.3,
     "numAnalysts": 42,
     "targetMean": 409.74,
     "targetHigh": 600.0,
     "targetLow": 128.11,
-    "price": 347.87,
+    "price": 349.17,
     "currency": "USD"
   },
   "F": {
@@ -527,7 +527,7 @@ window.STOCK_ANALYST = {
     "targetMean": 15.02,
     "targetHigh": 20.0,
     "targetLow": 12.0,
-    "price": 11.41,
+    "price": 11.67,
     "currency": "USD"
   },
   "GM": {
@@ -537,7 +537,7 @@ window.STOCK_ANALYST = {
     "targetMean": 102.08,
     "targetHigh": 132.0,
     "targetLow": 75.0,
-    "price": 81.73,
+    "price": 84.13,
     "currency": "USD"
   },
   "BKNG": {
@@ -547,27 +547,27 @@ window.STOCK_ANALYST = {
     "targetMean": 214.49,
     "targetHigh": 267.0,
     "targetLow": 150.0,
-    "price": 151.58,
+    "price": 155.47,
     "currency": "USD"
   },
   "ABNB": {
     "rating": "buy",
     "ratingMean": 1.86,
     "numAnalysts": 40,
-    "targetMean": 206.93,
+    "targetMean": 208.38,
     "targetHigh": 245.0,
     "targetLow": 164.0,
-    "price": 184.07,
+    "price": 189.61,
     "currency": "USD"
   },
   "O": {
     "rating": "hold",
     "ratingMean": 2.52,
     "numAnalysts": 21,
-    "targetMean": 63.73,
+    "targetMean": 63.87,
     "targetHigh": 75.0,
     "targetLow": 59.0,
-    "price": 58.59,
+    "price": 58.79,
     "currency": "USD"
   },
   "SCHD": {
@@ -577,7 +577,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 34.35,
+    "price": 34.02,
     "currency": "USD"
   },
   "VYM": {
@@ -587,7 +587,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 156.64,
+    "price": 156.12,
     "currency": "USD"
   },
   "GOOG": {
@@ -597,17 +597,17 @@ window.STOCK_ANALYST = {
     "targetMean": 388.62,
     "targetHigh": 460.0,
     "targetLow": 320.0,
-    "price": 268.34,
+    "price": 264.8,
     "currency": "USD"
   },
   "AVGO": {
     "rating": "strong_buy",
     "ratingMean": 1.28,
     "numAnalysts": 47,
-    "targetMean": 501.75,
-    "targetHigh": 660.0,
+    "targetMean": 503.88,
+    "targetHigh": 690.0,
     "targetLow": 350.0,
-    "price": 322.66,
+    "price": 350.8,
     "currency": "USD"
   },
   "LLY": {
@@ -617,7 +617,7 @@ window.STOCK_ANALYST = {
     "targetMean": 1509.59,
     "targetHigh": 1750.0,
     "targetLow": 940.0,
-    "price": 1369.98,
+    "price": 1374.86,
     "currency": "USD"
   },
   "MU": {
@@ -627,7 +627,7 @@ window.STOCK_ANALYST = {
     "targetMean": 1431.69,
     "targetHigh": 3000.0,
     "targetLow": 361.0,
-    "price": 709.77,
+    "price": 756.75,
     "currency": "USD"
   },
   "CSCO": {
@@ -637,7 +637,7 @@ window.STOCK_ANALYST = {
     "targetMean": 129.04,
     "targetHigh": 160.0,
     "targetLow": 109.0,
-    "price": 116.08,
+    "price": 117.58,
     "currency": "USD"
   },
   "PLTR": {
@@ -647,7 +647,7 @@ window.STOCK_ANALYST = {
     "targetMean": 223.06,
     "targetHigh": 274.0,
     "targetLow": 80.0,
-    "price": 180.87,
+    "price": 179.83,
     "currency": "USD"
   },
   "LRCX": {
@@ -657,7 +657,7 @@ window.STOCK_ANALYST = {
     "targetMean": 352.07,
     "targetHigh": 500.0,
     "targetLow": 230.0,
-    "price": 177.87,
+    "price": 182.15,
     "currency": "USD"
   },
   "HSBC": {
@@ -667,7 +667,7 @@ window.STOCK_ANALYST = {
     "targetMean": 103.02,
     "targetHigh": 112.05,
     "targetLow": 90.0,
-    "price": 79.59,
+    "price": 78.45,
     "currency": "USD"
   },
   "AMAT": {
@@ -677,7 +677,7 @@ window.STOCK_ANALYST = {
     "targetMean": 555.57,
     "targetHigh": 900.0,
     "targetLow": 370.0,
-    "price": 296.9,
+    "price": 309.87,
     "currency": "USD"
   },
   "MS": {
@@ -687,7 +687,7 @@ window.STOCK_ANALYST = {
     "targetMean": 209.82,
     "targetHigh": 262.0,
     "targetLow": 185.0,
-    "price": 162.37,
+    "price": 162.16,
     "currency": "USD"
   },
   "GE": {
@@ -697,7 +697,7 @@ window.STOCK_ANALYST = {
     "targetMean": 377.36,
     "targetHigh": 431.0,
     "targetLow": 245.0,
-    "price": 335.0,
+    "price": 346.19,
     "currency": "USD"
   },
   "GEV": {
@@ -707,7 +707,7 @@ window.STOCK_ANALYST = {
     "targetMean": 1121.49,
     "targetHigh": 1400.0,
     "targetLow": 590.0,
-    "price": 691.76,
+    "price": 684.93,
     "currency": "USD"
   },
   "AZN": {
@@ -717,7 +717,7 @@ window.STOCK_ANALYST = {
     "targetMean": 212.09,
     "targetHigh": 240.0,
     "targetLow": 158.0,
-    "price": 183.92,
+    "price": 184.69,
     "currency": "USD"
   },
   "NVS": {
@@ -727,7 +727,7 @@ window.STOCK_ANALYST = {
     "targetMean": 157.0,
     "targetHigh": 185.0,
     "targetLow": 130.0,
-    "price": 152.09,
+    "price": 151.71,
     "currency": "USD"
   },
   "GS": {
@@ -737,7 +737,7 @@ window.STOCK_ANALYST = {
     "targetMean": 1013.86,
     "targetHigh": 1250.0,
     "targetLow": 730.0,
-    "price": 790.64,
+    "price": 792.53,
     "currency": "USD"
   },
   "PM": {
@@ -747,7 +747,7 @@ window.STOCK_ANALYST = {
     "targetMean": 212.06,
     "targetHigh": 240.0,
     "targetLow": 175.0,
-    "price": 181.91,
+    "price": 179.46,
     "currency": "USD"
   },
   "TXN": {
@@ -757,17 +757,17 @@ window.STOCK_ANALYST = {
     "targetMean": 342.24,
     "targetHigh": 422.0,
     "targetLow": 278.0,
-    "price": 269.79,
+    "price": 275.85,
     "currency": "USD"
   },
   "RY": {
     "rating": "buy",
     "ratingMean": 2.07,
     "numAnalysts": 3,
-    "targetMean": 204.92,
-    "targetHigh": 221.99,
-    "targetLow": 183.9,
-    "price": 181.17,
+    "targetMean": 204.41,
+    "targetHigh": 221.44,
+    "targetLow": 183.45,
+    "price": 182.21,
     "currency": "USD"
   },
   "SHEL": {
@@ -777,7 +777,7 @@ window.STOCK_ANALYST = {
     "targetMean": 111.59,
     "targetHigh": 129.0,
     "targetLow": 101.0,
-    "price": 97.87,
+    "price": 92.55,
     "currency": "USD"
   },
   "WFC": {
@@ -787,7 +787,7 @@ window.STOCK_ANALYST = {
     "targetMean": 96.8,
     "targetHigh": 108.0,
     "targetLow": 79.0,
-    "price": 76.81,
+    "price": 75.61,
     "currency": "USD"
   },
   "LIN": {
@@ -797,7 +797,7 @@ window.STOCK_ANALYST = {
     "targetMean": 557.2,
     "targetHigh": 601.0,
     "targetLow": 420.0,
-    "price": 507.98,
+    "price": 504.56,
     "currency": "USD"
   },
   "KLAC": {
@@ -807,7 +807,7 @@ window.STOCK_ANALYST = {
     "targetMean": 212.12,
     "targetHigh": 260.0,
     "targetLow": 145.0,
-    "price": 136.25,
+    "price": 142.1,
     "currency": "USD"
   },
   "ARM": {
@@ -817,7 +817,7 @@ window.STOCK_ANALYST = {
     "targetMean": 269.11,
     "targetHigh": 500.0,
     "targetLow": 125.0,
-    "price": 152.12,
+    "price": 156.95,
     "currency": "USD"
   },
   "TM": {
@@ -827,7 +827,7 @@ window.STOCK_ANALYST = {
     "targetMean": 238.08,
     "targetHigh": 253.0,
     "targetLow": 230.0,
-    "price": 206.59,
+    "price": 209.44,
     "currency": "USD"
   },
   "AXP": {
@@ -837,7 +837,7 @@ window.STOCK_ANALYST = {
     "targetMean": 364.33,
     "targetHigh": 425.0,
     "targetLow": 329.0,
-    "price": 302.18,
+    "price": 300.52,
     "currency": "USD"
   },
   "ANET": {
@@ -847,17 +847,17 @@ window.STOCK_ANALYST = {
     "targetMean": 249.3,
     "targetHigh": 305.0,
     "targetLow": 201.73,
-    "price": 188.07,
+    "price": 189.56,
     "currency": "USD"
   },
   "C": {
     "rating": "buy",
-    "ratingMean": 1.6,
+    "ratingMean": 1.56,
     "numAnalysts": 23,
     "targetMean": 148.85,
     "targetHigh": 170.0,
     "targetLow": 127.0,
-    "price": 108.99,
+    "price": 107.68,
     "currency": "USD"
   },
   "TMUS": {
@@ -867,7 +867,7 @@ window.STOCK_ANALYST = {
     "targetMean": 221.2,
     "targetHigh": 296.0,
     "targetLow": 156.0,
-    "price": 161.43,
+    "price": 158.27,
     "currency": "USD"
   },
   "TTE": {
@@ -877,7 +877,7 @@ window.STOCK_ANALYST = {
     "targetMean": 101.55,
     "targetHigh": 109.0,
     "targetLow": 91.0,
-    "price": 85.82,
+    "price": 81.84,
     "currency": "USD"
   },
   "NEE": {
@@ -887,7 +887,7 @@ window.STOCK_ANALYST = {
     "targetMean": 94.57,
     "targetHigh": 117.0,
     "targetLow": 57.0,
-    "price": 82.43,
+    "price": 80.04,
     "currency": "USD"
   },
   "BHP": {
@@ -897,7 +897,7 @@ window.STOCK_ANALYST = {
     "targetMean": 76.75,
     "targetHigh": 91.0,
     "targetLow": 67.0,
-    "price": 73.84,
+    "price": 73.93,
     "currency": "USD"
   },
   "SAP": {
@@ -907,7 +907,7 @@ window.STOCK_ANALYST = {
     "targetMean": 284.75,
     "targetHigh": 333.0,
     "targetLow": 263.0,
-    "price": 199.28,
+    "price": 196.43,
     "currency": "USD"
   },
   "ADI": {
@@ -917,7 +917,7 @@ window.STOCK_ANALYST = {
     "targetMean": 442.44,
     "targetHigh": 575.0,
     "targetLow": 323.0,
-    "price": 327.89,
+    "price": 338.61,
     "currency": "USD"
   },
   "QCOM": {
@@ -927,7 +927,7 @@ window.STOCK_ANALYST = {
     "targetMean": 185.43,
     "targetHigh": 305.0,
     "targetLow": 100.0,
-    "price": 151.96,
+    "price": 155.65,
     "currency": "USD"
   },
   "AMGN": {
@@ -937,17 +937,17 @@ window.STOCK_ANALYST = {
     "targetMean": 445.05,
     "targetHigh": 550.0,
     "targetLow": 230.0,
-    "price": 471.67,
+    "price": 472.32,
     "currency": "USD"
   },
   "TD": {
     "rating": "buy",
-    "ratingMean": 2.31,
+    "ratingMean": 2.36,
     "numAnalysts": 3,
-    "targetMean": 122.23,
-    "targetHigh": 130.81,
-    "targetLow": 106.37,
-    "price": 110.69,
+    "targetMean": 121.24,
+    "targetHigh": 130.49,
+    "targetLow": 104.06,
+    "price": 108.57,
     "currency": "USD"
   },
   "SAN": {
@@ -957,7 +957,7 @@ window.STOCK_ANALYST = {
     "targetMean": 14.56,
     "targetHigh": 15.57,
     "targetLow": 13.0,
-    "price": 11.17,
+    "price": 11.05,
     "currency": "USD"
   },
   "TJX": {
@@ -967,7 +967,7 @@ window.STOCK_ANALYST = {
     "targetMean": 165.15,
     "targetHigh": 190.0,
     "targetLow": 130.0,
-    "price": 133.01,
+    "price": 135.14,
     "currency": "USD"
   },
   "SHOP": {
@@ -977,7 +977,7 @@ window.STOCK_ANALYST = {
     "targetMean": 176.96,
     "targetHigh": 220.0,
     "targetLow": 120.0,
-    "price": 146.2,
+    "price": 161.28,
     "currency": "USD"
   },
   "ETN": {
@@ -987,7 +987,7 @@ window.STOCK_ANALYST = {
     "targetMean": 456.85,
     "targetHigh": 556.0,
     "targetLow": 333.0,
-    "price": 319.93,
+    "price": 320.37,
     "currency": "USD"
   },
   "BLK": {
@@ -997,7 +997,7 @@ window.STOCK_ANALYST = {
     "targetMean": 1373.39,
     "targetHigh": 1531.0,
     "targetLow": 1250.0,
-    "price": 1091.06,
+    "price": 1087.12,
     "currency": "USD"
   },
   "GILD": {
@@ -1007,7 +1007,7 @@ window.STOCK_ANALYST = {
     "targetMean": 177.27,
     "targetHigh": 200.0,
     "targetLow": 131.0,
-    "price": 169.39,
+    "price": 166.23,
     "currency": "USD"
   },
   "STX": {
@@ -1017,7 +1017,7 @@ window.STOCK_ANALYST = {
     "targetMean": 975.88,
     "targetHigh": 1588.0,
     "targetLow": 520.0,
-    "price": 504.57,
+    "price": 509.54,
     "currency": "USD"
   },
   "ISRG": {
@@ -1027,7 +1027,7 @@ window.STOCK_ANALYST = {
     "targetMean": 487.72,
     "targetHigh": 685.0,
     "targetLow": 324.0,
-    "price": 395.64,
+    "price": 402.67,
     "currency": "USD"
   },
   "SCHW": {
@@ -1037,17 +1037,17 @@ window.STOCK_ANALYST = {
     "targetMean": 116.41,
     "targetHigh": 147.0,
     "targetLow": 79.0,
-    "price": 92.46,
+    "price": 90.36,
     "currency": "USD"
   },
   "UNP": {
     "rating": "buy",
     "ratingMean": 1.8,
     "numAnalysts": 24,
-    "targetMean": 332.67,
+    "targetMean": 332.79,
     "targetHigh": 375.0,
     "targetLow": 256.0,
-    "price": 284.58,
+    "price": 286.6,
     "currency": "USD"
   },
   "DE": {
@@ -1057,7 +1057,7 @@ window.STOCK_ANALYST = {
     "targetMean": 703.32,
     "targetHigh": 853.28,
     "targetLow": 590.0,
-    "price": 634.52,
+    "price": 629.22,
     "currency": "USD"
   },
   "ABT": {
@@ -1067,7 +1067,7 @@ window.STOCK_ANALYST = {
     "targetMean": 119.25,
     "targetHigh": 130.0,
     "targetLow": 100.0,
-    "price": 103.18,
+    "price": 104.1,
     "currency": "USD"
   },
   "BX": {
@@ -1077,37 +1077,37 @@ window.STOCK_ANALYST = {
     "targetMean": 139.57,
     "targetHigh": 169.0,
     "targetLow": 118.0,
-    "price": 112.44,
+    "price": 113.25,
     "currency": "USD"
   },
   "APP": {
     "rating": "buy",
-    "ratingMean": 1.54,
+    "ratingMean": 1.51,
     "numAnalysts": 33,
-    "targetMean": 466.44,
+    "targetMean": 470.22,
     "targetHigh": 655.0,
     "targetLow": 347.0,
-    "price": 438.37,
+    "price": 448.53,
     "currency": "USD"
   },
   "UBER": {
     "rating": "buy",
     "ratingMean": 1.65,
     "numAnalysts": 47,
-    "targetMean": 96.97,
+    "targetMean": 96.65,
     "targetHigh": 150.0,
     "targetLow": 46.0,
-    "price": 60.55,
+    "price": 60.37,
     "currency": "USD"
   },
   "COP": {
     "rating": "buy",
     "ratingMean": 2.03,
     "numAnalysts": 28,
-    "targetMean": 153.54,
+    "targetMean": 153.5,
     "targetHigh": 185.0,
     "targetLow": 122.0,
-    "price": 135.2,
+    "price": 128.37,
     "currency": "USD"
   },
   "PANW": {
@@ -1117,7 +1117,7 @@ window.STOCK_ANALYST = {
     "targetMean": 418.88,
     "targetHigh": 525.0,
     "targetLow": 190.0,
-    "price": 439.12,
+    "price": 439.82,
     "currency": "USD"
   },
   "WDC": {
@@ -1127,7 +1127,7 @@ window.STOCK_ANALYST = {
     "targetMean": 569.5,
     "targetHigh": 900.0,
     "targetLow": 300.0,
-    "price": 296.74,
+    "price": 303.89,
     "currency": "USD"
   },
   "BUD": {
@@ -1137,7 +1137,7 @@ window.STOCK_ANALYST = {
     "targetMean": 94.0,
     "targetHigh": 108.0,
     "targetLow": 82.0,
-    "price": 76.9,
+    "price": 76.37,
     "currency": "USD"
   },
   "MRVL": {
@@ -1147,17 +1147,17 @@ window.STOCK_ANALYST = {
     "targetMean": 254.33,
     "targetHigh": 370.0,
     "targetLow": 145.0,
-    "price": 145.17,
+    "price": 148.86,
     "currency": "USD"
   },
   "SCCO": {
     "rating": "underperform",
-    "ratingMean": 3.67,
+    "ratingMean": 3.56,
     "numAnalysts": 17,
-    "targetMean": 175.0,
+    "targetMean": 173.82,
     "targetHigh": 272.12,
     "targetLow": 143.48,
-    "price": 144.25,
+    "price": 143.75,
     "currency": "USD"
   },
   "DELL": {
@@ -1167,17 +1167,17 @@ window.STOCK_ANALYST = {
     "targetMean": 477.24,
     "targetHigh": 700.0,
     "targetLow": 325.0,
-    "price": 329.99,
+    "price": 300.8,
     "currency": "USD"
   },
   "GLW": {
     "rating": "strong_buy",
     "ratingMean": 1.47,
     "numAnalysts": 18,
-    "targetMean": 171.89,
+    "targetMean": 169.94,
     "targetHigh": 220.0,
     "targetLow": 120.0,
-    "price": 101.04,
+    "price": 101.88,
     "currency": "USD"
   },
   "PBR": {
@@ -1187,7 +1187,7 @@ window.STOCK_ANALYST = {
     "targetMean": 21.09,
     "targetHigh": 27.0,
     "targetLow": 16.5,
-    "price": 16.24,
+    "price": 15.56,
     "currency": "USD"
   },
   "HON": {
@@ -1197,27 +1197,27 @@ window.STOCK_ANALYST = {
     "targetMean": 256.26,
     "targetHigh": 290.0,
     "targetLow": 186.0,
-    "price": 227.16,
+    "price": 227.76,
     "currency": "USD"
   },
   "PLD": {
     "rating": "buy",
     "ratingMean": 1.71,
     "numAnalysts": 14,
-    "targetMean": 152.07,
+    "targetMean": 152.5,
     "targetHigh": 170.0,
     "targetLow": 136.0,
-    "price": 124.54,
+    "price": 125.28,
     "currency": "USD"
   },
   "UL": {
     "rating": "none",
     "ratingMean": null,
     "numAnalysts": 4,
-    "targetMean": 71.57,
-    "targetHigh": 73.85,
-    "targetLow": 68.04,
-    "price": 65.2,
+    "targetMean": 71.3,
+    "targetHigh": 73.58,
+    "targetLow": 67.79,
+    "price": 65.58,
     "currency": "USD"
   },
   "BTI": {
@@ -1227,7 +1227,7 @@ window.STOCK_ANALYST = {
     "targetMean": 70.03,
     "targetHigh": 75.0,
     "targetLow": 63.0,
-    "price": 58.34,
+    "price": 57.57,
     "currency": "USD"
   },
   "CB": {
@@ -1237,7 +1237,7 @@ window.STOCK_ANALYST = {
     "targetMean": 377.7,
     "targetHigh": 427.0,
     "targetLow": 314.0,
-    "price": 366.34,
+    "price": 356.23,
     "currency": "USD"
   },
   "SPGI": {
@@ -1247,7 +1247,7 @@ window.STOCK_ANALYST = {
     "targetMean": 533.14,
     "targetHigh": 572.0,
     "targetLow": 500.0,
-    "price": 460.61,
+    "price": 459.89,
     "currency": "USD"
   },
   "VRT": {
@@ -1257,7 +1257,7 @@ window.STOCK_ANALYST = {
     "targetMean": 321.05,
     "targetHigh": 416.0,
     "targetLow": 200.0,
-    "price": 170.46,
+    "price": 172.29,
     "currency": "USD"
   },
   "MO": {
@@ -1267,7 +1267,7 @@ window.STOCK_ANALYST = {
     "targetMean": 74.43,
     "targetHigh": 85.0,
     "targetLow": 59.0,
-    "price": 77.32,
+    "price": 75.41,
     "currency": "USD"
   },
   "DHR": {
@@ -1277,7 +1277,7 @@ window.STOCK_ANALYST = {
     "targetMean": 262.59,
     "targetHigh": 310.0,
     "targetLow": 220.0,
-    "price": 222.15,
+    "price": 222.37,
     "currency": "USD"
   },
   "BBVA": {
@@ -1287,27 +1287,27 @@ window.STOCK_ANALYST = {
     "targetMean": 28.03,
     "targetHigh": 30.0,
     "targetLow": 25.6,
-    "price": 23.11,
+    "price": 22.71,
     "currency": "USD"
   },
   "COF": {
     "rating": "strong_buy",
     "ratingMean": 1.5,
     "numAnalysts": 22,
-    "targetMean": 250.61,
+    "targetMean": 250.65,
     "targetHigh": 290.0,
     "targetLow": 213.36,
-    "price": 170.0,
+    "price": 169.67,
     "currency": "USD"
   },
   "ENB": {
     "rating": "buy",
     "ratingMean": 2.21,
     "numAnalysts": 5,
-    "targetMean": 50.39,
-    "targetHigh": 58.54,
-    "targetLow": 44.47,
-    "price": 47.81,
+    "targetMean": 50.26,
+    "targetHigh": 58.4,
+    "targetLow": 44.36,
+    "price": 46.7,
     "currency": "USD"
   },
   "BMY": {
@@ -1317,7 +1317,7 @@ window.STOCK_ANALYST = {
     "targetMean": 65.38,
     "targetHigh": 80.0,
     "targetLow": 40.0,
-    "price": 61.0,
+    "price": 59.9,
     "currency": "USD"
   },
   "PGR": {
@@ -1327,7 +1327,7 @@ window.STOCK_ANALYST = {
     "targetMean": 234.29,
     "targetHigh": 268.0,
     "targetLow": 194.0,
-    "price": 227.33,
+    "price": 223.23,
     "currency": "USD"
   },
   "NEM": {
@@ -1337,7 +1337,7 @@ window.STOCK_ANALYST = {
     "targetMean": 131.99,
     "targetHigh": 165.0,
     "targetLow": 70.0,
-    "price": 107.53,
+    "price": 108.16,
     "currency": "USD"
   },
   "SONY": {
@@ -1347,7 +1347,7 @@ window.STOCK_ANALYST = {
     "targetMean": 31.75,
     "targetHigh": 34.0,
     "targetLow": 26.0,
-    "price": 25.34,
+    "price": 25.39,
     "currency": "USD"
   },
   "CRWD": {
@@ -1357,7 +1357,7 @@ window.STOCK_ANALYST = {
     "targetMean": 254.99,
     "targetHigh": 320.0,
     "targetLow": 174.0,
-    "price": 234.57,
+    "price": 231.4,
     "currency": "USD"
   },
   "SYK": {
@@ -1367,7 +1367,7 @@ window.STOCK_ANALYST = {
     "targetMean": 340.22,
     "targetHigh": 410.0,
     "targetLow": 265.0,
-    "price": 294.97,
+    "price": 300.61,
     "currency": "USD"
   },
   "SNY": {
@@ -1377,17 +1377,17 @@ window.STOCK_ANALYST = {
     "targetMean": 62.01,
     "targetHigh": 69.0,
     "targetLow": 48.0,
-    "price": 52.22,
+    "price": 52.83,
     "currency": "USD"
   },
   "CEG": {
     "rating": "buy",
     "ratingMean": 1.72,
     "numAnalysts": 23,
-    "targetMean": 337.08,
+    "targetMean": 336.86,
     "targetHigh": 399.0,
     "targetLow": 240.0,
-    "price": 233.16,
+    "price": 225.93,
     "currency": "USD"
   },
   "PWR": {
@@ -1397,17 +1397,17 @@ window.STOCK_ANALYST = {
     "targetMean": 769.78,
     "targetHigh": 967.0,
     "targetLow": 420.0,
-    "price": 598.57,
+    "price": 596.07,
     "currency": "USD"
   },
   "ACN": {
     "rating": "buy",
     "ratingMean": 2.29,
     "numAnalysts": 25,
-    "targetMean": 244.92,
+    "targetMean": 246.56,
     "targetHigh": 300.0,
-    "targetLow": 195.0,
-    "price": 240.05,
+    "targetLow": 205.0,
+    "price": 238.93,
     "currency": "USD"
   },
   "INTU": {
@@ -1417,7 +1417,7 @@ window.STOCK_ANALYST = {
     "targetMean": 356.21,
     "targetHigh": 670.0,
     "targetLow": 270.0,
-    "price": 279.31,
+    "price": 277.49,
     "currency": "USD"
   },
   "VRTX": {
@@ -1427,7 +1427,7 @@ window.STOCK_ANALYST = {
     "targetMean": 595.79,
     "targetHigh": 725.0,
     "targetLow": 350.0,
-    "price": 524.58,
+    "price": 521.38,
     "currency": "USD"
   },
   "EQIX": {
@@ -1437,17 +1437,17 @@ window.STOCK_ANALYST = {
     "targetMean": 1231.97,
     "targetHigh": 1380.0,
     "targetLow": 1100.0,
-    "price": 978.38,
+    "price": 985.81,
     "currency": "USD"
   },
   "BMO": {
     "rating": "hold",
-    "ratingMean": 2.86,
+    "ratingMean": 3.0,
     "numAnalysts": 3,
-    "targetMean": 165.75,
-    "targetHigh": 181.91,
-    "targetLow": 146.78,
-    "price": 153.01,
+    "targetMean": 165.35,
+    "targetHigh": 181.46,
+    "targetLow": 146.42,
+    "price": 149.99,
     "currency": "USD"
   },
   "CVS": {
@@ -1457,7 +1457,7 @@ window.STOCK_ANALYST = {
     "targetMean": 109.19,
     "targetHigh": 146.0,
     "targetLow": 86.0,
-    "price": 82.05,
+    "price": 80.16,
     "currency": "USD"
   },
   "MDT": {
@@ -1467,7 +1467,7 @@ window.STOCK_ANALYST = {
     "targetMean": 108.0,
     "targetHigh": 121.0,
     "targetLow": 95.0,
-    "price": 89.86,
+    "price": 91.3,
     "currency": "USD"
   },
   "GSK": {
@@ -1477,7 +1477,7 @@ window.STOCK_ANALYST = {
     "targetMean": 56.76,
     "targetHigh": 70.0,
     "targetLow": 49.0,
-    "price": 50.49,
+    "price": 50.28,
     "currency": "USD"
   },
   "DUK": {
@@ -1487,7 +1487,7 @@ window.STOCK_ANALYST = {
     "targetMean": 135.03,
     "targetHigh": 145.0,
     "targetLow": 121.0,
-    "price": 129.09,
+    "price": 126.85,
     "currency": "USD"
   },
   "MCK": {
@@ -1497,7 +1497,7 @@ window.STOCK_ANALYST = {
     "targetMean": 1174.29,
     "targetHigh": 1260.0,
     "targetLow": 965.0,
-    "price": 1081.65,
+    "price": 1071.0,
     "currency": "USD"
   },
   "EQNR": {
@@ -1507,37 +1507,37 @@ window.STOCK_ANALYST = {
     "targetMean": 40.87,
     "targetHigh": 49.0,
     "targetLow": 33.3,
-    "price": 39.41,
+    "price": 36.69,
     "currency": "USD"
   },
   "CNQ": {
     "rating": "buy",
     "ratingMean": 2.22,
     "numAnalysts": 4,
-    "targetMean": 48.48,
-    "targetHigh": 55.9,
-    "targetLow": 43.21,
-    "price": 46.64,
+    "targetMean": 48.36,
+    "targetHigh": 55.77,
+    "targetLow": 43.11,
+    "price": 44.26,
     "currency": "USD"
   },
   "CMCSA": {
     "rating": "hold",
-    "ratingMean": 2.56,
+    "ratingMean": 2.59,
     "numAnalysts": 23,
     "targetMean": 28.37,
     "targetHigh": 42.0,
     "targetLow": 17.0,
-    "price": 26.28,
+    "price": 26.38,
     "currency": "USD"
   },
   "HCA": {
     "rating": "buy",
     "ratingMean": 2.15,
     "numAnalysts": 22,
-    "targetMean": 487.5,
+    "targetMean": 489.14,
     "targetHigh": 585.0,
-    "targetLow": 380.0,
-    "price": 477.13,
+    "targetLow": 401.0,
+    "price": 481.3,
     "currency": "USD"
   },
   "HWM": {
@@ -1547,17 +1547,17 @@ window.STOCK_ANALYST = {
     "targetMean": 295.81,
     "targetHigh": 375.0,
     "targetLow": 230.0,
-    "price": 222.01,
+    "price": 234.27,
     "currency": "USD"
   },
   "BNS": {
     "rating": "hold",
-    "ratingMean": 2.54,
+    "ratingMean": 2.71,
     "numAnalysts": 3,
-    "targetMean": 89.9,
-    "targetHigh": 98.92,
-    "targetLow": 77.36,
-    "price": 80.3,
+    "targetMean": 89.68,
+    "targetHigh": 98.68,
+    "targetLow": 77.17,
+    "price": 79.63,
     "currency": "USD"
   },
   "CDNS": {
@@ -1567,7 +1567,7 @@ window.STOCK_ANALYST = {
     "targetMean": 411.37,
     "targetHigh": 470.0,
     "targetLow": 300.0,
-    "price": 297.33,
+    "price": 300.29,
     "currency": "USD"
   },
   "MAR": {
@@ -1577,7 +1577,7 @@ window.STOCK_ANALYST = {
     "targetMean": 425.23,
     "targetHigh": 479.0,
     "targetLow": 302.0,
-    "price": 421.29,
+    "price": 417.82,
     "currency": "USD"
   },
   "NOW": {
@@ -1587,7 +1587,7 @@ window.STOCK_ANALYST = {
     "targetMean": 152.61,
     "targetHigh": 266.0,
     "targetLow": 72.0,
-    "price": 79.95,
+    "price": 75.55,
     "currency": "USD"
   },
   "FDX": {
@@ -1597,7 +1597,7 @@ window.STOCK_ANALYST = {
     "targetMean": 357.08,
     "targetHigh": 425.0,
     "targetLow": 160.0,
-    "price": 300.02,
+    "price": 297.66,
     "currency": "USD"
   },
   "MELI": {
@@ -1607,7 +1607,7 @@ window.STOCK_ANALYST = {
     "targetMean": 2129.68,
     "targetHigh": 2700.0,
     "targetLow": 1600.0,
-    "price": 1420.0,
+    "price": 1456.27,
     "currency": "USD"
   },
   "SNPS": {
@@ -1617,7 +1617,7 @@ window.STOCK_ANALYST = {
     "targetMean": 593.67,
     "targetHigh": 700.0,
     "targetLow": 475.0,
-    "price": 442.37,
+    "price": 435.0,
     "currency": "USD"
   },
   "KKR": {
@@ -1627,7 +1627,7 @@ window.STOCK_ANALYST = {
     "targetMean": 121.77,
     "targetHigh": 156.0,
     "targetLow": 103.0,
-    "price": 87.98,
+    "price": 90.1,
     "currency": "USD"
   },
   "WMB": {
@@ -1637,7 +1637,7 @@ window.STOCK_ANALYST = {
     "targetMean": 87.21,
     "targetHigh": 104.0,
     "targetLow": 75.0,
-    "price": 71.18,
+    "price": 68.64,
     "currency": "USD"
   },
   "WM": {
@@ -1647,7 +1647,7 @@ window.STOCK_ANALYST = {
     "targetMean": 260.27,
     "targetHigh": 290.0,
     "targetLow": 220.0,
-    "price": 242.45,
+    "price": 240.53,
     "currency": "USD"
   },
   "BK": {
@@ -1664,30 +1664,30 @@ window.STOCK_ANALYST = {
     "rating": "buy",
     "ratingMean": 1.73,
     "numAnalysts": 14,
-    "targetMean": 207.51,
+    "targetMean": 208.37,
     "targetHigh": 253.0,
     "targetLow": 90.0,
-    "price": 172.47,
+    "price": 173.8,
     "currency": "USD"
   },
   "UPS": {
     "rating": "buy",
-    "ratingMean": 2.17,
+    "ratingMean": 2.21,
     "numAnalysts": 26,
     "targetMean": 115.88,
     "targetHigh": 135.0,
     "targetLow": 76.0,
-    "price": 109.23,
+    "price": 109.63,
     "currency": "USD"
   },
   "SPOT": {
     "rating": "buy",
     "ratingMean": 1.67,
     "numAnalysts": 40,
-    "targetMean": 639.72,
-    "targetHigh": 747.4,
-    "targetLow": 443.96,
-    "price": 635.77,
+    "targetMean": 639.4,
+    "targetHigh": 749.92,
+    "targetLow": 442.33,
+    "price": 633.95,
     "currency": "USD"
   },
   "JCI": {
@@ -1697,7 +1697,7 @@ window.STOCK_ANALYST = {
     "targetMean": 173.14,
     "targetHigh": 200.0,
     "targetLow": 136.0,
-    "price": 133.64,
+    "price": 134.19,
     "currency": "USD"
   },
   "USB": {
@@ -1707,37 +1707,37 @@ window.STOCK_ANALYST = {
     "targetMean": 68.61,
     "targetHigh": 75.0,
     "targetLow": 62.0,
-    "price": 53.42,
+    "price": 52.49,
     "currency": "USD"
   },
   "ADP": {
     "rating": "hold",
     "ratingMean": 2.55,
     "numAnalysts": 17,
-    "targetMean": 311.71,
+    "targetMean": 314.06,
     "targetHigh": 370.0,
     "targetLow": 250.0,
-    "price": 316.38,
+    "price": 311.3,
     "currency": "USD"
   },
   "SLB": {
     "rating": "buy",
     "ratingMean": 1.55,
     "numAnalysts": 29,
-    "targetMean": 62.17,
+    "targetMean": 61.97,
     "targetHigh": 71.0,
     "targetLow": 44.0,
-    "price": 46.58,
+    "price": 44.11,
     "currency": "USD"
   },
   "AMT": {
     "rating": "strong_buy",
     "ratingMean": 1.5,
     "numAnalysts": 24,
-    "targetMean": 217.12,
+    "targetMean": 217.42,
     "targetHigh": 260.0,
     "targetLow": 188.0,
-    "price": 188.02,
+    "price": 189.2,
     "currency": "USD"
   },
   "BSX": {
@@ -1747,17 +1747,17 @@ window.STOCK_ANALYST = {
     "targetMean": 49.88,
     "targetHigh": 60.0,
     "targetLow": 41.0,
-    "price": 42.72,
+    "price": 43.96,
     "currency": "USD"
   },
   "CSX": {
     "rating": "buy",
-    "ratingMean": 2.0,
+    "ratingMean": 2.08,
     "numAnalysts": 23,
     "targetMean": 53.5,
     "targetHigh": 60.0,
     "targetLow": 32.0,
-    "price": 48.21,
+    "price": 48.37,
     "currency": "USD"
   },
   "ING": {
@@ -1767,7 +1767,7 @@ window.STOCK_ANALYST = {
     "targetMean": 36.67,
     "targetHigh": 43.0,
     "targetLow": 32.0,
-    "price": 29.24,
+    "price": 28.63,
     "currency": "USD"
   },
   "E": {
@@ -1777,47 +1777,47 @@ window.STOCK_ANALYST = {
     "targetMean": 57.8,
     "targetHigh": 66.0,
     "targetLow": 49.3,
-    "price": 52.99,
+    "price": 50.55,
     "currency": "USD"
   },
   "FCX": {
     "rating": "buy",
-    "ratingMean": 1.78,
+    "ratingMean": 1.74,
     "numAnalysts": 22,
-    "targetMean": 76.72,
+    "targetMean": 76.27,
     "targetHigh": 90.0,
     "targetLow": 33.0,
-    "price": 51.36,
+    "price": 51.04,
     "currency": "USD"
   },
   "MRSH": {
     "rating": "buy",
     "ratingMean": 2.39,
     "numAnalysts": 21,
-    "targetMean": 211.29,
-    "targetHigh": 235.0,
+    "targetMean": 212.48,
+    "targetHigh": 247.0,
     "targetLow": 180.0,
-    "price": 208.75,
+    "price": 210.65,
     "currency": "USD"
   },
   "BCS": {
-    "rating": "none",
-    "ratingMean": null,
+    "rating": "buy",
+    "ratingMean": 2.25,
     "numAnalysts": 4,
     "targetMean": 28.94,
     "targetHigh": 33.5,
     "targetLow": 26.0,
-    "price": 20.8,
+    "price": 20.62,
     "currency": "USD"
   },
   "SU": {
     "rating": "buy",
     "ratingMean": 2.0,
     "numAnalysts": 3,
-    "targetMean": 71.94,
-    "targetHigh": 77.63,
-    "targetLow": 68.33,
-    "price": 67.66,
+    "targetMean": 71.77,
+    "targetHigh": 77.44,
+    "targetLow": 68.16,
+    "price": 64.17,
     "currency": "USD"
   },
   "MCO": {
@@ -1827,7 +1827,7 @@ window.STOCK_ANALYST = {
     "targetMean": 557.14,
     "targetHigh": 600.0,
     "targetLow": 505.0,
-    "price": 476.13,
+    "price": 474.99,
     "currency": "USD"
   },
   "MDLZ": {
@@ -1837,7 +1837,7 @@ window.STOCK_ANALYST = {
     "targetMean": 70.91,
     "targetHigh": 77.0,
     "targetLow": 56.0,
-    "price": 65.34,
+    "price": 64.59,
     "currency": "USD"
   },
   "MPWR": {
@@ -1847,7 +1847,7 @@ window.STOCK_ANALYST = {
     "targetMean": 1831.36,
     "targetHigh": 2163.0,
     "targetLow": 1500.0,
-    "price": 1289.46,
+    "price": 1361.21,
     "currency": "USD"
   },
   "EMR": {
@@ -1857,17 +1857,17 @@ window.STOCK_ANALYST = {
     "targetMean": 182.96,
     "targetHigh": 209.0,
     "targetLow": 113.0,
-    "price": 152.84,
+    "price": 154.38,
     "currency": "USD"
   },
   "NET": {
     "rating": "buy",
-    "ratingMean": 1.91,
+    "ratingMean": 1.86,
     "numAnalysts": 32,
-    "targetMean": 346.36,
-    "targetHigh": 430.0,
+    "targetMean": 352.14,
+    "targetHigh": 500.0,
     "targetLow": 190.0,
-    "price": 330.87,
+    "price": 309.43,
     "currency": "USD"
   },
   "DASH": {
@@ -1877,7 +1877,7 @@ window.STOCK_ANALYST = {
     "targetMean": 248.71,
     "targetHigh": 340.0,
     "targetLow": 185.0,
-    "price": 166.38,
+    "price": 172.37,
     "currency": "USD"
   },
   "MNST": {
@@ -1887,17 +1887,17 @@ window.STOCK_ANALYST = {
     "targetMean": 50.33,
     "targetHigh": 57.0,
     "targetLow": 37.0,
-    "price": 42.82,
+    "price": 42.74,
     "currency": "USD"
   },
   "APO": {
     "rating": "buy",
     "ratingMean": 1.74,
     "numAnalysts": 21,
-    "targetMean": 146.33,
+    "targetMean": 146.29,
     "targetHigh": 173.0,
     "targetLow": 124.0,
-    "price": 112.24,
+    "price": 110.85,
     "currency": "USD"
   },
   "CI": {
@@ -1907,27 +1907,27 @@ window.STOCK_ANALYST = {
     "targetMean": 342.24,
     "targetHigh": 400.0,
     "targetLow": 304.0,
-    "price": 265.29,
+    "price": 258.95,
     "currency": "USD"
   },
   "EOG": {
     "rating": "buy",
     "ratingMean": 2.42,
     "numAnalysts": 30,
-    "targetMean": 166.47,
+    "targetMean": 166.2,
     "targetHigh": 200.0,
     "targetLow": 147.0,
-    "price": 147.93,
+    "price": 140.0,
     "currency": "USD"
   },
   "AEP": {
     "rating": "buy",
-    "ratingMean": 1.83,
+    "ratingMean": 1.91,
     "numAnalysts": 22,
-    "targetMean": 141.73,
+    "targetMean": 141.55,
     "targetHigh": 154.0,
     "targetLow": 126.0,
-    "price": 124.07,
+    "price": 121.17,
     "currency": "USD"
   },
   "MMM": {
@@ -1937,7 +1937,7 @@ window.STOCK_ANALYST = {
     "targetMean": 193.9,
     "targetHigh": 230.0,
     "targetLow": 125.0,
-    "price": 184.46,
+    "price": 186.55,
     "currency": "USD"
   },
   "VLO": {
@@ -1947,7 +1947,7 @@ window.STOCK_ANALYST = {
     "targetMean": 403.73,
     "targetHigh": 530.0,
     "targetLow": 238.0,
-    "price": 345.05,
+    "price": 332.46,
     "currency": "USD"
   },
   "ROST": {
@@ -1957,17 +1957,17 @@ window.STOCK_ANALYST = {
     "targetMean": 264.84,
     "targetHigh": 307.0,
     "targetLow": 187.0,
-    "price": 189.96,
+    "price": 190.33,
     "currency": "USD"
   },
   "ITW": {
     "rating": "hold",
     "ratingMean": 3.38,
     "numAnalysts": 14,
-    "targetMean": 291.83,
+    "targetMean": 288.26,
     "targetHigh": 324.0,
-    "targetLow": 253.0,
-    "price": 275.96,
+    "targetLow": 250.0,
+    "price": 274.45,
     "currency": "USD"
   },
   "REGN": {
@@ -1977,27 +1977,27 @@ window.STOCK_ANALYST = {
     "targetMean": 1010.69,
     "targetHigh": 1175.0,
     "targetLow": 812.0,
-    "price": 1035.6,
+    "price": 1041.1,
     "currency": "USD"
   },
   "ECL": {
     "rating": "strong_buy",
     "ratingMean": 1.42,
     "numAnalysts": 21,
-    "targetMean": 344.29,
+    "targetMean": 345.0,
     "targetHigh": 385.0,
     "targetLow": 310.0,
-    "price": 300.0,
+    "price": 303.04,
     "currency": "USD"
   },
   "NTES": {
     "rating": "strong_buy",
     "ratingMean": 1.31,
     "numAnalysts": 33,
-    "targetMean": 152.59,
-    "targetHigh": 186.62,
-    "targetLow": 111.11,
-    "price": 106.95,
+    "targetMean": 152.4,
+    "targetHigh": 186.38,
+    "targetLow": 110.97,
+    "price": 110.24,
     "currency": "USD"
   },
   "HLT": {
@@ -2007,7 +2007,7 @@ window.STOCK_ANALYST = {
     "targetMean": 375.52,
     "targetHigh": 425.0,
     "targetLow": 275.0,
-    "price": 365.64,
+    "price": 365.18,
     "currency": "USD"
   },
   "MPC": {
@@ -2017,7 +2017,7 @@ window.STOCK_ANALYST = {
     "targetMean": 432.88,
     "targetHigh": 564.0,
     "targetLow": 236.0,
-    "price": 358.23,
+    "price": 347.71,
     "currency": "USD"
   },
   "MSI": {
@@ -2027,7 +2027,7 @@ window.STOCK_ANALYST = {
     "targetMean": 553.7,
     "targetHigh": 625.0,
     "targetLow": 476.0,
-    "price": 544.66,
+    "price": 549.02,
     "currency": "USD"
   },
   "KMI": {
@@ -2037,7 +2037,7 @@ window.STOCK_ANALYST = {
     "targetMean": 37.5,
     "targetHigh": 43.0,
     "targetLow": 32.0,
-    "price": 32.03,
+    "price": 31.03,
     "currency": "USD"
   },
   "RCL": {
@@ -2047,7 +2047,7 @@ window.STOCK_ANALYST = {
     "targetMean": 358.37,
     "targetHigh": 425.0,
     "targetLow": 270.0,
-    "price": 326.47,
+    "price": 330.94,
     "currency": "USD"
   },
   "NSC": {
@@ -2057,7 +2057,7 @@ window.STOCK_ANALYST = {
     "targetMean": 358.5,
     "targetHigh": 400.0,
     "targetLow": 320.0,
-    "price": 321.31,
+    "price": 320.57,
     "currency": "USD"
   },
   "PSX": {
@@ -2067,27 +2067,27 @@ window.STOCK_ANALYST = {
     "targetMean": 284.92,
     "targetHigh": 346.0,
     "targetLow": 188.0,
-    "price": 246.03,
+    "price": 236.42,
     "currency": "USD"
   },
   "NU": {
     "rating": "buy",
     "ratingMean": 1.61,
     "numAnalysts": 23,
-    "targetMean": 17.19,
+    "targetMean": 17.23,
     "targetHigh": 23.0,
     "targetLow": 11.0,
-    "price": 12.23,
+    "price": 12.62,
     "currency": "USD"
   },
   "DLR": {
     "rating": "strong_buy",
     "ratingMean": 1.41,
     "numAnalysts": 33,
-    "targetMean": 223.7,
+    "targetMean": 223.55,
     "targetHigh": 250.0,
     "targetLow": 190.0,
-    "price": 161.8,
+    "price": 162.65,
     "currency": "USD"
   },
   "NOK": {
@@ -2097,27 +2097,27 @@ window.STOCK_ANALYST = {
     "targetMean": 14.09,
     "targetHigh": 20.5,
     "targetLow": 8.4,
-    "price": 7.54,
+    "price": 7.47,
     "currency": "USD"
   },
   "VALE": {
     "rating": "buy",
-    "ratingMean": 2.24,
+    "ratingMean": 2.2,
     "numAnalysts": 24,
-    "targetMean": 13.94,
+    "targetMean": 13.83,
     "targetHigh": 22.0,
     "targetLow": 9.5,
-    "price": 9.94,
+    "price": 10.08,
     "currency": "USD"
   },
   "BKR": {
-    "rating": "buy",
-    "ratingMean": 1.56,
+    "rating": "strong_buy",
+    "ratingMean": 1.48,
     "numAnalysts": 24,
-    "targetMean": 69.29,
+    "targetMean": 68.92,
     "targetHigh": 85.0,
     "targetLow": 51.0,
-    "price": 46.72,
+    "price": 46.39,
     "currency": "USD"
   },
   "CTAS": {
@@ -2127,17 +2127,17 @@ window.STOCK_ANALYST = {
     "targetMean": 219.56,
     "targetHigh": 250.0,
     "targetLow": 181.0,
-    "price": 220.3,
+    "price": 223.09,
     "currency": "USD"
   },
   "CNI": {
     "rating": "buy",
     "ratingMean": 2.27,
     "numAnalysts": 13,
-    "targetMean": 134.56,
-    "targetHigh": 148.99,
-    "targetLow": 113.99,
-    "price": 121.66,
+    "targetMean": 134.32,
+    "targetHigh": 148.62,
+    "targetLow": 113.71,
+    "price": 121.95,
     "currency": "USD"
   },
   "APD": {
@@ -2147,7 +2147,7 @@ window.STOCK_ANALYST = {
     "targetMean": 345.91,
     "targetHigh": 375.0,
     "targetLow": 320.0,
-    "price": 297.83,
+    "price": 294.32,
     "currency": "USD"
   },
   "AON": {
@@ -2157,7 +2157,7 @@ window.STOCK_ANALYST = {
     "targetMean": 370.89,
     "targetHigh": 435.0,
     "targetLow": 287.0,
-    "price": 321.5,
+    "price": 321.61,
     "currency": "USD"
   },
   "ASX": {
@@ -2167,7 +2167,7 @@ window.STOCK_ANALYST = {
     "targetMean": 52.99,
     "targetHigh": 58.0,
     "targetLow": 49.1,
-    "price": 31.22,
+    "price": 31.2,
     "currency": "USD"
   },
   "HOOD": {
@@ -2177,7 +2177,7 @@ window.STOCK_ANALYST = {
     "targetMean": 121.0,
     "targetHigh": 170.0,
     "targetLow": 59.0,
-    "price": 69.2,
+    "price": 67.13,
     "currency": "USD"
   },
   "SPG": {
@@ -2187,7 +2187,7 @@ window.STOCK_ANALYST = {
     "targetMean": 242.82,
     "targetHigh": 275.0,
     "targetLow": 216.5,
-    "price": 226.16,
+    "price": 227.78,
     "currency": "USD"
   },
   "FIX": {
@@ -2197,17 +2197,17 @@ window.STOCK_ANALYST = {
     "targetMean": 1694.75,
     "targetHigh": 2053.0,
     "targetLow": 1050.0,
-    "price": 1078.59,
+    "price": 1098.47,
     "currency": "USD"
   },
   "MFC": {
     "rating": "buy",
     "ratingMean": 2.13,
     "numAnalysts": 1,
-    "targetMean": 34.43,
-    "targetHigh": 34.43,
-    "targetLow": 34.43,
-    "price": 40.16,
+    "targetMean": 34.34,
+    "targetHigh": 34.34,
+    "targetLow": 34.34,
+    "price": 39.49,
     "currency": "USD"
   },
   "B": {
@@ -2217,37 +2217,37 @@ window.STOCK_ANALYST = {
     "targetMean": 48.46,
     "targetHigh": 58.5,
     "targetLow": 30.0,
-    "price": 34.87,
+    "price": 35.25,
     "currency": "USD"
   },
   "FTNT": {
     "rating": "hold",
-    "ratingMean": 2.86,
+    "ratingMean": 2.88,
     "numAnalysts": 37,
     "targetMean": 149.14,
     "targetHigh": 240.0,
     "targetLow": 110.0,
-    "price": 171.39,
+    "price": 173.11,
     "currency": "USD"
   },
   "MSTR": {
     "rating": "strong_buy",
     "ratingMean": 1.25,
     "numAnalysts": 15,
-    "targetMean": 229.6,
+    "targetMean": 224.27,
     "targetHigh": 435.0,
     "targetLow": 160.0,
-    "price": 64.33,
+    "price": 60.16,
     "currency": "USD"
   },
   "RACE": {
     "rating": "strong_buy",
     "ratingMean": 1.5,
     "numAnalysts": 12,
-    "targetMean": 457.08,
-    "targetHigh": 503.63,
-    "targetLow": 402.53,
-    "price": 399.76,
+    "targetMean": 455.4,
+    "targetHigh": 501.78,
+    "targetLow": 401.05,
+    "price": 409.04,
     "currency": "USD"
   },
   "KEYS": {
@@ -2257,7 +2257,7 @@ window.STOCK_ANALYST = {
     "targetMean": 388.17,
     "targetHigh": 464.0,
     "targetLow": 340.0,
-    "price": 287.78,
+    "price": 295.84,
     "currency": "USD"
   },
   "DB": {
@@ -2267,7 +2267,7 @@ window.STOCK_ANALYST = {
     "targetMean": 40.0,
     "targetHigh": 43.0,
     "targetLow": 37.0,
-    "price": 32.11,
+    "price": 31.64,
     "currency": "USD"
   },
   "AZO": {
@@ -2277,17 +2277,17 @@ window.STOCK_ANALYST = {
     "targetMean": 3631.36,
     "targetHigh": 4450.0,
     "targetLow": 3045.0,
-    "price": 3162.05,
+    "price": 3165.59,
     "currency": "USD"
   },
   "FANG": {
     "rating": "strong_buy",
     "ratingMean": 1.5,
     "numAnalysts": 30,
-    "targetMean": 236.13,
+    "targetMean": 235.37,
     "targetHigh": 265.0,
     "targetLow": 185.0,
-    "price": 180.5,
+    "price": 170.04,
     "currency": "USD"
   },
   "LHX": {
@@ -2297,27 +2297,27 @@ window.STOCK_ANALYST = {
     "targetMean": 329.0,
     "targetHigh": 402.0,
     "targetLow": 252.0,
-    "price": 265.06,
+    "price": 265.89,
     "currency": "USD"
   },
   "OXY": {
     "rating": "buy",
     "ratingMean": 2.28,
     "numAnalysts": 28,
-    "targetMean": 70.39,
+    "targetMean": 70.04,
     "targetHigh": 90.0,
     "targetLow": 60.0,
-    "price": 52.58,
+    "price": 50.11,
     "currency": "USD"
   },
   "AFL": {
     "rating": "hold",
     "ratingMean": 3.2,
     "numAnalysts": 15,
-    "targetMean": 121.27,
+    "targetMean": 121.73,
     "targetHigh": 143.0,
     "targetLow": 101.0,
-    "price": 119.77,
+    "price": 117.03,
     "currency": "USD"
   },
   "MPLX": {
@@ -2327,17 +2327,17 @@ window.STOCK_ANALYST = {
     "targetMean": 62.62,
     "targetHigh": 73.0,
     "targetLow": 54.0,
-    "price": 58.84,
+    "price": 57.27,
     "currency": "USD"
   },
   "WPM": {
     "rating": "strong_buy",
     "ratingMean": 1.31,
     "numAnalysts": 10,
-    "targetMean": 169.82,
+    "targetMean": 169.32,
     "targetHigh": 215.0,
     "targetLow": 145.0,
-    "price": 132.85,
+    "price": 133.46,
     "currency": "USD"
   },
   "D": {
@@ -2347,7 +2347,7 @@ window.STOCK_ANALYST = {
     "targetMean": 70.83,
     "targetHigh": 87.0,
     "targetLow": 63.0,
-    "price": 65.67,
+    "price": 63.72,
     "currency": "USD"
   },
   "ALL": {
@@ -2357,17 +2357,17 @@ window.STOCK_ANALYST = {
     "targetMean": 279.59,
     "targetHigh": 370.0,
     "targetLow": 191.0,
-    "price": 260.53,
+    "price": 251.04,
     "currency": "USD"
   },
   "CVNA": {
     "rating": "buy",
     "ratingMean": 1.96,
     "numAnalysts": 22,
-    "targetMean": 81.45,
+    "targetMean": 82.0,
     "targetHigh": 100.0,
     "targetLow": 63.0,
-    "price": 74.27,
+    "price": 77.97,
     "currency": "USD"
   },
   "CVE": {
@@ -2377,17 +2377,17 @@ window.STOCK_ANALYST = {
     "targetMean": 36.16,
     "targetHigh": 38.0,
     "targetLow": 34.33,
-    "price": 27.45,
+    "price": 25.62,
     "currency": "USD"
   },
   "GWW": {
     "rating": "hold",
     "ratingMean": 2.79,
     "numAnalysts": 14,
-    "targetMean": 1473.43,
+    "targetMean": 1498.43,
     "targetHigh": 1800.0,
-    "targetLow": 1180.0,
-    "price": 1428.65,
+    "targetLow": 1280.0,
+    "price": 1425.41,
     "currency": "USD"
   },
   "TER": {
@@ -2397,17 +2397,17 @@ window.STOCK_ANALYST = {
     "targetMean": 394.0,
     "targetHigh": 550.0,
     "targetLow": 240.0,
-    "price": 211.44,
+    "price": 225.77,
     "currency": "USD"
   },
   "PSA": {
     "rating": "hold",
     "ratingMean": 2.55,
     "numAnalysts": 18,
-    "targetMean": 346.56,
+    "targetMean": 348.28,
     "targetHigh": 392.0,
     "targetLow": 285.0,
-    "price": 330.53,
+    "price": 330.56,
     "currency": "USD"
   },
   "AME": {
@@ -2417,7 +2417,7 @@ window.STOCK_ANALYST = {
     "targetMean": 286.05,
     "targetHigh": 329.0,
     "targetLow": 217.0,
-    "price": 224.42,
+    "price": 228.97,
     "currency": "USD"
   },
   "SE": {
@@ -2427,17 +2427,17 @@ window.STOCK_ANALYST = {
     "targetMean": 128.41,
     "targetHigh": 170.0,
     "targetLow": 70.0,
-    "price": 69.48,
+    "price": 73.3,
     "currency": "USD"
   },
   "VST": {
     "rating": "strong_buy",
     "ratingMean": 1.36,
     "numAnalysts": 23,
-    "targetMean": 197.23,
+    "targetMean": 197.49,
     "targetHigh": 270.0,
     "targetLow": 106.0,
-    "price": 131.62,
+    "price": 125.45,
     "currency": "USD"
   },
   "NDAQ": {
@@ -2447,7 +2447,7 @@ window.STOCK_ANALYST = {
     "targetMean": 119.44,
     "targetHigh": 160.0,
     "targetLow": 87.0,
-    "price": 112.17,
+    "price": 111.33,
     "currency": "USD"
   },
   "ADSK": {
@@ -2457,7 +2457,7 @@ window.STOCK_ANALYST = {
     "targetMean": 308.42,
     "targetHigh": 370.0,
     "targetLow": 215.0,
-    "price": 230.95,
+    "price": 229.44,
     "currency": "USD"
   },
   "XEL": {
@@ -2467,7 +2467,7 @@ window.STOCK_ANALYST = {
     "targetMean": 90.92,
     "targetHigh": 103.0,
     "targetLow": 76.0,
-    "price": 77.9,
+    "price": 75.51,
     "currency": "USD"
   },
   "NUE": {
@@ -2477,7 +2477,7 @@ window.STOCK_ANALYST = {
     "targetMean": 305.5,
     "targetHigh": 345.0,
     "targetLow": 226.0,
-    "price": 252.93,
+    "price": 251.41,
     "currency": "USD"
   },
   "MCHP": {
@@ -2487,7 +2487,7 @@ window.STOCK_ANALYST = {
     "targetMean": 85.08,
     "targetHigh": 120.0,
     "targetLow": 62.0,
-    "price": 57.2,
+    "price": 59.5,
     "currency": "USD"
   },
   "EA": {
@@ -2502,12 +2502,12 @@ window.STOCK_ANALYST = {
   },
   "INFY": {
     "rating": "hold",
-    "ratingMean": 2.6,
+    "ratingMean": 2.67,
     "numAnalysts": 13,
     "targetMean": 12.43,
     "targetHigh": 15.0,
     "targetLow": 10.4,
-    "price": 13.02,
+    "price": 12.88,
     "currency": "USD"
   },
   "COIN": {
@@ -2517,7 +2517,7 @@ window.STOCK_ANALYST = {
     "targetMean": 179.25,
     "targetHigh": 280.0,
     "targetLow": 85.0,
-    "price": 100.59,
+    "price": 97.53,
     "currency": "USD"
   },
   "DDOG": {
@@ -2527,7 +2527,7 @@ window.STOCK_ANALYST = {
     "targetMean": 268.24,
     "targetHigh": 330.0,
     "targetLow": 168.75,
-    "price": 174.41,
+    "price": 165.35,
     "currency": "USD"
   },
   "ZTS": {
@@ -2537,7 +2537,7 @@ window.STOCK_ANALYST = {
     "targetMean": 90.08,
     "targetHigh": 115.0,
     "targetLow": 73.0,
-    "price": 81.82,
+    "price": 81.4,
     "currency": "USD"
   },
   "STM": {
@@ -2547,7 +2547,7 @@ window.STOCK_ANALYST = {
     "targetMean": 68.88,
     "targetHigh": 90.0,
     "targetLow": 50.0,
-    "price": 39.62,
+    "price": 41.29,
     "currency": "USD"
   },
   "CLS": {
@@ -2557,7 +2557,7 @@ window.STOCK_ANALYST = {
     "targetMean": 454.3,
     "targetHigh": 535.0,
     "targetLow": 340.0,
-    "price": 198.4,
+    "price": 202.33,
     "currency": "USD"
   },
   "SNOW": {
@@ -2567,17 +2567,17 @@ window.STOCK_ANALYST = {
     "targetMean": 433.41,
     "targetHigh": 540.0,
     "targetLow": 300.0,
-    "price": 279.39,
+    "price": 265.0,
     "currency": "USD"
   },
   "AU": {
     "rating": "buy",
     "ratingMean": 1.7,
     "numAnalysts": 10,
-    "targetMean": 109.3,
+    "targetMean": 109.1,
     "targetHigh": 123.0,
-    "targetLow": 76.0,
-    "price": 77.29,
+    "targetLow": 74.0,
+    "price": 78.35,
     "currency": "USD"
   },
   "GRMN": {
@@ -2587,7 +2587,7 @@ window.STOCK_ANALYST = {
     "targetMean": 300.75,
     "targetHigh": 370.0,
     "targetLow": 230.0,
-    "price": 277.92,
+    "price": 275.48,
     "currency": "USD"
   },
   "EBAY": {
@@ -2597,7 +2597,7 @@ window.STOCK_ANALYST = {
     "targetMean": 127.26,
     "targetHigh": 153.0,
     "targetLow": 75.0,
-    "price": 101.42,
+    "price": 105.62,
     "currency": "USD"
   },
   "CAH": {
@@ -2607,7 +2607,7 @@ window.STOCK_ANALYST = {
     "targetMean": 300.8,
     "targetHigh": 330.0,
     "targetLow": 260.0,
-    "price": 267.83,
+    "price": 267.29,
     "currency": "USD"
   },
   "ROK": {
@@ -2617,7 +2617,7 @@ window.STOCK_ANALYST = {
     "targetMean": 444.84,
     "targetHigh": 520.0,
     "targetLow": 295.0,
-    "price": 384.37,
+    "price": 386.16,
     "currency": "USD"
   },
   "RKLB": {
@@ -2627,7 +2627,7 @@ window.STOCK_ANALYST = {
     "targetMean": 90.32,
     "targetHigh": 127.0,
     "targetLow": 40.0,
-    "price": 56.67,
+    "price": 55.84,
     "currency": "USD"
   },
   "PYPL": {
@@ -2637,7 +2637,7 @@ window.STOCK_ANALYST = {
     "targetMean": 57.08,
     "targetHigh": 80.0,
     "targetLow": 36.0,
-    "price": 54.56,
+    "price": 55.49,
     "currency": "USD"
   },
   "DAL": {
@@ -2647,7 +2647,7 @@ window.STOCK_ANALYST = {
     "targetMean": 102.15,
     "targetHigh": 125.0,
     "targetLow": 53.0,
-    "price": 80.16,
+    "price": 85.58,
     "currency": "USD"
   },
   "IDXX": {
@@ -2657,7 +2657,7 @@ window.STOCK_ANALYST = {
     "targetMean": 724.67,
     "targetHigh": 810.0,
     "targetLow": 470.0,
-    "price": 707.59,
+    "price": 710.58,
     "currency": "USD"
   },
   "DEO": {
@@ -2667,7 +2667,7 @@ window.STOCK_ANALYST = {
     "targetMean": 110.71,
     "targetHigh": 133.0,
     "targetLow": 83.0,
-    "price": 102.18,
+    "price": 101.62,
     "currency": "USD"
   },
   "MT": {
@@ -2677,7 +2677,7 @@ window.STOCK_ANALYST = {
     "targetMean": 76.76,
     "targetHigh": 90.0,
     "targetLow": 63.0,
-    "price": 59.06,
+    "price": 59.01,
     "currency": "USD"
   },
   "YUM": {
@@ -2687,17 +2687,17 @@ window.STOCK_ANALYST = {
     "targetMean": 175.92,
     "targetHigh": 200.0,
     "targetLow": 153.0,
-    "price": 167.96,
+    "price": 169.13,
     "currency": "USD"
   },
   "ODFL": {
     "rating": "buy",
-    "ratingMean": 2.12,
+    "ratingMean": 2.08,
     "numAnalysts": 21,
     "targetMean": 212.19,
     "targetHigh": 245.0,
     "targetLow": 158.0,
-    "price": 168.76,
+    "price": 169.13,
     "currency": "USD"
   },
   "MSCI": {
@@ -2707,7 +2707,7 @@ window.STOCK_ANALYST = {
     "targetMean": 700.56,
     "targetHigh": 760.0,
     "targetLow": 585.0,
-    "price": 647.19,
+    "price": 640.46,
     "currency": "USD"
   },
   "XYZ": {
@@ -2717,17 +2717,17 @@ window.STOCK_ANALYST = {
     "targetMean": 101.16,
     "targetHigh": 125.0,
     "targetLow": 80.0,
-    "price": 73.7,
+    "price": 74.63,
     "currency": "USD"
   },
   "DHI": {
     "rating": "hold",
     "ratingMean": 2.81,
     "numAnalysts": 14,
-    "targetMean": 148.5,
+    "targetMean": 148.14,
     "targetHigh": 186.0,
     "targetLow": 114.0,
-    "price": 143.23,
+    "price": 143.67,
     "currency": "USD"
   },
   "BDX": {
@@ -2737,17 +2737,17 @@ window.STOCK_ANALYST = {
     "targetMean": 228.47,
     "targetHigh": 252.0,
     "targetLow": 195.0,
-    "price": 205.3,
+    "price": 209.73,
     "currency": "USD"
   },
   "CMG": {
     "rating": "buy",
     "ratingMean": 1.83,
     "numAnalysts": 31,
-    "targetMean": 41.1,
+    "targetMean": 41.29,
     "targetHigh": 53.0,
     "targetLow": 32.0,
-    "price": 39.4,
+    "price": 40.01,
     "currency": "USD"
   },
   "AIG": {
@@ -2757,7 +2757,7 @@ window.STOCK_ANALYST = {
     "targetMean": 89.1,
     "targetHigh": 103.0,
     "targetLow": 80.0,
-    "price": 75.69,
+    "price": 74.5,
     "currency": "USD"
   },
   "KR": {
@@ -2767,7 +2767,7 @@ window.STOCK_ANALYST = {
     "targetMean": 72.96,
     "targetHigh": 85.0,
     "targetLow": 61.0,
-    "price": 67.63,
+    "price": 66.92,
     "currency": "USD"
   },
   "TRI": {
@@ -2777,37 +2777,37 @@ window.STOCK_ANALYST = {
     "targetMean": 128.58,
     "targetHigh": 146.0,
     "targetLow": 112.0,
-    "price": 106.39,
+    "price": 105.0,
     "currency": "USD"
   },
   "BIDU": {
     "rating": "buy",
     "ratingMean": 1.67,
     "numAnalysts": 31,
-    "targetMean": 117.22,
-    "targetHigh": 207.95,
-    "targetLow": 70.03,
-    "price": 61.57,
+    "targetMean": 117.07,
+    "targetHigh": 207.68,
+    "targetLow": 69.94,
+    "price": 65.84,
     "currency": "USD"
   },
   "ED": {
     "rating": "hold",
     "ratingMean": 3.21,
     "numAnalysts": 17,
-    "targetMean": 113.5,
+    "targetMean": 113.62,
     "targetHigh": 134.0,
     "targetLow": 97.0,
-    "price": 118.77,
+    "price": 116.56,
     "currency": "USD"
   },
   "JD": {
     "rating": "strong_buy",
     "ratingMean": 1.49,
     "numAnalysts": 35,
-    "targetMean": 36.77,
-    "targetHigh": 48.99,
-    "targetLow": 23.01,
-    "price": 26.38,
+    "targetMean": 36.72,
+    "targetHigh": 48.93,
+    "targetLow": 22.98,
+    "price": 27.25,
     "currency": "USD"
   },
   "TTWO": {
@@ -2817,7 +2817,7 @@ window.STOCK_ANALYST = {
     "targetMean": 290.14,
     "targetHigh": 350.0,
     "targetLow": 170.0,
-    "price": 225.8,
+    "price": 231.96,
     "currency": "USD"
   },
   "ALNY": {
@@ -2827,7 +2827,7 @@ window.STOCK_ANALYST = {
     "targetMean": 284.37,
     "targetHigh": 410.0,
     "targetLow": 180.0,
-    "price": 173.52,
+    "price": 170.96,
     "currency": "USD"
   },
   "NBIS": {
@@ -2837,17 +2837,17 @@ window.STOCK_ANALYST = {
     "targetMean": 224.95,
     "targetHigh": 380.0,
     "targetLow": 84.0,
-    "price": 90.23,
+    "price": 84.29,
     "currency": "USD"
   },
   "CCI": {
     "rating": "buy",
     "ratingMean": 2.17,
     "numAnalysts": 22,
-    "targetMean": 94.02,
+    "targetMean": 94.15,
     "targetHigh": 120.0,
     "targetLow": 80.0,
-    "price": 86.18,
+    "price": 85.61,
     "currency": "USD"
   },
   "KB": {
@@ -2857,17 +2857,17 @@ window.STOCK_ANALYST = {
     "targetMean": 169.01,
     "targetHigh": 169.01,
     "targetLow": 169.01,
-    "price": 112.49,
+    "price": 107.92,
     "currency": "USD"
   },
   "GFI": {
     "rating": "buy",
     "ratingMean": 1.88,
     "numAnalysts": 8,
-    "targetMean": 46.59,
+    "targetMean": 47.21,
     "targetHigh": 54.0,
     "targetLow": 38.0,
-    "price": 37.31,
+    "price": 38.18,
     "currency": "USD"
   },
   "HPE": {
@@ -2877,17 +2877,17 @@ window.STOCK_ANALYST = {
     "targetMean": 64.39,
     "targetHigh": 88.0,
     "targetLow": 50.0,
-    "price": 43.76,
+    "price": 42.14,
     "currency": "USD"
   },
   "IRM": {
     "rating": "buy",
-    "ratingMean": 1.67,
+    "ratingMean": 1.77,
     "numAnalysts": 11,
-    "targetMean": 138.73,
+    "targetMean": 138.91,
     "targetHigh": 155.0,
     "targetLow": 124.0,
-    "price": 102.16,
+    "price": 102.46,
     "currency": "USD"
   },
   "PUK": {
@@ -2897,7 +2897,7 @@ window.STOCK_ANALYST = {
     "targetMean": 37.62,
     "targetHigh": 42.03,
     "targetLow": 33.0,
-    "price": 24.43,
+    "price": 23.73,
     "currency": "USD"
   },
   "LYV": {
@@ -2907,7 +2907,7 @@ window.STOCK_ANALYST = {
     "targetMean": 204.33,
     "targetHigh": 221.0,
     "targetLow": 145.0,
-    "price": 193.38,
+    "price": 195.93,
     "currency": "USD"
   },
   "CPNG": {
@@ -2917,7 +2917,7 @@ window.STOCK_ANALYST = {
     "targetMean": 22.53,
     "targetHigh": 32.0,
     "targetLow": 11.0,
-    "price": 17.15,
+    "price": 17.34,
     "currency": "USD"
   },
   "HSY": {
@@ -2927,7 +2927,7 @@ window.STOCK_ANALYST = {
     "targetMean": 180.81,
     "targetHigh": 228.0,
     "targetLow": 154.0,
-    "price": 178.69,
+    "price": 179.65,
     "currency": "USD"
   },
   "CCL": {
@@ -2937,7 +2937,7 @@ window.STOCK_ANALYST = {
     "targetMean": 34.04,
     "targetHigh": 43.0,
     "targetLow": 23.0,
-    "price": 29.11,
+    "price": 29.46,
     "currency": "USD"
   },
   "JBL": {
@@ -2947,7 +2947,7 @@ window.STOCK_ANALYST = {
     "targetMean": 400.0,
     "targetHigh": 475.0,
     "targetLow": 270.0,
-    "price": 231.06,
+    "price": 233.01,
     "currency": "USD"
   },
   "ADM": {
@@ -2957,7 +2957,7 @@ window.STOCK_ANALYST = {
     "targetMean": 76.2,
     "targetHigh": 95.0,
     "targetLow": 60.0,
-    "price": 63.06,
+    "price": 61.86,
     "currency": "USD"
   },
   "ALC": {
@@ -2967,7 +2967,7 @@ window.STOCK_ANALYST = {
     "targetMean": 80.02,
     "targetHigh": 103.0,
     "targetLow": 59.0,
-    "price": 72.21,
+    "price": 73.74,
     "currency": "USD"
   },
   "NTR": {
@@ -2977,7 +2977,7 @@ window.STOCK_ANALYST = {
     "targetMean": 77.37,
     "targetHigh": 90.0,
     "targetLow": 63.0,
-    "price": 66.19,
+    "price": 64.36,
     "currency": "USD"
   },
   "LVS": {
@@ -2987,7 +2987,7 @@ window.STOCK_ANALYST = {
     "targetMean": 49.15,
     "targetHigh": 60.0,
     "targetLow": 37.0,
-    "price": 36.91,
+    "price": 37.85,
     "currency": "USD"
   },
   "SYY": {
@@ -2997,27 +2997,27 @@ window.STOCK_ANALYST = {
     "targetMean": 91.25,
     "targetHigh": 102.0,
     "targetLow": 78.0,
-    "price": 79.15,
+    "price": 78.15,
     "currency": "USD"
   },
   "KGC": {
     "rating": "buy",
     "ratingMean": 1.89,
     "numAnalysts": 10,
-    "targetMean": 29.25,
+    "targetMean": 29.15,
     "targetHigh": 39.0,
     "targetLow": 10.0,
-    "price": 18.98,
+    "price": 19.15,
     "currency": "USD"
   },
   "HAL": {
     "rating": "buy",
     "ratingMean": 1.68,
     "numAnalysts": 25,
-    "targetMean": 43.48,
+    "targetMean": 43.08,
     "targetHigh": 51.0,
     "targetLow": 29.0,
-    "price": 30.23,
+    "price": 27.82,
     "currency": "USD"
   },
   "PRU": {
@@ -3027,17 +3027,17 @@ window.STOCK_ANALYST = {
     "targetMean": 115.88,
     "targetHigh": 136.0,
     "targetLow": 98.0,
-    "price": 109.08,
+    "price": 105.94,
     "currency": "USD"
   },
   "CRDO": {
     "rating": "strong_buy",
-    "ratingMean": 1.35,
-    "numAnalysts": 19,
-    "targetMean": 206.59,
+    "ratingMean": 1.33,
+    "numAnalysts": 20,
+    "targetMean": 202.86,
     "targetHigh": 310.0,
     "targetLow": 125.0,
-    "price": 86.78,
+    "price": 88.39,
     "currency": "USD"
   },
   "HBAN": {
@@ -3047,17 +3047,17 @@ window.STOCK_ANALYST = {
     "targetMean": 18.53,
     "targetHigh": 22.5,
     "targetLow": 16.0,
-    "price": 13.54,
+    "price": 12.64,
     "currency": "USD"
   },
   "TCOM": {
     "rating": "strong_buy",
     "ratingMean": 1.46,
     "numAnalysts": 29,
-    "targetMean": 56.34,
-    "targetHigh": 68.42,
-    "targetLow": 41.98,
-    "price": 42.61,
+    "targetMean": 56.27,
+    "targetHigh": 68.33,
+    "targetLow": 41.92,
+    "price": 44.26,
     "currency": "USD"
   },
   "PAYX": {
@@ -3067,7 +3067,7 @@ window.STOCK_ANALYST = {
     "targetMean": 117.5,
     "targetHigh": 150.0,
     "targetLow": 96.0,
-    "price": 112.68,
+    "price": 110.62,
     "currency": "USD"
   },
   "WDAY": {
@@ -3077,7 +3077,7 @@ window.STOCK_ANALYST = {
     "targetMean": 200.69,
     "targetHigh": 275.0,
     "targetLow": 92.0,
-    "price": 166.35,
+    "price": 163.99,
     "currency": "USD"
   },
   "NRG": {
@@ -3087,17 +3087,17 @@ window.STOCK_ANALYST = {
     "targetMean": 154.35,
     "targetHigh": 221.0,
     "targetLow": 104.0,
-    "price": 98.23,
+    "price": 96.77,
     "currency": "USD"
   },
   "AXON": {
     "rating": "buy",
-    "ratingMean": 1.71,
-    "numAnalysts": 19,
-    "targetMean": 527.21,
+    "ratingMean": 1.76,
+    "numAnalysts": 20,
+    "targetMean": 521.85,
     "targetHigh": 700.0,
     "targetLow": 380.0,
-    "price": 385.31,
+    "price": 394.08,
     "currency": "USD"
   },
   "A": {
@@ -3107,27 +3107,27 @@ window.STOCK_ANALYST = {
     "targetMean": 201.13,
     "targetHigh": 225.0,
     "targetLow": 167.0,
-    "price": 176.63,
+    "price": 176.13,
     "currency": "USD"
   },
   "RBLX": {
     "rating": "buy",
-    "ratingMean": 2.31,
+    "ratingMean": 2.25,
     "numAnalysts": 35,
-    "targetMean": 53.2,
-    "targetHigh": 83.0,
+    "targetMean": 55.15,
+    "targetHigh": 86.0,
     "targetLow": 32.0,
-    "price": 69.66,
+    "price": 71.58,
     "currency": "USD"
   },
   "RDDT": {
     "rating": "buy",
     "ratingMean": 2.18,
     "numAnalysts": 30,
-    "targetMean": 143.46,
+    "targetMean": 142.12,
     "targetHigh": 272.0,
     "targetLow": 85.0,
-    "price": 93.52,
+    "price": 94.78,
     "currency": "USD"
   },
   "MTB": {
@@ -3137,27 +3137,27 @@ window.STOCK_ANALYST = {
     "targetMean": 245.98,
     "targetHigh": 294.0,
     "targetLow": 198.0,
-    "price": 195.01,
+    "price": 190.81,
     "currency": "USD"
   },
   "VICI": {
     "rating": "buy",
     "ratingMean": 1.88,
     "numAnalysts": 24,
-    "targetMean": 29.53,
+    "targetMean": 29.49,
     "targetHigh": 35.0,
     "targetLow": 24.0,
-    "price": 23.88,
+    "price": 23.84,
     "currency": "USD"
   },
   "DVN": {
     "rating": "strong_buy",
     "ratingMean": 1.31,
     "numAnalysts": 28,
-    "targetMean": 59.0,
+    "targetMean": 58.86,
     "targetHigh": 65.0,
     "targetLow": 44.0,
-    "price": 43.08,
+    "price": 40.91,
     "currency": "USD"
   },
   "ATO": {
@@ -3167,17 +3167,17 @@ window.STOCK_ANALYST = {
     "targetMean": 183.91,
     "targetHigh": 201.0,
     "targetLow": 167.0,
-    "price": 168.17,
+    "price": 164.54,
     "currency": "USD"
   },
   "MTZ": {
     "rating": "strong_buy",
-    "ratingMean": 1.26,
+    "ratingMean": 1.3,
     "numAnalysts": 23,
     "targetMean": 294.65,
     "targetHigh": 500.0,
     "targetLow": 220.0,
-    "price": 165.69,
+    "price": 168.63,
     "currency": "USD"
   },
   "UMC": {
@@ -3187,7 +3187,7 @@ window.STOCK_ANALYST = {
     "targetMean": 16.9,
     "targetHigh": 23.91,
     "targetLow": 13.0,
-    "price": 13.06,
+    "price": 13.14,
     "currency": "USD"
   },
   "ZM": {
@@ -3197,17 +3197,17 @@ window.STOCK_ANALYST = {
     "targetMean": 113.12,
     "targetHigh": 137.0,
     "targetLow": 79.0,
-    "price": 88.31,
+    "price": 87.23,
     "currency": "USD"
   },
   "DOV": {
     "rating": "buy",
     "ratingMean": 1.65,
     "numAnalysts": 20,
-    "targetMean": 236.85,
+    "targetMean": 234.65,
     "targetHigh": 284.0,
     "targetLow": 178.0,
-    "price": 195.63,
+    "price": 195.6,
     "currency": "USD"
   },
   "RJF": {
@@ -3217,7 +3217,7 @@ window.STOCK_ANALYST = {
     "targetMean": 180.86,
     "targetHigh": 205.0,
     "targetLow": 160.0,
-    "price": 154.01,
+    "price": 151.92,
     "currency": "USD"
   },
   "EXPE": {
@@ -3227,7 +3227,7 @@ window.STOCK_ANALYST = {
     "targetMean": 330.06,
     "targetHigh": 430.0,
     "targetLow": 235.0,
-    "price": 248.29,
+    "price": 256.17,
     "currency": "USD"
   },
   "UAL": {
@@ -3237,14 +3237,14 @@ window.STOCK_ANALYST = {
     "targetMean": 151.52,
     "targetHigh": 203.0,
     "targetLow": 98.0,
-    "price": 102.15,
+    "price": 113.19,
     "currency": "USD"
   },
   "EXR": {
     "rating": "buy",
     "ratingMean": 2.19,
     "numAnalysts": 20,
-    "targetMean": 165.95,
+    "targetMean": 166.55,
     "targetHigh": 184.0,
     "targetLow": 140.0,
     "price": 157.63,
@@ -3257,17 +3257,17 @@ window.STOCK_ANALYST = {
     "targetMean": 264.33,
     "targetHigh": 320.0,
     "targetLow": 210.0,
-    "price": 231.33,
+    "price": 237.14,
     "currency": "USD"
   },
   "OTIS": {
     "rating": "buy",
-    "ratingMean": 2.4,
+    "ratingMean": 2.33,
     "numAnalysts": 13,
-    "targetMean": 88.31,
-    "targetHigh": 105.0,
+    "targetMean": 87.23,
+    "targetHigh": 100.0,
     "targetLow": 73.0,
-    "price": 71.72,
+    "price": 70.95,
     "currency": "USD"
   },
   "EC": {
@@ -3277,7 +3277,7 @@ window.STOCK_ANALYST = {
     "targetMean": 15.6,
     "targetHigh": 19.0,
     "targetLow": 10.6,
-    "price": 12.7,
+    "price": 12.73,
     "currency": "USD"
   },
   "DOW": {
@@ -3287,7 +3287,7 @@ window.STOCK_ANALYST = {
     "targetMean": 34.39,
     "targetHigh": 41.0,
     "targetLow": 29.0,
-    "price": 27.01,
+    "price": 25.61,
     "currency": "USD"
   },
   "TPR": {
@@ -3297,7 +3297,7 @@ window.STOCK_ANALYST = {
     "targetMean": 164.25,
     "targetHigh": 211.0,
     "targetLow": 102.0,
-    "price": 119.97,
+    "price": 120.92,
     "currency": "USD"
   },
   "EL": {
@@ -3307,17 +3307,17 @@ window.STOCK_ANALYST = {
     "targetMean": 116.56,
     "targetHigh": 132.0,
     "targetLow": 70.0,
-    "price": 107.24,
+    "price": 109.16,
     "currency": "USD"
   },
   "HUM": {
     "rating": "buy",
     "ratingMean": 1.65,
     "numAnalysts": 25,
-    "targetMean": 508.92,
-    "targetHigh": 602.0,
+    "targetMean": 520.44,
+    "targetHigh": 621.0,
     "targetLow": 280.0,
-    "price": 425.25,
+    "price": 414.77,
     "currency": "USD"
   },
   "TWLO": {
@@ -3327,7 +3327,7 @@ window.STOCK_ANALYST = {
     "targetMean": 264.8,
     "targetHigh": 325.0,
     "targetLow": 165.0,
-    "price": 169.13,
+    "price": 165.49,
     "currency": "USD"
   },
   "BIIB": {
@@ -3337,7 +3337,7 @@ window.STOCK_ANALYST = {
     "targetMean": 286.51,
     "targetHigh": 375.0,
     "targetLow": 175.0,
-    "price": 301.41,
+    "price": 301.84,
     "currency": "USD"
   },
   "XYL": {
@@ -3357,7 +3357,7 @@ window.STOCK_ANALYST = {
     "targetMean": 68.32,
     "targetHigh": 75.0,
     "targetLow": 62.0,
-    "price": 55.67,
+    "price": 59.54,
     "currency": "USD"
   },
   "FE": {
@@ -3367,7 +3367,7 @@ window.STOCK_ANALYST = {
     "targetMean": 51.54,
     "targetHigh": 56.0,
     "targetLow": 46.0,
-    "price": 45.57,
+    "price": 44.64,
     "currency": "USD"
   },
   "KHC": {
@@ -3377,7 +3377,7 @@ window.STOCK_ANALYST = {
     "targetMean": 25.18,
     "targetHigh": 41.0,
     "targetLow": 20.0,
-    "price": 25.0,
+    "price": 24.57,
     "currency": "USD"
   },
   "CNC": {
@@ -3387,7 +3387,7 @@ window.STOCK_ANALYST = {
     "targetMean": 76.11,
     "targetHigh": 90.0,
     "targetLow": 62.0,
-    "price": 61.85,
+    "price": 60.89,
     "currency": "USD"
   },
   "FOX": {
@@ -3397,7 +3397,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 63.46,
+    "price": 63.19,
     "currency": "USD"
   },
   "FOXA": {
@@ -3407,7 +3407,7 @@ window.STOCK_ANALYST = {
     "targetMean": 80.42,
     "targetHigh": 125.0,
     "targetLow": 60.0,
-    "price": 70.79,
+    "price": 70.47,
     "currency": "USD"
   },
   "SYF": {
@@ -3417,7 +3417,7 @@ window.STOCK_ANALYST = {
     "targetMean": 85.38,
     "targetHigh": 103.0,
     "targetLow": 63.0,
-    "price": 63.32,
+    "price": 62.47,
     "currency": "USD"
   },
   "FN": {
@@ -3427,7 +3427,7 @@ window.STOCK_ANALYST = {
     "targetMean": 531.11,
     "targetHigh": 800.0,
     "targetLow": 364.0,
-    "price": 325.8,
+    "price": 332.9,
     "currency": "USD"
   },
   "DG": {
@@ -3437,7 +3437,7 @@ window.STOCK_ANALYST = {
     "targetMean": 144.87,
     "targetHigh": 178.0,
     "targetLow": 90.0,
-    "price": 134.83,
+    "price": 138.26,
     "currency": "USD"
   },
   "CINF": {
@@ -3447,17 +3447,17 @@ window.STOCK_ANALYST = {
     "targetMean": 192.83,
     "targetHigh": 204.0,
     "targetLow": 179.0,
-    "price": 180.66,
+    "price": 176.46,
     "currency": "USD"
   },
   "PHG": {
     "rating": "hold",
-    "ratingMean": 2.6,
+    "ratingMean": 2.8,
     "numAnalysts": 5,
     "targetMean": 32.28,
     "targetHigh": 41.0,
     "targetLow": 25.0,
-    "price": 27.86,
+    "price": 28.12,
     "currency": "USD"
   },
   "AWK": {
@@ -3467,7 +3467,7 @@ window.STOCK_ANALYST = {
     "targetMean": 141.4,
     "targetHigh": 157.0,
     "targetLow": 125.0,
-    "price": 158.11,
+    "price": 157.89,
     "currency": "USD"
   },
   "CTSH": {
@@ -3477,7 +3477,7 @@ window.STOCK_ANALYST = {
     "targetMean": 70.16,
     "targetHigh": 84.0,
     "targetLow": 47.0,
-    "price": 62.67,
+    "price": 61.42,
     "currency": "USD"
   },
   "VRSN": {
@@ -3487,37 +3487,37 @@ window.STOCK_ANALYST = {
     "targetMean": 347.4,
     "targetHigh": 380.0,
     "targetLow": 290.0,
-    "price": 321.97,
+    "price": 324.75,
     "currency": "USD"
   },
   "BNTX": {
     "rating": "buy",
     "ratingMean": 1.76,
     "numAnalysts": 20,
-    "targetMean": 112.39,
-    "targetHigh": 156.14,
-    "targetLow": 75.94,
-    "price": 89.29,
+    "targetMean": 111.98,
+    "targetHigh": 155.56,
+    "targetLow": 75.66,
+    "price": 88.19,
     "currency": "USD"
   },
   "FTAI": {
     "rating": "strong_buy",
     "ratingMean": 1.33,
     "numAnalysts": 12,
-    "targetMean": 332.92,
+    "targetMean": 334.58,
     "targetHigh": 540.0,
     "targetLow": 250.0,
-    "price": 177.56,
+    "price": 179.43,
     "currency": "USD"
   },
   "LYB": {
     "rating": "hold",
     "ratingMean": 2.85,
     "numAnalysts": 18,
-    "targetMean": 70.72,
+    "targetMean": 70.39,
     "targetHigh": 93.0,
     "targetLow": 58.0,
-    "price": 50.4,
+    "price": 47.41,
     "currency": "USD"
   },
   "FIS": {
@@ -3527,7 +3527,7 @@ window.STOCK_ANALYST = {
     "targetMean": 34.26,
     "targetHigh": 61.0,
     "targetLow": 25.0,
-    "price": 23.32,
+    "price": 22.91,
     "currency": "USD"
   },
   "PPG": {
@@ -3537,7 +3537,7 @@ window.STOCK_ANALYST = {
     "targetMean": 130.14,
     "targetHigh": 140.0,
     "targetLow": 115.0,
-    "price": 118.14,
+    "price": 120.52,
     "currency": "USD"
   },
   "KEY": {
@@ -3547,7 +3547,7 @@ window.STOCK_ANALYST = {
     "targetMean": 24.89,
     "targetHigh": 43.0,
     "targetLow": 22.0,
-    "price": 18.28,
+    "price": 17.91,
     "currency": "USD"
   },
   "DXCM": {
@@ -3557,27 +3557,27 @@ window.STOCK_ANALYST = {
     "targetMean": 97.27,
     "targetHigh": 115.0,
     "targetLow": 78.0,
-    "price": 76.08,
+    "price": 77.64,
     "currency": "USD"
   },
   "JBHT": {
     "rating": "buy",
     "ratingMean": 1.92,
     "numAnalysts": 23,
-    "targetMean": 278.96,
+    "targetMean": 277.48,
     "targetHigh": 330.0,
     "targetLow": 187.0,
-    "price": 223.45,
+    "price": 221.88,
     "currency": "USD"
   },
   "TEAM": {
     "rating": "buy",
     "ratingMean": 1.53,
     "numAnalysts": 32,
-    "targetMean": 218.48,
+    "targetMean": 216.44,
     "targetHigh": 480.0,
     "targetLow": 150.0,
-    "price": 128.5,
+    "price": 122.23,
     "currency": "USD"
   },
   "ULTA": {
@@ -3587,17 +3587,17 @@ window.STOCK_ANALYST = {
     "targetMean": 696.2,
     "targetHigh": 766.0,
     "targetLow": 520.0,
-    "price": 636.55,
+    "price": 637.04,
     "currency": "USD"
   },
   "ALB": {
     "rating": "buy",
     "ratingMean": 1.82,
     "numAnalysts": 21,
-    "targetMean": 134.93,
+    "targetMean": 134.22,
     "targetHigh": 211.0,
     "targetLow": 86.0,
-    "price": 78.16,
+    "price": 78.61,
     "currency": "USD"
   },
   "FSLR": {
@@ -3607,7 +3607,7 @@ window.STOCK_ANALYST = {
     "targetMean": 244.2,
     "targetHigh": 307.0,
     "targetLow": 154.0,
-    "price": 140.74,
+    "price": 144.56,
     "currency": "USD"
   },
   "CHD": {
@@ -3617,7 +3617,7 @@ window.STOCK_ANALYST = {
     "targetMean": 112.17,
     "targetHigh": 125.0,
     "targetLow": 78.0,
-    "price": 111.66,
+    "price": 111.59,
     "currency": "USD"
   },
   "PHM": {
@@ -3627,17 +3627,17 @@ window.STOCK_ANALYST = {
     "targetMean": 135.0,
     "targetHigh": 162.0,
     "targetLow": 100.0,
-    "price": 123.69,
+    "price": 123.96,
     "currency": "USD"
   },
   "AFRM": {
     "rating": "strong_buy",
     "ratingMean": 1.46,
     "numAnalysts": 33,
-    "targetMean": 95.9,
+    "targetMean": 96.29,
     "targetHigh": 115.0,
     "targetLow": 66.0,
-    "price": 61.64,
+    "price": 66.17,
     "currency": "USD"
   },
   "ZS": {
@@ -3647,17 +3647,17 @@ window.STOCK_ANALYST = {
     "targetMean": 259.09,
     "targetHigh": 340.0,
     "targetLow": 170.0,
-    "price": 262.33,
+    "price": 257.98,
     "currency": "USD"
   },
   "TSN": {
     "rating": "buy",
     "ratingMean": 2.5,
     "numAnalysts": 13,
-    "targetMean": 68.15,
+    "targetMean": 68.41,
     "targetHigh": 80.0,
     "targetLow": 56.0,
-    "price": 63.29,
+    "price": 62.74,
     "currency": "USD"
   },
   "TROW": {
@@ -3667,7 +3667,7 @@ window.STOCK_ANALYST = {
     "targetMean": 103.79,
     "targetHigh": 116.0,
     "targetLow": 87.0,
-    "price": 97.44,
+    "price": 96.2,
     "currency": "USD"
   },
   "WIT": {
@@ -3677,7 +3677,7 @@ window.STOCK_ANALYST = {
     "targetMean": 1.74,
     "targetHigh": 2.16,
     "targetLow": 1.58,
-    "price": 2.17,
+    "price": 2.19,
     "currency": "USD"
   },
   "NTAP": {
@@ -3687,7 +3687,7 @@ window.STOCK_ANALYST = {
     "targetMean": 205.8,
     "targetHigh": 260.0,
     "targetLow": 170.0,
-    "price": 172.75,
+    "price": 164.13,
     "currency": "USD"
   },
   "NMR": {
@@ -3697,7 +3697,7 @@ window.STOCK_ANALYST = {
     "targetMean": 10.64,
     "targetHigh": 10.64,
     "targetLow": 10.64,
-    "price": 8.47,
+    "price": 8.4,
     "currency": "USD"
   },
   "RL": {
@@ -3707,17 +3707,17 @@ window.STOCK_ANALYST = {
     "targetMean": 447.65,
     "targetHigh": 529.0,
     "targetLow": 250.0,
-    "price": 381.82,
+    "price": 390.64,
     "currency": "USD"
   },
   "OMC": {
     "rating": "buy",
     "ratingMean": 2.08,
     "numAnalysts": 12,
-    "targetMean": 102.33,
+    "targetMean": 103.58,
     "targetHigh": 130.0,
     "targetLow": 77.0,
-    "price": 91.79,
+    "price": 89.95,
     "currency": "USD"
   },
   "TEF": {
@@ -3734,30 +3734,30 @@ window.STOCK_ANALYST = {
     "rating": "underperform",
     "ratingMean": 3.57,
     "numAnalysts": 15,
-    "targetMean": 76.93,
+    "targetMean": 76.67,
     "targetHigh": 115.0,
     "targetLow": 58.0,
-    "price": 75.84,
+    "price": 75.91,
     "currency": "USD"
   },
   "FUTU": {
     "rating": "strong_buy",
     "ratingMean": 1.37,
     "numAnalysts": 19,
-    "targetMean": 148.1,
-    "targetHigh": 200.42,
-    "targetLow": 103.15,
-    "price": 88.13,
+    "targetMean": 148.12,
+    "targetHigh": 200.45,
+    "targetLow": 103.16,
+    "price": 89.38,
     "currency": "USD"
   },
   "ENTG": {
     "rating": "buy",
     "ratingMean": 1.75,
     "numAnalysts": 15,
-    "targetMean": 185.47,
+    "targetMean": 184.13,
     "targetHigh": 224.0,
     "targetLow": 135.0,
-    "price": 134.61,
+    "price": 141.39,
     "currency": "USD"
   },
   "WSM": {
@@ -3767,7 +3767,7 @@ window.STOCK_ANALYST = {
     "targetMean": 245.67,
     "targetHigh": 287.0,
     "targetLow": 160.0,
-    "price": 183.16,
+    "price": 182.39,
     "currency": "USD"
   },
   "DGX": {
@@ -3777,17 +3777,17 @@ window.STOCK_ANALYST = {
     "targetMean": 258.62,
     "targetHigh": 279.0,
     "targetLow": 235.0,
-    "price": 265.94,
+    "price": 264.44,
     "currency": "USD"
   },
   "MDB": {
     "rating": "strong_buy",
-    "ratingMean": 1.5,
+    "ratingMean": 1.49,
     "numAnalysts": 37,
     "targetMean": 409.81,
     "targetHigh": 560.0,
     "targetLow": 300.0,
-    "price": 260.0,
+    "price": 252.28,
     "currency": "USD"
   },
   "ASTS": {
@@ -3797,7 +3797,7 @@ window.STOCK_ANALYST = {
     "targetMean": 55.68,
     "targetHigh": 108.0,
     "targetLow": 30.0,
-    "price": 24.93,
+    "price": 23.91,
     "currency": "USD"
   },
   "CHTR": {
@@ -3807,17 +3807,17 @@ window.STOCK_ANALYST = {
     "targetMean": 157.5,
     "targetHigh": 345.0,
     "targetLow": 73.0,
-    "price": 174.56,
+    "price": 175.76,
     "currency": "USD"
   },
   "SOFI": {
-    "rating": "hold",
-    "ratingMean": 2.54,
+    "rating": "buy",
+    "ratingMean": 2.5,
     "numAnalysts": 22,
     "targetMean": 20.56,
     "targetHigh": 30.0,
     "targetLow": 12.0,
-    "price": 12.65,
+    "price": 12.74,
     "currency": "USD"
   },
   "CHRW": {
@@ -3827,7 +3827,7 @@ window.STOCK_ANALYST = {
     "targetMean": 179.61,
     "targetHigh": 235.0,
     "targetLow": 131.0,
-    "price": 139.93,
+    "price": 142.94,
     "currency": "USD"
   },
   "ILMN": {
@@ -3837,7 +3837,7 @@ window.STOCK_ANALYST = {
     "targetMean": 250.19,
     "targetHigh": 310.0,
     "targetLow": 165.0,
-    "price": 201.6,
+    "price": 198.65,
     "currency": "USD"
   },
   "AS": {
@@ -3847,7 +3847,7 @@ window.STOCK_ANALYST = {
     "targetMean": 47.82,
     "targetHigh": 67.0,
     "targetLow": 35.0,
-    "price": 29.52,
+    "price": 30.43,
     "currency": "USD"
   },
   "DKS": {
@@ -3857,7 +3857,7 @@ window.STOCK_ANALYST = {
     "targetMean": 167.07,
     "targetHigh": 210.0,
     "targetLow": 99.0,
-    "price": 130.07,
+    "price": 133.66,
     "currency": "USD"
   },
   "BURL": {
@@ -3867,7 +3867,7 @@ window.STOCK_ANALYST = {
     "targetMean": 327.82,
     "targetHigh": 440.0,
     "targetLow": 240.0,
-    "price": 213.71,
+    "price": 220.25,
     "currency": "USD"
   },
   "GPN": {
@@ -3877,7 +3877,7 @@ window.STOCK_ANALYST = {
     "targetMean": 109.62,
     "targetHigh": 194.0,
     "targetLow": 70.0,
-    "price": 86.48,
+    "price": 86.78,
     "currency": "USD"
   },
   "RIVN": {
@@ -3887,7 +3887,7 @@ window.STOCK_ANALYST = {
     "targetMean": 17.79,
     "targetHigh": 25.0,
     "targetLow": 10.0,
-    "price": 11.01,
+    "price": 11.98,
     "currency": "USD"
   },
   "SNA": {
@@ -3897,7 +3897,7 @@ window.STOCK_ANALYST = {
     "targetMean": 399.11,
     "targetHigh": 490.0,
     "targetLow": 340.0,
-    "price": 344.95,
+    "price": 345.05,
     "currency": "USD"
   },
   "EXPD": {
@@ -3907,7 +3907,7 @@ window.STOCK_ANALYST = {
     "targetMean": 206.5,
     "targetHigh": 252.0,
     "targetLow": 115.0,
-    "price": 200.59,
+    "price": 201.22,
     "currency": "USD"
   },
   "PKG": {
@@ -3917,7 +3917,7 @@ window.STOCK_ANALYST = {
     "targetMean": 277.7,
     "targetHigh": 359.0,
     "targetLow": 205.0,
-    "price": 238.67,
+    "price": 240.99,
     "currency": "USD"
   },
   "INCY": {
@@ -3927,7 +3927,7 @@ window.STOCK_ANALYST = {
     "targetMean": 133.56,
     "targetHigh": 157.0,
     "targetLow": 100.0,
-    "price": 116.45,
+    "price": 116.58,
     "currency": "USD"
   },
   "LNT": {
@@ -3937,7 +3937,7 @@ window.STOCK_ANALYST = {
     "targetMean": 77.31,
     "targetHigh": 83.0,
     "targetLow": 68.0,
-    "price": 71.66,
+    "price": 69.66,
     "currency": "USD"
   },
   "HPQ": {
@@ -3947,17 +3947,17 @@ window.STOCK_ANALYST = {
     "targetMean": 27.96,
     "targetHigh": 33.0,
     "targetLow": 20.0,
-    "price": 29.35,
+    "price": 28.39,
     "currency": "USD"
   },
   "DD": {
     "rating": "buy",
     "ratingMean": 1.67,
     "numAnalysts": 17,
-    "targetMean": 172.94,
+    "targetMean": 173.82,
     "targetHigh": 190.0,
     "targetLow": 153.0,
-    "price": 152.06,
+    "price": 154.78,
     "currency": "USD"
   },
   "LUV": {
@@ -3967,7 +3967,7 @@ window.STOCK_ANALYST = {
     "targetMean": 50.6,
     "targetHigh": 65.0,
     "targetLow": 34.0,
-    "price": 40.94,
+    "price": 43.74,
     "currency": "USD"
   },
   "CF": {
@@ -3977,7 +3977,7 @@ window.STOCK_ANALYST = {
     "targetMean": 130.34,
     "targetHigh": 195.72,
     "targetLow": 105.0,
-    "price": 115.57,
+    "price": 107.03,
     "currency": "USD"
   },
   "DLTR": {
@@ -3987,17 +3987,17 @@ window.STOCK_ANALYST = {
     "targetMean": 153.85,
     "targetHigh": 180.0,
     "targetLow": 112.0,
-    "price": 144.59,
+    "price": 147.88,
     "currency": "USD"
   },
   "GIS": {
     "rating": "hold",
     "ratingMean": 3.11,
     "numAnalysts": 17,
-    "targetMean": 36.12,
+    "targetMean": 35.88,
     "targetHigh": 45.0,
     "targetLow": 30.0,
-    "price": 31.91,
+    "price": 31.54,
     "currency": "USD"
   },
   "FFIV": {
@@ -4007,17 +4007,17 @@ window.STOCK_ANALYST = {
     "targetMean": 439.67,
     "targetHigh": 540.0,
     "targetLow": 300.0,
-    "price": 387.27,
+    "price": 398.95,
     "currency": "USD"
   },
   "BEKE": {
     "rating": "strong_buy",
     "ratingMean": 1.43,
     "numAnalysts": 20,
-    "targetMean": 24.85,
-    "targetHigh": 27.75,
-    "targetLow": 19.01,
-    "price": 18.8,
+    "targetMean": 24.82,
+    "targetHigh": 27.71,
+    "targetLow": 18.98,
+    "price": 19.16,
     "currency": "USD"
   },
   "MRNA": {
@@ -4027,7 +4027,7 @@ window.STOCK_ANALYST = {
     "targetMean": 166.37,
     "targetHigh": 305.0,
     "targetLow": 45.0,
-    "price": 238.7,
+    "price": 235.11,
     "currency": "USD"
   },
   "TSCO": {
@@ -4037,7 +4037,7 @@ window.STOCK_ANALYST = {
     "targetMean": 37.39,
     "targetHigh": 43.0,
     "targetLow": 31.0,
-    "price": 34.61,
+    "price": 35.41,
     "currency": "USD"
   },
   "CG": {
@@ -4047,37 +4047,37 @@ window.STOCK_ANALYST = {
     "targetMean": 49.11,
     "targetHigh": 73.0,
     "targetLow": 36.0,
-    "price": 37.45,
+    "price": 37.35,
     "currency": "USD"
   },
   "IOT": {
     "rating": "buy",
     "ratingMean": 1.54,
-    "numAnalysts": 24,
-    "targetMean": 52.27,
+    "numAnalysts": 25,
+    "targetMean": 52.34,
     "targetHigh": 60.0,
     "targetLow": 39.0,
-    "price": 40.83,
+    "price": 40.85,
     "currency": "USD"
   },
   "LI": {
     "rating": "buy",
     "ratingMean": 2.4,
     "numAnalysts": 25,
-    "targetMean": 14.72,
-    "targetHigh": 20.99,
-    "targetLow": 10.01,
-    "price": 10.65,
+    "targetMean": 14.7,
+    "targetHigh": 20.96,
+    "targetLow": 10.0,
+    "price": 11.49,
     "currency": "USD"
   },
   "VTRS": {
     "rating": "buy",
     "ratingMean": 2.0,
     "numAnalysts": 11,
-    "targetMean": 21.91,
+    "targetMean": 22.0,
     "targetHigh": 28.0,
     "targetLow": 14.0,
-    "price": 19.31,
+    "price": 19.2,
     "currency": "USD"
   },
   "AMCR": {
@@ -4087,7 +4087,7 @@ window.STOCK_ANALYST = {
     "targetMean": 49.23,
     "targetHigh": 57.0,
     "targetLow": 42.0,
-    "price": 42.59,
+    "price": 42.69,
     "currency": "USD"
   },
   "CDW": {
@@ -4097,7 +4097,7 @@ window.STOCK_ANALYST = {
     "targetMean": 187.22,
     "targetHigh": 205.0,
     "targetLow": 164.0,
-    "price": 171.6,
+    "price": 167.82,
     "currency": "USD"
   },
   "YUMC": {
@@ -4107,7 +4107,7 @@ window.STOCK_ANALYST = {
     "targetMean": 62.21,
     "targetHigh": 77.0,
     "targetLow": 56.0,
-    "price": 51.72,
+    "price": 52.25,
     "currency": "USD"
   },
   "HOLX": {
@@ -4127,17 +4127,17 @@ window.STOCK_ANALYST = {
     "targetMean": 53.99,
     "targetHigh": 70.0,
     "targetLow": 40.0,
-    "price": 30.02,
+    "price": 29.0,
     "currency": "USD"
   },
   "ESS": {
     "rating": "hold",
     "ratingMean": 2.58,
     "numAnalysts": 25,
-    "targetMean": 295.5,
+    "targetMean": 296.14,
     "targetHigh": 336.0,
     "targetLow": 239.0,
-    "price": 268.65,
+    "price": 268.45,
     "currency": "USD"
   },
   "NLY": {
@@ -4147,17 +4147,17 @@ window.STOCK_ANALYST = {
     "targetMean": 21.09,
     "targetHigh": 23.0,
     "targetLow": 19.0,
-    "price": 17.55,
+    "price": 17.66,
     "currency": "USD"
   },
   "BIP": {
     "rating": "buy",
     "ratingMean": 2.0,
     "numAnalysts": 4,
-    "targetMean": 47.25,
-    "targetHigh": 57.6,
-    "targetLow": 40.71,
-    "price": 47.56,
+    "targetMean": 47.14,
+    "targetHigh": 57.46,
+    "targetLow": 40.62,
+    "price": 47.46,
     "currency": "USD"
   },
   "SMCI": {
@@ -4167,17 +4167,17 @@ window.STOCK_ANALYST = {
     "targetMean": 43.6,
     "targetHigh": 65.0,
     "targetLow": 18.0,
-    "price": 22.37,
+    "price": 21.58,
     "currency": "USD"
   },
   "THC": {
     "rating": "none",
     "ratingMean": null,
     "numAnalysts": 22,
-    "targetMean": 309.36,
+    "targetMean": 310.55,
     "targetHigh": 342.0,
     "targetLow": 265.0,
-    "price": 278.48,
+    "price": 283.36,
     "currency": "USD"
   },
   "ZBH": {
@@ -4187,17 +4187,17 @@ window.STOCK_ANALYST = {
     "targetMean": 117.5,
     "targetHigh": 140.0,
     "targetLow": 95.0,
-    "price": 104.57,
+    "price": 106.69,
     "currency": "USD"
   },
   "NIO": {
     "rating": "buy",
-    "ratingMean": 1.87,
+    "ratingMean": 1.83,
     "numAnalysts": 23,
     "targetMean": 5.04,
-    "targetHigh": 10.16,
+    "targetHigh": 10.15,
     "targetLow": 2.6,
-    "price": 2.48,
+    "price": 2.63,
     "currency": "USD"
   },
   "BEN": {
@@ -4207,17 +4207,17 @@ window.STOCK_ANALYST = {
     "targetMean": 37.5,
     "targetHigh": 44.0,
     "targetLow": 33.0,
-    "price": 32.34,
+    "price": 31.72,
     "currency": "USD"
   },
   "LULU": {
     "rating": "hold",
     "ratingMean": 3.24,
     "numAnalysts": 29,
-    "targetMean": 97.2,
+    "targetMean": 96.93,
     "targetHigh": 255.0,
     "targetLow": 44.0,
-    "price": 94.18,
+    "price": 95.68,
     "currency": "USD"
   },
   "H": {
@@ -4227,7 +4227,7 @@ window.STOCK_ANALYST = {
     "targetMean": 204.56,
     "targetHigh": 231.0,
     "targetLow": 168.0,
-    "price": 191.09,
+    "price": 191.77,
     "currency": "USD"
   },
   "AKAM": {
@@ -4237,7 +4237,7 @@ window.STOCK_ANALYST = {
     "targetMean": 131.87,
     "targetHigh": 225.0,
     "targetLow": 73.0,
-    "price": 107.94,
+    "price": 109.33,
     "currency": "USD"
   },
   "IREN": {
@@ -4247,7 +4247,7 @@ window.STOCK_ANALYST = {
     "targetMean": 49.72,
     "targetHigh": 80.0,
     "targetLow": 23.0,
-    "price": 13.74,
+    "price": 12.06,
     "currency": "USD"
   },
   "GRAB": {
@@ -4257,17 +4257,17 @@ window.STOCK_ANALYST = {
     "targetMean": 5.36,
     "targetHigh": 6.5,
     "targetLow": 4.0,
-    "price": 2.71,
+    "price": 2.79,
     "currency": "USD"
   },
   "XPEV": {
     "rating": "buy",
     "ratingMean": 1.88,
     "numAnalysts": 25,
-    "targetMean": 15.47,
-    "targetHigh": 23.0,
-    "targetLow": 8.0,
-    "price": 8.54,
+    "targetMean": 15.45,
+    "targetHigh": 22.97,
+    "targetLow": 7.99,
+    "price": 8.91,
     "currency": "USD"
   },
   "SITM": {
@@ -4277,7 +4277,7 @@ window.STOCK_ANALYST = {
     "targetMean": 232.97,
     "targetHigh": 300.0,
     "targetLow": 141.67,
-    "price": 135.91,
+    "price": 147.71,
     "currency": "USD"
   },
   "JLL": {
@@ -4287,7 +4287,7 @@ window.STOCK_ANALYST = {
     "targetMean": 422.8,
     "targetHigh": 496.0,
     "targetLow": 335.0,
-    "price": 357.83,
+    "price": 361.32,
     "currency": "USD"
   },
   "WMG": {
@@ -4297,7 +4297,7 @@ window.STOCK_ANALYST = {
     "targetMean": 39.47,
     "targetHigh": 46.0,
     "targetLow": 32.0,
-    "price": 33.42,
+    "price": 33.71,
     "currency": "USD"
   },
   "GPC": {
@@ -4307,17 +4307,17 @@ window.STOCK_ANALYST = {
     "targetMean": 138.6,
     "targetHigh": 165.0,
     "targetLow": 122.0,
-    "price": 123.41,
+    "price": 121.91,
     "currency": "USD"
   },
   "DECK": {
     "rating": "hold",
-    "ratingMean": 2.59,
+    "ratingMean": 2.55,
     "numAnalysts": 23,
     "targetMean": 96.33,
     "targetHigh": 137.0,
     "targetLow": 70.0,
-    "price": 74.63,
+    "price": 75.66,
     "currency": "USD"
   },
   "LOGI": {
@@ -4327,7 +4327,7 @@ window.STOCK_ANALYST = {
     "targetMean": 106.3,
     "targetHigh": 141.0,
     "targetLow": 79.0,
-    "price": 94.67,
+    "price": 93.5,
     "currency": "USD"
   },
   "HII": {
@@ -4337,12 +4337,12 @@ window.STOCK_ANALYST = {
     "targetMean": 357.67,
     "targetHigh": 407.0,
     "targetLow": 300.0,
-    "price": 309.38,
+    "price": 308.67,
     "currency": "USD"
   },
   "MOD": {
-    "rating": "buy",
-    "ratingMean": 2.44,
+    "rating": "hold",
+    "ratingMean": 2.56,
     "numAnalysts": 6,
     "targetMean": 254.72,
     "targetHigh": 267.35,
@@ -4354,20 +4354,20 @@ window.STOCK_ANALYST = {
     "rating": "strong_buy",
     "ratingMean": 1.41,
     "numAnalysts": 19,
-    "targetMean": 231.32,
-    "targetHigh": 250.0,
+    "targetMean": 232.63,
+    "targetHigh": 255.0,
     "targetLow": 208.0,
-    "price": 208.36,
+    "price": 214.55,
     "currency": "USD"
   },
   "TME": {
     "rating": "buy",
     "ratingMean": 1.96,
     "numAnalysts": 28,
-    "targetMean": 11.92,
-    "targetHigh": 19.0,
-    "targetLow": 9.0,
-    "price": 10.32,
+    "targetMean": 11.91,
+    "targetHigh": 18.98,
+    "targetLow": 8.99,
+    "price": 10.59,
     "currency": "USD"
   },
   "ARCC": {
@@ -4377,17 +4377,17 @@ window.STOCK_ANALYST = {
     "targetMean": 21.0,
     "targetHigh": 23.0,
     "targetLow": 20.0,
-    "price": 18.29,
+    "price": 18.45,
     "currency": "USD"
   },
   "ASND": {
     "rating": "none",
     "ratingMean": null,
     "numAnalysts": 21,
-    "targetMean": 310.85,
-    "targetHigh": 349.37,
-    "targetLow": 268.33,
-    "price": 266.12,
+    "targetMean": 309.75,
+    "targetHigh": 348.12,
+    "targetLow": 267.38,
+    "price": 269.33,
     "currency": "USD"
   },
   "MKC": {
@@ -4397,7 +4397,7 @@ window.STOCK_ANALYST = {
     "targetMean": 54.1,
     "targetHigh": 65.0,
     "targetLow": 47.0,
-    "price": 48.12,
+    "price": 48.46,
     "currency": "USD"
   },
   "HAS": {
@@ -4407,27 +4407,27 @@ window.STOCK_ANALYST = {
     "targetMean": 128.46,
     "targetHigh": 147.0,
     "targetLow": 106.0,
-    "price": 117.33,
+    "price": 118.85,
     "currency": "USD"
   },
   "OKTA": {
     "rating": "buy",
     "ratingMean": 1.67,
     "numAnalysts": 42,
-    "targetMean": 226.38,
-    "targetHigh": 250.0,
+    "targetMean": 226.61,
+    "targetHigh": 260.0,
     "targetLow": 177.0,
-    "price": 196.28,
+    "price": 195.5,
     "currency": "USD"
   },
   "ALLY": {
     "rating": "buy",
     "ratingMean": 1.8,
     "numAnalysts": 20,
-    "targetMean": 46.45,
+    "targetMean": 46.38,
     "targetHigh": 54.0,
     "targetLow": 40.0,
-    "price": 35.55,
+    "price": 36.05,
     "currency": "USD"
   },
   "BBIO": {
@@ -4437,7 +4437,7 @@ window.STOCK_ANALYST = {
     "targetMean": 109.6,
     "targetHigh": 156.0,
     "targetLow": 80.0,
-    "price": 88.98,
+    "price": 89.86,
     "currency": "USD"
   },
   "NBIX": {
@@ -4447,7 +4447,7 @@ window.STOCK_ANALYST = {
     "targetMean": 209.19,
     "targetHigh": 253.0,
     "targetLow": 150.0,
-    "price": 165.35,
+    "price": 166.64,
     "currency": "USD"
   },
   "SNN": {
@@ -4457,7 +4457,7 @@ window.STOCK_ANALYST = {
     "targetMean": 33.39,
     "targetHigh": 38.0,
     "targetLow": 30.9,
-    "price": 30.49,
+    "price": 31.77,
     "currency": "USD"
   },
   "APTV": {
@@ -4467,7 +4467,7 @@ window.STOCK_ANALYST = {
     "targetMean": 55.95,
     "targetHigh": 75.0,
     "targetLow": 41.0,
-    "price": 35.87,
+    "price": 36.34,
     "currency": "USD"
   },
   "ALGN": {
@@ -4477,27 +4477,27 @@ window.STOCK_ANALYST = {
     "targetMean": 185.79,
     "targetHigh": 210.0,
     "targetLow": 160.0,
-    "price": 144.96,
+    "price": 147.63,
     "currency": "USD"
   },
   "NYT": {
     "rating": "buy",
     "ratingMean": 1.9,
     "numAnalysts": 9,
-    "targetMean": 76.28,
+    "targetMean": 77.06,
     "targetHigh": 85.0,
     "targetLow": 64.0,
-    "price": 73.07,
+    "price": 73.87,
     "currency": "USD"
   },
   "FIVE": {
     "rating": "buy",
-    "ratingMean": 1.79,
+    "ratingMean": 1.71,
     "numAnalysts": 24,
     "targetMean": 301.62,
     "targetHigh": 420.0,
     "targetLow": 226.0,
-    "price": 192.16,
+    "price": 192.58,
     "currency": "USD"
   },
   "BBY": {
@@ -4507,27 +4507,27 @@ window.STOCK_ANALYST = {
     "targetMean": 100.19,
     "targetHigh": 115.0,
     "targetLow": 85.0,
-    "price": 99.23,
+    "price": 97.54,
     "currency": "USD"
   },
   "AGNC": {
     "rating": "hold",
-    "ratingMean": 2.71,
+    "ratingMean": 2.64,
     "numAnalysts": 9,
     "targetMean": 9.44,
     "targetHigh": 11.0,
     "targetLow": 8.0,
-    "price": 7.94,
+    "price": 8.04,
     "currency": "USD"
   },
   "SMMT": {
     "rating": "buy",
     "ratingMean": 1.75,
     "numAnalysts": 13,
-    "targetMean": 29.63,
-    "targetHigh": 42.14,
-    "targetLow": 8.26,
-    "price": 24.77,
+    "targetMean": 29.54,
+    "targetHigh": 42.01,
+    "targetLow": 8.23,
+    "price": 23.96,
     "currency": "USD"
   },
   "AEG": {
@@ -4537,7 +4537,7 @@ window.STOCK_ANALYST = {
     "targetMean": 9.8,
     "targetHigh": 10.6,
     "targetLow": 9.0,
-    "price": 8.24,
+    "price": 7.84,
     "currency": "USD"
   },
   "HUBS": {
@@ -4547,17 +4547,17 @@ window.STOCK_ANALYST = {
     "targetMean": 225.53,
     "targetHigh": 300.0,
     "targetLow": 170.0,
-    "price": 173.48,
+    "price": 167.28,
     "currency": "USD"
   },
   "OKLO": {
     "rating": "buy",
     "ratingMean": 2.04,
     "numAnalysts": 22,
-    "targetMean": 50.59,
+    "targetMean": 48.36,
     "targetHigh": 100.0,
     "targetLow": 14.0,
-    "price": 18.4,
+    "price": 18.13,
     "currency": "USD"
   },
   "SWK": {
@@ -4567,17 +4567,17 @@ window.STOCK_ANALYST = {
     "targetMean": 116.45,
     "targetHigh": 140.0,
     "targetLow": 96.0,
-    "price": 100.16,
+    "price": 101.71,
     "currency": "USD"
   },
   "CHKP": {
     "rating": "buy",
     "ratingMean": 2.38,
     "numAnalysts": 30,
-    "targetMean": 156.7,
-    "targetHigh": 192.0,
+    "targetMean": 158.36,
+    "targetHigh": 200.0,
     "targetLow": 130.0,
-    "price": 171.15,
+    "price": 170.31,
     "currency": "USD"
   },
   "MEDP": {
@@ -4587,7 +4587,7 @@ window.STOCK_ANALYST = {
     "targetMean": 651.46,
     "targetHigh": 730.0,
     "targetLow": 370.0,
-    "price": 608.55,
+    "price": 600.01,
     "currency": "USD"
   },
   "GME": {
@@ -4597,7 +4597,7 @@ window.STOCK_ANALYST = {
     "targetMean": 34.0,
     "targetHigh": 35.0,
     "targetLow": 33.0,
-    "price": 25.23,
+    "price": 20.8,
     "currency": "USD"
   },
   "U": {
@@ -4607,7 +4607,7 @@ window.STOCK_ANALYST = {
     "targetMean": 62.97,
     "targetHigh": 74.0,
     "targetLow": 49.0,
-    "price": 52.49,
+    "price": 52.69,
     "currency": "USD"
   },
   "HRL": {
@@ -4617,37 +4617,37 @@ window.STOCK_ANALYST = {
     "targetMean": 21.06,
     "targetHigh": 23.5,
     "targetLow": 20.0,
-    "price": 19.06,
+    "price": 18.62,
     "currency": "USD"
   },
   "ALLE": {
     "rating": "buy",
     "ratingMean": 2.09,
     "numAnalysts": 11,
-    "targetMean": 195.64,
-    "targetHigh": 206.0,
+    "targetMean": 198.36,
+    "targetHigh": 220.0,
     "targetLow": 180.0,
-    "price": 182.92,
+    "price": 186.15,
     "currency": "USD"
   },
   "PINS": {
     "rating": "buy",
-    "ratingMean": 2.08,
+    "ratingMean": 2.13,
     "numAnalysts": 37,
-    "targetMean": 24.89,
+    "targetMean": 24.86,
     "targetHigh": 41.0,
     "targetLow": 20.0,
-    "price": 20.39,
+    "price": 20.5,
     "currency": "USD"
   },
   "AMH": {
     "rating": "buy",
     "ratingMean": 2.0,
     "numAnalysts": 22,
-    "targetMean": 36.89,
+    "targetMean": 36.98,
     "targetHigh": 42.0,
     "targetLow": 32.0,
-    "price": 32.9,
+    "price": 33.16,
     "currency": "USD"
   },
   "GDDY": {
@@ -4657,7 +4657,7 @@ window.STOCK_ANALYST = {
     "targetMean": 118.06,
     "targetHigh": 165.0,
     "targetLow": 76.0,
-    "price": 99.5,
+    "price": 102.85,
     "currency": "USD"
   },
   "IVZ": {
@@ -4667,7 +4667,7 @@ window.STOCK_ANALYST = {
     "targetMean": 35.67,
     "targetHigh": 43.0,
     "targetLow": 32.0,
-    "price": 27.93,
+    "price": 27.75,
     "currency": "USD"
   },
   "WMS": {
@@ -4677,17 +4677,17 @@ window.STOCK_ANALYST = {
     "targetMean": 170.17,
     "targetHigh": 190.0,
     "targetLow": 145.0,
-    "price": 115.27,
+    "price": 118.9,
     "currency": "USD"
   },
   "ONON": {
     "rating": "buy",
     "ratingMean": 1.69,
     "numAnalysts": 31,
-    "targetMean": 43.03,
-    "targetHigh": 63.09,
-    "targetLow": 19.8,
-    "price": 29.56,
+    "targetMean": 42.8,
+    "targetHigh": 62.75,
+    "targetLow": 19.69,
+    "price": 29.46,
     "currency": "USD"
   },
   "DKNG": {
@@ -4707,7 +4707,7 @@ window.STOCK_ANALYST = {
     "targetMean": 15.08,
     "targetHigh": 20.0,
     "targetLow": 8.0,
-    "price": 14.54,
+    "price": 14.87,
     "currency": "USD"
   },
   "NTNX": {
@@ -4717,7 +4717,7 @@ window.STOCK_ANALYST = {
     "targetMean": 70.27,
     "targetHigh": 100.0,
     "targetLow": 50.0,
-    "price": 46.25,
+    "price": 44.78,
     "currency": "USD"
   },
   "DPZ": {
@@ -4727,7 +4727,7 @@ window.STOCK_ANALYST = {
     "targetMean": 358.86,
     "targetHigh": 425.0,
     "targetLow": 257.0,
-    "price": 366.04,
+    "price": 368.7,
     "currency": "USD"
   },
   "WYNN": {
@@ -4737,7 +4737,7 @@ window.STOCK_ANALYST = {
     "targetMean": 115.4,
     "targetHigh": 132.0,
     "targetLow": 93.0,
-    "price": 83.46,
+    "price": 84.7,
     "currency": "USD"
   },
   "AFG": {
@@ -4747,7 +4747,7 @@ window.STOCK_ANALYST = {
     "targetMean": 161.33,
     "targetHigh": 180.0,
     "targetLow": 147.0,
-    "price": 150.94,
+    "price": 146.17,
     "currency": "USD"
   },
   "ACM": {
@@ -4757,7 +4757,7 @@ window.STOCK_ANALYST = {
     "targetMean": 96.79,
     "targetHigh": 110.0,
     "targetLow": 87.0,
-    "price": 81.85,
+    "price": 81.25,
     "currency": "USD"
   },
   "DOCN": {
@@ -4767,17 +4767,17 @@ window.STOCK_ANALYST = {
     "targetMean": 157.6,
     "targetHigh": 220.0,
     "targetLow": 100.0,
-    "price": 75.82,
+    "price": 74.01,
     "currency": "USD"
   },
   "CHWY": {
     "rating": "buy",
     "ratingMean": 1.93,
     "numAnalysts": 23,
-    "targetMean": 29.87,
+    "targetMean": 30.74,
     "targetHigh": 37.0,
-    "targetLow": 24.0,
-    "price": 25.78,
+    "targetLow": 25.0,
+    "price": 26.72,
     "currency": "USD"
   },
   "SNAP": {
@@ -4787,7 +4787,7 @@ window.STOCK_ANALYST = {
     "targetMean": 6.88,
     "targetHigh": 15.0,
     "targetLow": 4.5,
-    "price": 5.24,
+    "price": 5.41,
     "currency": "USD"
   },
   "CAVA": {
@@ -4797,17 +4797,17 @@ window.STOCK_ANALYST = {
     "targetMean": 75.42,
     "targetHigh": 110.0,
     "targetLow": 18.0,
-    "price": 60.12,
+    "price": 61.22,
     "currency": "USD"
   },
   "CLX": {
     "rating": "hold",
-    "ratingMean": 3.11,
+    "ratingMean": 3.0,
     "numAnalysts": 16,
     "targetMean": 101.31,
     "targetHigh": 142.0,
     "targetLow": 86.0,
-    "price": 112.37,
+    "price": 113.39,
     "currency": "USD"
   },
   "WULF": {
@@ -4817,7 +4817,7 @@ window.STOCK_ANALYST = {
     "targetMean": 25.35,
     "targetHigh": 47.0,
     "targetLow": 14.0,
-    "price": 10.2,
+    "price": 9.24,
     "currency": "USD"
   },
   "SWKS": {
@@ -4827,17 +4827,17 @@ window.STOCK_ANALYST = {
     "targetMean": 79.5,
     "targetHigh": 107.0,
     "targetLow": 58.0,
-    "price": 75.41,
+    "price": 78.21,
     "currency": "USD"
   },
   "ZG": {
-    "rating": "none",
-    "ratingMean": null,
+    "rating": "buy",
+    "ratingMean": 2.5,
     "numAnalysts": 19,
-    "targetMean": 37.68,
+    "targetMean": 37.37,
     "targetHigh": 70.0,
     "targetLow": 26.0,
-    "price": 28.81,
+    "price": 29.94,
     "currency": "USD"
   },
   "Z": {
@@ -4847,7 +4847,7 @@ window.STOCK_ANALYST = {
     "targetMean": 34.5,
     "targetHigh": 43.0,
     "targetLow": 26.0,
-    "price": 28.45,
+    "price": 29.47,
     "currency": "USD"
   },
   "SJM": {
@@ -4857,7 +4857,7 @@ window.STOCK_ANALYST = {
     "targetMean": 143.81,
     "targetHigh": 160.0,
     "targetLow": 125.0,
-    "price": 132.15,
+    "price": 130.23,
     "currency": "USD"
   },
   "AES": {
@@ -4877,7 +4877,7 @@ window.STOCK_ANALYST = {
     "targetMean": 222.29,
     "targetHigh": 287.0,
     "targetLow": 165.0,
-    "price": 160.49,
+    "price": 160.51,
     "currency": "USD"
   },
   "GTLS": {
@@ -4894,10 +4894,10 @@ window.STOCK_ANALYST = {
     "rating": "buy",
     "ratingMean": 2.33,
     "numAnalysts": 3,
-    "targetMean": 21.39,
+    "targetMean": 20.56,
     "targetHigh": 24.0,
     "targetLow": 16.68,
-    "price": 14.15,
+    "price": 14.38,
     "currency": "USD"
   },
   "IT": {
@@ -4907,7 +4907,7 @@ window.STOCK_ANALYST = {
     "targetMean": 201.85,
     "targetHigh": 231.0,
     "targetLow": 170.0,
-    "price": 181.69,
+    "price": 178.99,
     "currency": "USD"
   },
   "MGM": {
@@ -4917,7 +4917,7 @@ window.STOCK_ANALYST = {
     "targetMean": 37.84,
     "targetHigh": 57.0,
     "targetLow": 26.0,
-    "price": 32.96,
+    "price": 33.26,
     "currency": "USD"
   },
   "RVTY": {
@@ -4927,7 +4927,7 @@ window.STOCK_ANALYST = {
     "targetMean": 170.0,
     "targetHigh": 200.0,
     "targetLow": 122.0,
-    "price": 147.52,
+    "price": 147.57,
     "currency": "USD"
   },
   "LUMN": {
@@ -4937,7 +4937,7 @@ window.STOCK_ANALYST = {
     "targetMean": 5.92,
     "targetHigh": 8.0,
     "targetLow": 4.5,
-    "price": 4.3,
+    "price": 4.26,
     "currency": "USD"
   },
   "APLD": {
@@ -4947,7 +4947,7 @@ window.STOCK_ANALYST = {
     "targetMean": 54.31,
     "targetHigh": 93.0,
     "targetLow": 22.0,
-    "price": 11.64,
+    "price": 10.66,
     "currency": "USD"
   },
   "BAH": {
@@ -4957,7 +4957,7 @@ window.STOCK_ANALYST = {
     "targetMean": 94.0,
     "targetHigh": 140.0,
     "targetLow": 68.0,
-    "price": 109.76,
+    "price": 107.48,
     "currency": "USD"
   },
   "DOCU": {
@@ -4967,7 +4967,7 @@ window.STOCK_ANALYST = {
     "targetMean": 85.8,
     "targetHigh": 110.0,
     "targetLow": 70.0,
-    "price": 83.27,
+    "price": 81.94,
     "currency": "USD"
   },
   "CNM": {
@@ -4977,7 +4977,7 @@ window.STOCK_ANALYST = {
     "targetMean": 52.38,
     "targetHigh": 75.0,
     "targetLow": 40.0,
-    "price": 38.14,
+    "price": 38.8,
     "currency": "USD"
   },
   "SIRI": {
@@ -4987,17 +4987,17 @@ window.STOCK_ANALYST = {
     "targetMean": 34.31,
     "targetHigh": 47.0,
     "targetLow": 25.0,
-    "price": 32.25,
+    "price": 31.86,
     "currency": "USD"
   },
   "CUBE": {
     "rating": "buy",
     "ratingMean": 2.47,
     "numAnalysts": 17,
-    "targetMean": 46.06,
+    "targetMean": 45.94,
     "targetHigh": 52.0,
     "targetLow": 40.0,
-    "price": 43.69,
+    "price": 43.8,
     "currency": "USD"
   },
   "GAP": {
@@ -5007,7 +5007,7 @@ window.STOCK_ANALYST = {
     "targetMean": 24.21,
     "targetHigh": 36.0,
     "targetLow": 20.0,
-    "price": 19.87,
+    "price": 20.25,
     "currency": "USD"
   },
   "MTCH": {
@@ -5017,17 +5017,17 @@ window.STOCK_ANALYST = {
     "targetMean": 44.78,
     "targetHigh": 52.0,
     "targetLow": 36.0,
-    "price": 42.19,
+    "price": 43.48,
     "currency": "USD"
   },
   "BILI": {
     "rating": "strong_buy",
     "ratingMean": 1.38,
     "numAnalysts": 30,
-    "targetMean": 20.06,
-    "targetHigh": 35.98,
-    "targetLow": 11.41,
-    "price": 12.35,
+    "targetMean": 20.03,
+    "targetHigh": 35.93,
+    "targetLow": 11.4,
+    "price": 12.77,
     "currency": "USD"
   },
   "BAX": {
@@ -5037,7 +5037,7 @@ window.STOCK_ANALYST = {
     "targetMean": 27.25,
     "targetHigh": 40.0,
     "targetLow": 23.0,
-    "price": 25.11,
+    "price": 25.59,
     "currency": "USD"
   },
   "WAL": {
@@ -5047,7 +5047,7 @@ window.STOCK_ANALYST = {
     "targetMean": 89.28,
     "targetHigh": 96.0,
     "targetLow": 80.0,
-    "price": 63.02,
+    "price": 61.65,
     "currency": "USD"
   },
   "AGCO": {
@@ -5057,7 +5057,7 @@ window.STOCK_ANALYST = {
     "targetMean": 124.33,
     "targetHigh": 151.0,
     "targetLow": 97.0,
-    "price": 96.0,
+    "price": 97.3,
     "currency": "USD"
   },
   "CELH": {
@@ -5067,7 +5067,7 @@ window.STOCK_ANALYST = {
     "targetMean": 41.59,
     "targetHigh": 64.0,
     "targetLow": 29.0,
-    "price": 34.83,
+    "price": 35.41,
     "currency": "USD"
   },
   "HUT": {
@@ -5077,7 +5077,7 @@ window.STOCK_ANALYST = {
     "targetMean": 128.36,
     "targetHigh": 191.0,
     "targetLow": 90.0,
-    "price": 59.22,
+    "price": 55.92,
     "currency": "USD"
   },
   "W": {
@@ -5087,7 +5087,7 @@ window.STOCK_ANALYST = {
     "targetMean": 136.3,
     "targetHigh": 165.0,
     "targetLow": 83.0,
-    "price": 90.93,
+    "price": 91.71,
     "currency": "USD"
   },
   "TECH": {
@@ -5107,7 +5107,7 @@ window.STOCK_ANALYST = {
     "targetMean": 19.62,
     "targetHigh": 26.0,
     "targetLow": 13.0,
-    "price": 18.74,
+    "price": 19.09,
     "currency": "USD"
   },
   "LEVI": {
@@ -5117,17 +5117,17 @@ window.STOCK_ANALYST = {
     "targetMean": 26.79,
     "targetHigh": 35.0,
     "targetLow": 20.0,
-    "price": 22.03,
+    "price": 22.31,
     "currency": "USD"
   },
   "SBSW": {
-    "rating": "none",
-    "ratingMean": null,
+    "rating": "buy",
+    "ratingMean": 2.0,
     "numAnalysts": 5,
-    "targetMean": 12.42,
-    "targetHigh": 14.13,
-    "targetLow": 8.87,
-    "price": 7.99,
+    "targetMean": 12.24,
+    "targetHigh": 14.15,
+    "targetLow": 8.89,
+    "price": 7.98,
     "currency": "USD"
   },
   "AOS": {
@@ -5137,7 +5137,7 @@ window.STOCK_ANALYST = {
     "targetMean": 66.8,
     "targetHigh": 72.0,
     "targetLow": 58.0,
-    "price": 63.58,
+    "price": 64.28,
     "currency": "USD"
   },
   "MANH": {
@@ -5147,7 +5147,7 @@ window.STOCK_ANALYST = {
     "targetMean": 284.36,
     "targetHigh": 310.0,
     "targetLow": 230.0,
-    "price": 248.5,
+    "price": 244.01,
     "currency": "USD"
   },
   "ACI": {
@@ -5157,7 +5157,7 @@ window.STOCK_ANALYST = {
     "targetMean": 14.12,
     "targetHigh": 24.0,
     "targetLow": 10.0,
-    "price": 12.04,
+    "price": 11.84,
     "currency": "USD"
   },
   "CRL": {
@@ -5167,7 +5167,7 @@ window.STOCK_ANALYST = {
     "targetMean": 355.27,
     "targetHigh": 420.0,
     "targetLow": 145.0,
-    "price": 327.65,
+    "price": 326.71,
     "currency": "USD"
   },
   "NE": {
@@ -5177,7 +5177,7 @@ window.STOCK_ANALYST = {
     "targetMean": 47.17,
     "targetHigh": 60.0,
     "targetLow": 25.0,
-    "price": 41.25,
+    "price": 39.53,
     "currency": "USD"
   },
   "CYTK": {
@@ -5187,7 +5187,7 @@ window.STOCK_ANALYST = {
     "targetMean": 107.22,
     "targetHigh": 140.0,
     "targetLow": 78.0,
-    "price": 52.32,
+    "price": 49.64,
     "currency": "USD"
   },
   "AAL": {
@@ -5197,7 +5197,7 @@ window.STOCK_ANALYST = {
     "targetMean": 15.61,
     "targetHigh": 24.0,
     "targetLow": 6.1,
-    "price": 11.82,
+    "price": 12.92,
     "currency": "USD"
   },
   "NUVL": {
@@ -5217,7 +5217,7 @@ window.STOCK_ANALYST = {
     "targetMean": 23.72,
     "targetHigh": 35.0,
     "targetLow": 10.88,
-    "price": 9.24,
+    "price": 8.64,
     "currency": "USD"
   },
   "RIG": {
@@ -5227,17 +5227,17 @@ window.STOCK_ANALYST = {
     "targetMean": 6.6,
     "targetHigh": 10.0,
     "targetLow": 4.5,
-    "price": 4.8,
+    "price": 4.47,
     "currency": "USD"
   },
   "VFC": {
     "rating": "buy",
-    "ratingMean": 2.46,
+    "ratingMean": 2.42,
     "numAnalysts": 22,
     "targetMean": 20.55,
     "targetHigh": 40.0,
     "targetLow": 16.0,
-    "price": 17.97,
+    "price": 18.1,
     "currency": "USD"
   },
   "SYM": {
@@ -5247,7 +5247,7 @@ window.STOCK_ANALYST = {
     "targetMean": 56.59,
     "targetHigh": 87.0,
     "targetLow": 33.0,
-    "price": 31.97,
+    "price": 31.48,
     "currency": "USD"
   },
   "MBLY": {
@@ -5257,17 +5257,17 @@ window.STOCK_ANALYST = {
     "targetMean": 9.03,
     "targetHigh": 18.0,
     "targetLow": 5.0,
-    "price": 4.29,
+    "price": 4.61,
     "currency": "USD"
   },
   "UEC": {
     "rating": "buy",
     "ratingMean": 1.73,
     "numAnalysts": 11,
-    "targetMean": 15.48,
+    "targetMean": 14.75,
     "targetHigh": 26.75,
     "targetLow": 8.0,
-    "price": 5.05,
+    "price": 5.16,
     "currency": "USD"
   },
   "ARE": {
@@ -5277,7 +5277,7 @@ window.STOCK_ANALYST = {
     "targetMean": 44.21,
     "targetHigh": 52.0,
     "targetLow": 37.0,
-    "price": 37.45,
+    "price": 37.63,
     "currency": "USD"
   },
   "BIO": {
@@ -5287,17 +5287,17 @@ window.STOCK_ANALYST = {
     "targetMean": 380.0,
     "targetHigh": 450.0,
     "targetLow": 280.0,
-    "price": 351.0,
+    "price": 348.98,
     "currency": "USD"
   },
   "ICL": {
     "rating": "hold",
     "ratingMean": 3.0,
     "numAnalysts": 3,
-    "targetMean": 5.5,
-    "targetHigh": 6.0,
+    "targetMean": 5.33,
+    "targetHigh": 5.5,
     "targetLow": 5.0,
-    "price": 4.5,
+    "price": 4.53,
     "currency": "USD"
   },
   "RIOT": {
@@ -5307,7 +5307,7 @@ window.STOCK_ANALYST = {
     "targetMean": 32.88,
     "targetHigh": 50.0,
     "targetLow": 23.0,
-    "price": 17.81,
+    "price": 16.47,
     "currency": "USD"
   },
   "VIPS": {
@@ -5317,7 +5317,7 @@ window.STOCK_ANALYST = {
     "targetMean": 15.07,
     "targetHigh": 20.37,
     "targetLow": 11.98,
-    "price": 11.97,
+    "price": 12.61,
     "currency": "USD"
   },
   "CIFR": {
@@ -5327,7 +5327,7 @@ window.STOCK_ANALYST = {
     "targetMean": 22.86,
     "targetHigh": 59.0,
     "targetLow": 9.5,
-    "price": 7.38,
+    "price": 6.62,
     "currency": "USD"
   },
   "CAG": {
@@ -5337,7 +5337,7 @@ window.STOCK_ANALYST = {
     "targetMean": 13.81,
     "targetHigh": 16.0,
     "targetLow": 11.0,
-    "price": 13.81,
+    "price": 13.68,
     "currency": "USD"
   },
   "GXO": {
@@ -5347,7 +5347,7 @@ window.STOCK_ANALYST = {
     "targetMean": 73.94,
     "targetHigh": 90.0,
     "targetLow": 64.0,
-    "price": 56.16,
+    "price": 56.58,
     "currency": "USD"
   },
   "CORZ": {
@@ -5357,27 +5357,27 @@ window.STOCK_ANALYST = {
     "targetMean": 27.24,
     "targetHigh": 38.0,
     "targetLow": 16.0,
-    "price": 11.09,
+    "price": 10.79,
     "currency": "USD"
   },
   "HIMS": {
     "rating": "hold",
     "ratingMean": 2.67,
     "numAnalysts": 13,
-    "targetMean": 25.85,
+    "targetMean": 24.73,
     "targetHigh": 40.0,
-    "targetLow": 17.0,
-    "price": 13.32,
+    "targetLow": 16.0,
+    "price": 12.91,
     "currency": "USD"
   },
   "PAYC": {
-    "rating": "none",
-    "ratingMean": null,
+    "rating": "hold",
+    "ratingMean": 2.62,
     "numAnalysts": 16,
-    "targetMean": 271.0,
+    "targetMean": 271.25,
     "targetHigh": 331.0,
     "targetLow": 200.0,
-    "price": 252.79,
+    "price": 244.16,
     "currency": "USD"
   },
   "AXTI": {
@@ -5387,7 +5387,7 @@ window.STOCK_ANALYST = {
     "targetMean": 82.77,
     "targetHigh": 125.0,
     "targetLow": 43.0,
-    "price": 32.67,
+    "price": 33.66,
     "currency": "USD"
   },
   "CPB": {
@@ -5397,7 +5397,7 @@ window.STOCK_ANALYST = {
     "targetMean": 21.15,
     "targetHigh": 41.5,
     "targetLow": 16.0,
-    "price": 21.99,
+    "price": 21.81,
     "currency": "USD"
   },
   "ADT": {
@@ -5407,7 +5407,7 @@ window.STOCK_ANALYST = {
     "targetMean": 10.0,
     "targetHigh": 10.0,
     "targetLow": 10.0,
-    "price": 9.94,
+    "price": 9.93,
     "currency": "USD"
   },
   "NICE": {
@@ -5417,7 +5417,7 @@ window.STOCK_ANALYST = {
     "targetMean": 127.54,
     "targetHigh": 165.0,
     "targetLow": 100.0,
-    "price": 86.74,
+    "price": 84.94,
     "currency": "USD"
   },
   "LW": {
@@ -5427,7 +5427,7 @@ window.STOCK_ANALYST = {
     "targetMean": 55.69,
     "targetHigh": 65.0,
     "targetLow": 52.0,
-    "price": 50.99,
+    "price": 50.68,
     "currency": "USD"
   },
   "ACT": {
@@ -5437,7 +5437,7 @@ window.STOCK_ANALYST = {
     "targetMean": 46.2,
     "targetHigh": 51.0,
     "targetLow": 40.0,
-    "price": 42.07,
+    "price": 41.62,
     "currency": "USD"
   },
   "ETSY": {
@@ -5447,7 +5447,7 @@ window.STOCK_ANALYST = {
     "targetMean": 98.48,
     "targetHigh": 115.0,
     "targetLow": 78.0,
-    "price": 73.66,
+    "price": 76.02,
     "currency": "USD"
   },
   "DBX": {
@@ -5457,7 +5457,7 @@ window.STOCK_ANALYST = {
     "targetMean": 35.0,
     "targetHigh": 48.0,
     "targetLow": 26.0,
-    "price": 37.05,
+    "price": 36.56,
     "currency": "USD"
   },
   "EPAM": {
@@ -5467,7 +5467,7 @@ window.STOCK_ANALYST = {
     "targetMean": 175.06,
     "targetHigh": 215.0,
     "targetLow": 138.0,
-    "price": 157.71,
+    "price": 155.08,
     "currency": "USD"
   },
   "RGTI": {
@@ -5477,7 +5477,7 @@ window.STOCK_ANALYST = {
     "targetMean": 18.99,
     "targetHigh": 40.0,
     "targetLow": 7.12,
-    "price": 10.66,
+    "price": 10.27,
     "currency": "USD"
   },
   "FLG": {
@@ -5487,7 +5487,7 @@ window.STOCK_ANALYST = {
     "targetMean": 13.18,
     "targetHigh": 16.0,
     "targetLow": 11.0,
-    "price": 9.34,
+    "price": 9.13,
     "currency": "USD"
   },
   "CZR": {
@@ -5497,7 +5497,7 @@ window.STOCK_ANALYST = {
     "targetMean": 31.27,
     "targetHigh": 35.0,
     "targetLow": 31.0,
-    "price": 29.42,
+    "price": 29.37,
     "currency": "USD"
   },
   "OTEX": {
@@ -5507,7 +5507,7 @@ window.STOCK_ANALYST = {
     "targetMean": 28.05,
     "targetHigh": 33.0,
     "targetLow": 25.0,
-    "price": 21.04,
+    "price": 20.96,
     "currency": "USD"
   },
   "PATH": {
@@ -5517,7 +5517,7 @@ window.STOCK_ANALYST = {
     "targetMean": 12.62,
     "targetHigh": 22.0,
     "targetLow": 9.0,
-    "price": 9.31,
+    "price": 9.1,
     "currency": "USD"
   },
   "OSCR": {
@@ -5527,7 +5527,7 @@ window.STOCK_ANALYST = {
     "targetMean": 36.6,
     "targetHigh": 49.0,
     "targetLow": 27.0,
-    "price": 23.92,
+    "price": 23.98,
     "currency": "USD"
   },
   "YOU": {
@@ -5537,7 +5537,7 @@ window.STOCK_ANALYST = {
     "targetMean": 69.67,
     "targetHigh": 90.0,
     "targetLow": 50.0,
-    "price": 54.98,
+    "price": 53.11,
     "currency": "USD"
   },
   "LYFT": {
@@ -5547,7 +5547,7 @@ window.STOCK_ANALYST = {
     "targetMean": 19.29,
     "targetHigh": 30.0,
     "targetLow": 7.0,
-    "price": 15.22,
+    "price": 14.92,
     "currency": "USD"
   },
   "DLB": {
@@ -5557,7 +5557,7 @@ window.STOCK_ANALYST = {
     "targetMean": 71.67,
     "targetHigh": 80.0,
     "targetLow": 60.0,
-    "price": 55.53,
+    "price": 54.97,
     "currency": "USD"
   },
   "KMX": {
@@ -5567,17 +5567,17 @@ window.STOCK_ANALYST = {
     "targetMean": 60.71,
     "targetHigh": 79.0,
     "targetLow": 47.0,
-    "price": 50.04,
+    "price": 51.83,
     "currency": "USD"
   },
   "TGTX": {
-    "rating": "buy",
-    "ratingMean": 1.57,
+    "rating": "none",
+    "ratingMean": null,
     "numAnalysts": 6,
     "targetMean": 66.67,
     "targetHigh": 83.0,
     "targetLow": 21.0,
-    "price": 67.52,
+    "price": 64.7,
     "currency": "USD"
   },
   "GLBE": {
@@ -5587,7 +5587,7 @@ window.STOCK_ANALYST = {
     "targetMean": 50.38,
     "targetHigh": 64.0,
     "targetLow": 41.0,
-    "price": 35.66,
+    "price": 36.44,
     "currency": "USD"
   },
   "MATX": {
@@ -5597,7 +5597,7 @@ window.STOCK_ANALYST = {
     "targetMean": 285.0,
     "targetHigh": 300.0,
     "targetLow": 270.0,
-    "price": 200.67,
+    "price": 199.28,
     "currency": "USD"
   },
   "OPEN": {
@@ -5607,7 +5607,7 @@ window.STOCK_ANALYST = {
     "targetMean": 1.57,
     "targetHigh": 2.0,
     "targetLow": 1.0,
-    "price": 1.03,
+    "price": 1.01,
     "currency": "USD"
   },
   "APLS": {
@@ -5624,10 +5624,10 @@ window.STOCK_ANALYST = {
     "rating": "hold",
     "ratingMean": 2.62,
     "numAnalysts": 18,
-    "targetMean": 155.04,
+    "targetMean": 157.54,
     "targetHigh": 210.0,
     "targetLow": 108.0,
-    "price": 157.59,
+    "price": 166.38,
     "currency": "USD"
   },
   "M": {
@@ -5637,7 +5637,7 @@ window.STOCK_ANALYST = {
     "targetMean": 23.2,
     "targetHigh": 29.0,
     "targetLow": 13.0,
-    "price": 18.87,
+    "price": 18.41,
     "currency": "USD"
   },
   "BC": {
@@ -5647,7 +5647,7 @@ window.STOCK_ANALYST = {
     "targetMean": 88.12,
     "targetHigh": 120.0,
     "targetLow": 67.0,
-    "price": 69.93,
+    "price": 70.09,
     "currency": "USD"
   },
   "CROX": {
@@ -5657,7 +5657,7 @@ window.STOCK_ANALYST = {
     "targetMean": 166.75,
     "targetHigh": 190.0,
     "targetLow": 128.0,
-    "price": 153.67,
+    "price": 153.76,
     "currency": "USD"
   },
   "MAIN": {
@@ -5667,7 +5667,7 @@ window.STOCK_ANALYST = {
     "targetMean": 60.62,
     "targetHigh": 70.0,
     "targetLow": 52.0,
-    "price": 55.81,
+    "price": 55.93,
     "currency": "USD"
   },
   "ESTC": {
@@ -5677,7 +5677,7 @@ window.STOCK_ANALYST = {
     "targetMean": 101.96,
     "targetHigh": 132.0,
     "targetLow": 70.0,
-    "price": 78.86,
+    "price": 77.0,
     "currency": "USD"
   },
   "CRSP": {
@@ -5687,7 +5687,7 @@ window.STOCK_ANALYST = {
     "targetMean": 85.42,
     "targetHigh": 291.0,
     "targetLow": 44.0,
-    "price": 44.62,
+    "price": 42.98,
     "currency": "USD"
   },
   "RELY": {
@@ -5697,17 +5697,17 @@ window.STOCK_ANALYST = {
     "targetMean": 31.73,
     "targetHigh": 36.0,
     "targetLow": 29.0,
-    "price": 24.3,
+    "price": 25.34,
     "currency": "USD"
   },
   "WIX": {
-    "rating": "none",
-    "ratingMean": null,
+    "rating": "buy",
+    "ratingMean": 2.32,
     "numAnalysts": 20,
     "targetMean": 78.25,
     "targetHigh": 110.0,
     "targetLow": 58.0,
-    "price": 61.8,
+    "price": 65.94,
     "currency": "USD"
   },
   "ZETA": {
@@ -5717,7 +5717,7 @@ window.STOCK_ANALYST = {
     "targetMean": 42.79,
     "targetHigh": 55.0,
     "targetLow": 33.0,
-    "price": 34.09,
+    "price": 34.2,
     "currency": "USD"
   },
   "MMYT": {
@@ -5727,7 +5727,7 @@ window.STOCK_ANALYST = {
     "targetMean": 67.7,
     "targetHigh": 80.0,
     "targetLow": 55.0,
-    "price": 53.19,
+    "price": 60.2,
     "currency": "USD"
   },
   "PI": {
@@ -5737,7 +5737,7 @@ window.STOCK_ANALYST = {
     "targetMean": 206.44,
     "targetHigh": 225.0,
     "targetLow": 174.0,
-    "price": 189.84,
+    "price": 191.87,
     "currency": "USD"
   },
   "QS": {
@@ -5747,7 +5747,7 @@ window.STOCK_ANALYST = {
     "targetMean": 5.22,
     "targetHigh": 8.3,
     "targetLow": 2.5,
-    "price": 2.75,
+    "price": 2.73,
     "currency": "USD"
   },
   "ENPH": {
@@ -5757,7 +5757,7 @@ window.STOCK_ANALYST = {
     "targetMean": 38.46,
     "targetHigh": 212.0,
     "targetLow": 16.0,
-    "price": 19.7,
+    "price": 20.28,
     "currency": "USD"
   },
   "ACHR": {
@@ -5767,7 +5767,7 @@ window.STOCK_ANALYST = {
     "targetMean": 9.98,
     "targetHigh": 18.0,
     "targetLow": 6.35,
-    "price": 3.19,
+    "price": 3.18,
     "currency": "USD"
   },
   "FSLY": {
@@ -5777,7 +5777,7 @@ window.STOCK_ANALYST = {
     "targetMean": 24.73,
     "targetHigh": 35.0,
     "targetLow": 17.0,
-    "price": 18.05,
+    "price": 17.55,
     "currency": "USD"
   },
   "MNSO": {
@@ -5785,39 +5785,39 @@ window.STOCK_ANALYST = {
     "ratingMean": 1.59,
     "numAnalysts": 16,
     "targetMean": 14.82,
-    "targetHigh": 19.49,
+    "targetHigh": 19.5,
     "targetLow": 11.48,
-    "price": 9.75,
+    "price": 10.07,
     "currency": "USD"
   },
   "CVLT": {
-    "rating": "buy",
-    "ratingMean": 1.84,
+    "rating": "none",
+    "ratingMean": null,
     "numAnalysts": 17,
     "targetMean": 189.77,
     "targetHigh": 210.0,
     "targetLow": 164.11,
-    "price": 168.75,
+    "price": 169.3,
     "currency": "USD"
   },
   "KC": {
     "rating": "strong_buy",
     "ratingMean": 1.27,
     "numAnalysts": 14,
-    "targetMean": 14.51,
-    "targetHigh": 26.54,
-    "targetLow": 7.99,
-    "price": 6.91,
+    "targetMean": 14.52,
+    "targetHigh": 26.55,
+    "targetLow": 8.0,
+    "price": 7.13,
     "currency": "USD"
   },
   "TDW": {
-    "rating": "buy",
-    "ratingMean": 2.12,
+    "rating": "none",
+    "ratingMean": null,
     "numAnalysts": 8,
     "targetMean": 98.62,
     "targetHigh": 120.0,
     "targetLow": 75.0,
-    "price": 77.31,
+    "price": 70.25,
     "currency": "USD"
   },
   "MARA": {
@@ -5827,7 +5827,7 @@ window.STOCK_ANALYST = {
     "targetMean": 15.76,
     "targetHigh": 27.0,
     "targetLow": 9.0,
-    "price": 5.08,
+    "price": 4.64,
     "currency": "USD"
   },
   "LMND": {
@@ -5837,7 +5837,7 @@ window.STOCK_ANALYST = {
     "targetMean": 52.89,
     "targetHigh": 92.0,
     "targetLow": 33.0,
-    "price": 34.78,
+    "price": 35.72,
     "currency": "USD"
   },
   "MAT": {
@@ -5847,7 +5847,7 @@ window.STOCK_ANALYST = {
     "targetMean": 17.58,
     "targetHigh": 26.0,
     "targetLow": 11.0,
-    "price": 14.33,
+    "price": 14.54,
     "currency": "USD"
   },
   "PLUG": {
@@ -5857,7 +5857,7 @@ window.STOCK_ANALYST = {
     "targetMean": 2.78,
     "targetHigh": 7.0,
     "targetLow": 0.75,
-    "price": 1.06,
+    "price": 1.07,
     "currency": "USD"
   },
   "EPR": {
@@ -5867,7 +5867,7 @@ window.STOCK_ANALYST = {
     "targetMean": 64.68,
     "targetHigh": 70.0,
     "targetLow": 58.0,
-    "price": 59.73,
+    "price": 59.7,
     "currency": "USD"
   },
   "VSCO": {
@@ -5887,7 +5887,7 @@ window.STOCK_ANALYST = {
     "targetMean": 65.21,
     "targetHigh": 75.0,
     "targetLow": 55.0,
-    "price": 50.32,
+    "price": 48.62,
     "currency": "USD"
   },
   "LBTYK": {
@@ -5897,7 +5897,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 11.01,
+    "price": 11.48,
     "currency": "USD"
   },
   "SOUN": {
@@ -5907,7 +5907,7 @@ window.STOCK_ANALYST = {
     "targetMean": 11.17,
     "targetHigh": 17.0,
     "targetLow": 5.0,
-    "price": 2.64,
+    "price": 2.59,
     "currency": "USD"
   },
   "LEU": {
@@ -5917,17 +5917,17 @@ window.STOCK_ANALYST = {
     "targetMean": 170.95,
     "targetHigh": 300.0,
     "targetLow": 85.0,
-    "price": 74.25,
+    "price": 70.94,
     "currency": "USD"
   },
   "SMR": {
     "rating": "hold",
     "ratingMean": 2.89,
     "numAnalysts": 16,
-    "targetMean": 7.83,
+    "targetMean": 7.67,
     "targetHigh": 19.0,
-    "targetLow": 2.8,
-    "price": 2.78,
+    "targetLow": 2.5,
+    "price": 2.74,
     "currency": "USD"
   },
   "BBWI": {
@@ -5937,7 +5937,7 @@ window.STOCK_ANALYST = {
     "targetMean": 23.2,
     "targetHigh": 52.0,
     "targetLow": 16.0,
-    "price": 15.92,
+    "price": 15.88,
     "currency": "USD"
   },
   "BILL": {
@@ -5947,7 +5947,7 @@ window.STOCK_ANALYST = {
     "targetMean": 63.9,
     "targetHigh": 73.0,
     "targetLow": 58.0,
-    "price": 61.7,
+    "price": 61.75,
     "currency": "USD"
   },
   "COCO": {
@@ -5957,7 +5957,7 @@ window.STOCK_ANALYST = {
     "targetMean": 79.1,
     "targetHigh": 90.0,
     "targetLow": 65.0,
-    "price": 57.06,
+    "price": 55.73,
     "currency": "USD"
   },
   "ANF": {
@@ -5967,7 +5967,7 @@ window.STOCK_ANALYST = {
     "targetMean": 189.64,
     "targetHigh": 220.0,
     "targetLow": 165.0,
-    "price": 178.24,
+    "price": 178.66,
     "currency": "USD"
   },
   "ACAD": {
@@ -5977,7 +5977,7 @@ window.STOCK_ANALYST = {
     "targetMean": 30.21,
     "targetHigh": 38.0,
     "targetLow": 16.0,
-    "price": 17.8,
+    "price": 17.92,
     "currency": "USD"
   },
   "MNDY": {
@@ -5987,7 +5987,7 @@ window.STOCK_ANALYST = {
     "targetMean": 100.29,
     "targetHigh": 165.0,
     "targetLow": 76.69,
-    "price": 64.73,
+    "price": 63.41,
     "currency": "USD"
   },
   "TWST": {
@@ -5997,7 +5997,7 @@ window.STOCK_ANALYST = {
     "targetMean": 128.59,
     "targetHigh": 175.0,
     "targetLow": 45.0,
-    "price": 100.65,
+    "price": 98.44,
     "currency": "USD"
   },
   "ELF": {
@@ -6007,7 +6007,7 @@ window.STOCK_ANALYST = {
     "targetMean": 131.06,
     "targetHigh": 140.0,
     "targetLow": 110.0,
-    "price": 113.82,
+    "price": 114.96,
     "currency": "USD"
   },
   "BMI": {
@@ -6017,7 +6017,7 @@ window.STOCK_ANALYST = {
     "targetMean": 170.5,
     "targetHigh": 190.0,
     "targetLow": 112.0,
-    "price": 155.0,
+    "price": 158.4,
     "currency": "USD"
   },
   "AAP": {
@@ -6027,7 +6027,7 @@ window.STOCK_ANALYST = {
     "targetMean": 48.48,
     "targetHigh": 70.0,
     "targetLow": 32.0,
-    "price": 41.37,
+    "price": 40.22,
     "currency": "USD"
   },
   "BOX": {
@@ -6037,7 +6037,7 @@ window.STOCK_ANALYST = {
     "targetMean": 54.43,
     "targetHigh": 65.0,
     "targetLow": 35.0,
-    "price": 46.97,
+    "price": 45.91,
     "currency": "USD"
   },
   "TMDX": {
@@ -6047,7 +6047,7 @@ window.STOCK_ANALYST = {
     "targetMean": 105.64,
     "targetHigh": 125.0,
     "targetLow": 80.0,
-    "price": 85.75,
+    "price": 90.25,
     "currency": "USD"
   },
   "ACMR": {
@@ -6057,7 +6057,7 @@ window.STOCK_ANALYST = {
     "targetMean": 93.1,
     "targetHigh": 140.0,
     "targetLow": 54.0,
-    "price": 37.81,
+    "price": 38.2,
     "currency": "USD"
   },
   "AVNT": {
@@ -6067,7 +6067,7 @@ window.STOCK_ANALYST = {
     "targetMean": 53.12,
     "targetHigh": 56.0,
     "targetLow": 50.0,
-    "price": 42.83,
+    "price": 43.1,
     "currency": "USD"
   },
   "IAC": {
@@ -6087,7 +6087,7 @@ window.STOCK_ANALYST = {
     "targetMean": 114.0,
     "targetHigh": 145.0,
     "targetLow": 93.0,
-    "price": 78.52,
+    "price": 80.56,
     "currency": "USD"
   },
   "TRMD": {
@@ -6097,7 +6097,7 @@ window.STOCK_ANALYST = {
     "targetMean": 44.5,
     "targetHigh": 45.0,
     "targetLow": 44.0,
-    "price": 37.77,
+    "price": 35.5,
     "currency": "USD"
   },
   "KD": {
@@ -6107,17 +6107,17 @@ window.STOCK_ANALYST = {
     "targetMean": 17.4,
     "targetHigh": 19.0,
     "targetLow": 15.0,
-    "price": 16.43,
+    "price": 16.24,
     "currency": "USD"
   },
   "MANU": {
     "rating": "buy",
     "ratingMean": 2.0,
     "numAnalysts": 2,
-    "targetMean": 22.9,
-    "targetHigh": 25.9,
-    "targetLow": 19.89,
-    "price": 23.64,
+    "targetMean": 22.83,
+    "targetHigh": 25.82,
+    "targetLow": 19.83,
+    "price": 24.01,
     "currency": "USD"
   },
   "FIZZ": {
@@ -6127,7 +6127,7 @@ window.STOCK_ANALYST = {
     "targetMean": 34.0,
     "targetHigh": 34.0,
     "targetLow": 34.0,
-    "price": 39.61,
+    "price": 35.19,
     "currency": "USD"
   },
   "ZIM": {
@@ -6137,7 +6137,7 @@ window.STOCK_ANALYST = {
     "targetMean": 30.05,
     "targetHigh": 39.0,
     "targetLow": 20.0,
-    "price": 32.57,
+    "price": 32.0,
     "currency": "USD"
   },
   "BB": {
@@ -6147,7 +6147,7 @@ window.STOCK_ANALYST = {
     "targetMean": 9.94,
     "targetHigh": 13.0,
     "targetLow": 6.6,
-    "price": 10.59,
+    "price": 10.55,
     "currency": "USD"
   },
   "AMBA": {
@@ -6157,7 +6157,7 @@ window.STOCK_ANALYST = {
     "targetMean": 51.8,
     "targetHigh": 90.0,
     "targetLow": 30.0,
-    "price": 30.83,
+    "price": 30.98,
     "currency": "USD"
   },
   "UPST": {
@@ -6167,7 +6167,7 @@ window.STOCK_ANALYST = {
     "targetMean": 31.21,
     "targetHigh": 46.0,
     "targetLow": 21.0,
-    "price": 16.41,
+    "price": 16.49,
     "currency": "USD"
   },
   "CLSK": {
@@ -6177,7 +6177,7 @@ window.STOCK_ANALYST = {
     "targetMean": 17.7,
     "targetHigh": 27.0,
     "targetLow": 9.5,
-    "price": 5.13,
+    "price": 4.58,
     "currency": "USD"
   },
   "WK": {
@@ -6187,7 +6187,7 @@ window.STOCK_ANALYST = {
     "targetMean": 91.5,
     "targetHigh": 111.0,
     "targetLow": 80.0,
-    "price": 66.0,
+    "price": 62.96,
     "currency": "USD"
   },
   "RUN": {
@@ -6197,7 +6197,7 @@ window.STOCK_ANALYST = {
     "targetMean": 13.59,
     "targetHigh": 30.0,
     "targetLow": 7.0,
-    "price": 7.12,
+    "price": 7.08,
     "currency": "USD"
   },
   "AWR": {
@@ -6207,7 +6207,7 @@ window.STOCK_ANALYST = {
     "targetMean": 90.5,
     "targetHigh": 99.0,
     "targetLow": 82.0,
-    "price": 90.37,
+    "price": 92.2,
     "currency": "USD"
   },
   "RSI": {
@@ -6217,7 +6217,7 @@ window.STOCK_ANALYST = {
     "targetMean": 22.57,
     "targetHigh": 27.0,
     "targetLow": 15.0,
-    "price": 12.79,
+    "price": 12.8,
     "currency": "USD"
   },
   "AEHR": {
@@ -6227,7 +6227,7 @@ window.STOCK_ANALYST = {
     "targetMean": 117.0,
     "targetHigh": 140.0,
     "targetLow": 90.0,
-    "price": 44.29,
+    "price": 44.78,
     "currency": "USD"
   },
   "TXG": {
@@ -6237,7 +6237,7 @@ window.STOCK_ANALYST = {
     "targetMean": 66.2,
     "targetHigh": 90.0,
     "targetLow": 50.0,
-    "price": 58.49,
+    "price": 59.96,
     "currency": "USD"
   },
   "SEZL": {
@@ -6247,7 +6247,7 @@ window.STOCK_ANALYST = {
     "targetMean": 188.0,
     "targetHigh": 220.0,
     "targetLow": 170.0,
-    "price": 137.85,
+    "price": 151.5,
     "currency": "USD"
   },
   "WU": {
@@ -6257,7 +6257,7 @@ window.STOCK_ANALYST = {
     "targetMean": 6.73,
     "targetHigh": 8.5,
     "targetLow": 6.0,
-    "price": 6.11,
+    "price": 5.85,
     "currency": "USD"
   },
   "BTDR": {
@@ -6267,7 +6267,7 @@ window.STOCK_ANALYST = {
     "targetMean": 19.0,
     "targetHigh": 35.0,
     "targetLow": 8.0,
-    "price": 3.42,
+    "price": 2.97,
     "currency": "USD"
   },
   "WDFC": {
@@ -6277,7 +6277,7 @@ window.STOCK_ANALYST = {
     "targetMean": 254.0,
     "targetHigh": 282.0,
     "targetLow": 215.0,
-    "price": 226.43,
+    "price": 226.8,
     "currency": "USD"
   },
   "SBLK": {
@@ -6287,17 +6287,17 @@ window.STOCK_ANALYST = {
     "targetMean": 34.22,
     "targetHigh": 38.0,
     "targetLow": 33.0,
-    "price": 27.73,
+    "price": 27.11,
     "currency": "USD"
   },
   "PAGS": {
     "rating": "hold",
     "ratingMean": 2.57,
     "numAnalysts": 14,
-    "targetMean": 10.28,
-    "targetHigh": 14.05,
-    "targetLow": 6.68,
-    "price": 7.66,
+    "targetMean": 10.17,
+    "targetHigh": 14.1,
+    "targetLow": 6.7,
+    "price": 7.72,
     "currency": "USD"
   },
   "HOG": {
@@ -6307,7 +6307,7 @@ window.STOCK_ANALYST = {
     "targetMean": 32.32,
     "targetHigh": 40.0,
     "targetLow": 21.0,
-    "price": 30.88,
+    "price": 29.75,
     "currency": "USD"
   },
   "SLNO": {
@@ -6327,7 +6327,7 @@ window.STOCK_ANALYST = {
     "targetMean": 14.42,
     "targetHigh": 16.75,
     "targetLow": 11.0,
-    "price": 6.86,
+    "price": 6.84,
     "currency": "USD"
   },
   "RLX": {
@@ -6337,7 +6337,7 @@ window.STOCK_ANALYST = {
     "targetMean": 2.41,
     "targetHigh": 3.2,
     "targetLow": 1.5,
-    "price": 1.65,
+    "price": 1.69,
     "currency": "USD"
   },
   "BRZE": {
@@ -6347,7 +6347,7 @@ window.STOCK_ANALYST = {
     "targetMean": 47.54,
     "targetHigh": 48.0,
     "targetLow": 47.5,
-    "price": 46.53,
+    "price": 46.55,
     "currency": "USD"
   },
   "UAA": {
@@ -6357,7 +6357,7 @@ window.STOCK_ANALYST = {
     "targetMean": 6.24,
     "targetHigh": 12.0,
     "targetLow": 4.0,
-    "price": 4.6,
+    "price": 4.5,
     "currency": "USD"
   },
   "UA": {
@@ -6367,7 +6367,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 4.41,
+    "price": 4.34,
     "currency": "USD"
   },
   "SEDG": {
@@ -6377,7 +6377,7 @@ window.STOCK_ANALYST = {
     "targetMean": 29.17,
     "targetHigh": 42.0,
     "targetLow": 23.0,
-    "price": 19.26,
+    "price": 19.07,
     "currency": "USD"
   },
   "DJT": {
@@ -6387,7 +6387,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 3.17,
+    "price": 3.18,
     "currency": "USD"
   },
   "FIGS": {
@@ -6397,7 +6397,7 @@ window.STOCK_ANALYST = {
     "targetMean": 23.44,
     "targetHigh": 28.0,
     "targetLow": 15.0,
-    "price": 21.22,
+    "price": 22.0,
     "currency": "USD"
   },
   "ACHC": {
@@ -6407,7 +6407,7 @@ window.STOCK_ANALYST = {
     "targetMean": 39.07,
     "targetHigh": 46.0,
     "targetLow": 19.0,
-    "price": 34.67,
+    "price": 33.26,
     "currency": "USD"
   },
   "AMSC": {
@@ -6417,7 +6417,7 @@ window.STOCK_ANALYST = {
     "targetMean": 50.75,
     "targetHigh": 54.0,
     "targetLow": 48.0,
-    "price": 23.35,
+    "price": 23.98,
     "currency": "USD"
   },
   "ADMA": {
@@ -6427,7 +6427,7 @@ window.STOCK_ANALYST = {
     "targetMean": 18.0,
     "targetHigh": 22.0,
     "targetLow": 13.0,
-    "price": 12.33,
+    "price": 12.61,
     "currency": "USD"
   },
   "FRSH": {
@@ -6437,17 +6437,17 @@ window.STOCK_ANALYST = {
     "targetMean": 16.57,
     "targetHigh": 25.0,
     "targetLow": 13.0,
-    "price": 12.03,
+    "price": 11.68,
     "currency": "USD"
   },
   "LU": {
     "rating": "none",
     "ratingMean": null,
     "numAnalysts": 4,
-    "targetMean": 20.54,
-    "targetHigh": 42.54,
+    "targetMean": 20.55,
+    "targetHigh": 42.55,
     "targetLow": 8.67,
-    "price": 7.73,
+    "price": 8.38,
     "currency": "USD"
   },
   "LCID": {
@@ -6457,7 +6457,7 @@ window.STOCK_ANALYST = {
     "targetMean": 4.05,
     "targetHigh": 9.0,
     "targetLow": 1.0,
-    "price": 2.97,
+    "price": 2.98,
     "currency": "USD"
   },
   "VNET": {
@@ -6467,7 +6467,7 @@ window.STOCK_ANALYST = {
     "targetMean": 7.38,
     "targetHigh": 19.46,
     "targetLow": 1.9,
-    "price": 1.95,
+    "price": 2.04,
     "currency": "USD"
   },
   "HTO": {
@@ -6477,7 +6477,7 @@ window.STOCK_ANALYST = {
     "targetMean": 67.12,
     "targetHigh": 74.0,
     "targetLow": 60.0,
-    "price": 59.49,
+    "price": 58.51,
     "currency": "USD"
   },
   "XRAY": {
@@ -6487,7 +6487,7 @@ window.STOCK_ANALYST = {
     "targetMean": 10.77,
     "targetHigh": 14.0,
     "targetLow": 8.0,
-    "price": 7.8,
+    "price": 7.95,
     "currency": "USD"
   },
   "CPRI": {
@@ -6497,7 +6497,7 @@ window.STOCK_ANALYST = {
     "targetMean": 22.83,
     "targetHigh": 45.5,
     "targetLow": 13.0,
-    "price": 16.78,
+    "price": 16.61,
     "currency": "USD"
   },
   "AXGN": {
@@ -6507,17 +6507,17 @@ window.STOCK_ANALYST = {
     "targetMean": 61.45,
     "targetHigh": 75.0,
     "targetLow": 56.0,
-    "price": 61.0,
+    "price": 61.94,
     "currency": "USD"
   },
   "PTON": {
-    "rating": "none",
-    "ratingMean": null,
+    "rating": "buy",
+    "ratingMean": 2.35,
     "numAnalysts": 15,
     "targetMean": 7.76,
     "targetHigh": 20.0,
     "targetLow": 4.4,
-    "price": 5.47,
+    "price": 5.46,
     "currency": "USD"
   },
   "ADPT": {
@@ -6527,7 +6527,7 @@ window.STOCK_ANALYST = {
     "targetMean": 34.14,
     "targetHigh": 36.0,
     "targetLow": 30.0,
-    "price": 29.77,
+    "price": 30.15,
     "currency": "USD"
   },
   "SAM": {
@@ -6537,7 +6537,7 @@ window.STOCK_ANALYST = {
     "targetMean": 202.0,
     "targetHigh": 295.0,
     "targetLow": 153.0,
-    "price": 215.09,
+    "price": 222.08,
     "currency": "USD"
   },
   "ARR": {
@@ -6547,7 +6547,7 @@ window.STOCK_ANALYST = {
     "targetMean": 15.06,
     "targetHigh": 18.0,
     "targetLow": 12.5,
-    "price": 12.0,
+    "price": 12.09,
     "currency": "USD"
   },
   "EOSE": {
@@ -6557,7 +6557,7 @@ window.STOCK_ANALYST = {
     "targetMean": 4.86,
     "targetHigh": 10.0,
     "targetLow": 2.0,
-    "price": 1.41,
+    "price": 1.3,
     "currency": "USD"
   },
   "DAC": {
@@ -6567,7 +6567,7 @@ window.STOCK_ANALYST = {
     "targetMean": 165.0,
     "targetHigh": 174.0,
     "targetLow": 156.0,
-    "price": 150.91,
+    "price": 147.99,
     "currency": "USD"
   },
   "QUBT": {
@@ -6577,7 +6577,7 @@ window.STOCK_ANALYST = {
     "targetMean": 16.67,
     "targetHigh": 24.0,
     "targetLow": 10.0,
-    "price": 5.52,
+    "price": 5.46,
     "currency": "USD"
   },
   "MESO": {
@@ -6587,7 +6587,7 @@ window.STOCK_ANALYST = {
     "targetMean": 37.0,
     "targetHigh": 39.0,
     "targetLow": 35.0,
-    "price": 11.3,
+    "price": 10.41,
     "currency": "USD"
   },
   "SEM": {
@@ -6607,17 +6607,17 @@ window.STOCK_ANALYST = {
     "targetMean": 4.93,
     "targetHigh": 6.6,
     "targetLow": 4.0,
-    "price": 3.38,
+    "price": 3.43,
     "currency": "USD"
   },
   "AGRO": {
     "rating": "buy",
     "ratingMean": 2.25,
     "numAnalysts": 8,
-    "targetMean": 12.22,
+    "targetMean": 11.73,
     "targetHigh": 16.0,
     "targetLow": 8.5,
-    "price": 7.93,
+    "price": 7.84,
     "currency": "USD"
   },
   "WB": {
@@ -6627,7 +6627,7 @@ window.STOCK_ANALYST = {
     "targetMean": 6.5,
     "targetHigh": 8.1,
     "targetLow": 5.0,
-    "price": 5.04,
+    "price": 5.23,
     "currency": "USD"
   },
   "BBAI": {
@@ -6637,7 +6637,7 @@ window.STOCK_ANALYST = {
     "targetMean": 3.5,
     "targetHigh": 4.0,
     "targetLow": 3.0,
-    "price": 1.73,
+    "price": 1.71,
     "currency": "USD"
   },
   "LAC": {
@@ -6647,17 +6647,17 @@ window.STOCK_ANALYST = {
     "targetMean": 3.74,
     "targetHigh": 8.0,
     "targetLow": 1.75,
-    "price": 1.15,
+    "price": 1.12,
     "currency": "USD"
   },
   "WGS": {
     "rating": "strong_buy",
-    "ratingMean": 1.12,
-    "numAnalysts": 8,
-    "targetMean": 82.0,
-    "targetHigh": 102.0,
+    "ratingMean": 1.14,
+    "numAnalysts": 7,
+    "targetMean": 79.14,
+    "targetHigh": 90.0,
     "targetLow": 65.0,
-    "price": 52.9,
+    "price": 49.58,
     "currency": "USD"
   },
   "AGYS": {
@@ -6667,7 +6667,7 @@ window.STOCK_ANALYST = {
     "targetMean": 142.33,
     "targetHigh": 159.0,
     "targetLow": 135.0,
-    "price": 114.3,
+    "price": 111.29,
     "currency": "USD"
   },
   "LTC": {
@@ -6677,27 +6677,27 @@ window.STOCK_ANALYST = {
     "targetMean": 49.14,
     "targetHigh": 55.0,
     "targetLow": 43.0,
-    "price": 43.04,
+    "price": 42.65,
     "currency": "USD"
   },
   "RDW": {
     "rating": "buy",
-    "ratingMean": 2.21,
-    "numAnalysts": 11,
-    "targetMean": 11.64,
+    "ratingMean": 2.31,
+    "numAnalysts": 10,
+    "targetMean": 11.6,
     "targetHigh": 15.0,
     "targetLow": 5.0,
-    "price": 6.77,
+    "price": 6.69,
     "currency": "USD"
   },
   "FMC": {
     "rating": "hold",
     "ratingMean": 2.82,
     "numAnalysts": 14,
-    "targetMean": 7.55,
+    "targetMean": 7.34,
     "targetHigh": 18.0,
     "targetLow": 4.0,
-    "price": 3.86,
+    "price": 3.74,
     "currency": "USD"
   },
   "MQ": {
@@ -6707,7 +6707,7 @@ window.STOCK_ANALYST = {
     "targetMean": 20.78,
     "targetHigh": 25.0,
     "targetLow": 18.0,
-    "price": 16.38,
+    "price": 16.34,
     "currency": "USD"
   },
   "JBLU": {
@@ -6717,7 +6717,7 @@ window.STOCK_ANALYST = {
     "targetMean": 4.25,
     "targetHigh": 7.0,
     "targetLow": 2.3,
-    "price": 3.2,
+    "price": 3.67,
     "currency": "USD"
   },
   "AHCO": {
@@ -6727,7 +6727,7 @@ window.STOCK_ANALYST = {
     "targetMean": 8.86,
     "targetHigh": 10.0,
     "targetLow": 8.0,
-    "price": 7.52,
+    "price": 7.34,
     "currency": "USD"
   },
   "RXRX": {
@@ -6737,7 +6737,7 @@ window.STOCK_ANALYST = {
     "targetMean": 6.8,
     "targetHigh": 10.0,
     "targetLow": 4.0,
-    "price": 2.83,
+    "price": 2.79,
     "currency": "USD"
   },
   "AMLX": {
@@ -6747,7 +6747,7 @@ window.STOCK_ANALYST = {
     "targetMean": 43.0,
     "targetHigh": 57.0,
     "targetLow": 25.0,
-    "price": 30.02,
+    "price": 30.5,
     "currency": "USD"
   },
   "WOLF": {
@@ -6757,7 +6757,7 @@ window.STOCK_ANALYST = {
     "targetMean": 24.0,
     "targetHigh": 25.0,
     "targetLow": 23.0,
-    "price": 18.49,
+    "price": 17.83,
     "currency": "USD"
   },
   "FIVN": {
@@ -6767,7 +6767,7 @@ window.STOCK_ANALYST = {
     "targetMean": 35.5,
     "targetHigh": 50.0,
     "targetLow": 24.0,
-    "price": 25.12,
+    "price": 24.62,
     "currency": "USD"
   },
   "PAYO": {
@@ -6787,7 +6787,7 @@ window.STOCK_ANALYST = {
     "targetMean": 17.33,
     "targetHigh": 25.0,
     "targetLow": 10.0,
-    "price": 18.11,
+    "price": 17.78,
     "currency": "USD"
   },
   "APPN": {
@@ -6797,7 +6797,7 @@ window.STOCK_ANALYST = {
     "targetMean": 57.2,
     "targetHigh": 69.0,
     "targetLow": 42.0,
-    "price": 54.96,
+    "price": 55.09,
     "currency": "USD"
   },
   "ASAN": {
@@ -6807,7 +6807,7 @@ window.STOCK_ANALYST = {
     "targetMean": 10.97,
     "targetHigh": 15.0,
     "targetLow": 6.35,
-    "price": 8.35,
+    "price": 7.66,
     "currency": "USD"
   },
   "GCT": {
@@ -6817,7 +6817,7 @@ window.STOCK_ANALYST = {
     "targetMean": 73.67,
     "targetHigh": 87.0,
     "targetLow": 65.0,
-    "price": 68.76,
+    "price": 71.2,
     "currency": "USD"
   },
   "KSS": {
@@ -6827,7 +6827,7 @@ window.STOCK_ANALYST = {
     "targetMean": 23.96,
     "targetHigh": 41.5,
     "targetLow": 13.0,
-    "price": 23.3,
+    "price": 22.23,
     "currency": "USD"
   },
   "IIPR": {
@@ -6837,7 +6837,7 @@ window.STOCK_ANALYST = {
     "targetMean": 62.15,
     "targetHigh": 90.0,
     "targetLow": 46.0,
-    "price": 44.98,
+    "price": 45.21,
     "currency": "USD"
   },
   "ENVX": {
@@ -6857,7 +6857,7 @@ window.STOCK_ANALYST = {
     "targetMean": 90.75,
     "targetHigh": 140.0,
     "targetLow": 37.0,
-    "price": 29.34,
+    "price": 29.3,
     "currency": "USD"
   },
   "BAND": {
@@ -6867,7 +6867,7 @@ window.STOCK_ANALYST = {
     "targetMean": 67.0,
     "targetHigh": 86.0,
     "targetLow": 52.0,
-    "price": 37.37,
+    "price": 37.58,
     "currency": "USD"
   },
   "PSEC": {
@@ -6887,7 +6887,7 @@ window.STOCK_ANALYST = {
     "targetMean": 18.69,
     "targetHigh": 30.0,
     "targetLow": 14.0,
-    "price": 11.07,
+    "price": 10.52,
     "currency": "USD"
   },
   "AI": {
@@ -6897,7 +6897,7 @@ window.STOCK_ANALYST = {
     "targetMean": 7.8,
     "targetHigh": 12.0,
     "targetLow": 5.5,
-    "price": 5.28,
+    "price": 4.98,
     "currency": "USD"
   },
   "TRIP": {
@@ -6907,17 +6907,17 @@ window.STOCK_ANALYST = {
     "targetMean": 11.46,
     "targetHigh": 21.0,
     "targetLow": 6.0,
-    "price": 7.4,
+    "price": 7.94,
     "currency": "USD"
   },
   "NVAX": {
-    "rating": "buy",
-    "ratingMean": 2.33,
+    "rating": "none",
+    "ratingMean": null,
     "numAnalysts": 9,
     "targetMean": 14.11,
     "targetHigh": 25.0,
     "targetLow": 7.0,
-    "price": 7.61,
+    "price": 7.45,
     "currency": "USD"
   },
   "UPWK": {
@@ -6927,17 +6927,17 @@ window.STOCK_ANALYST = {
     "targetMean": 11.21,
     "targetHigh": 14.0,
     "targetLow": 8.0,
-    "price": 7.49,
+    "price": 7.54,
     "currency": "USD"
   },
   "WEN": {
-    "rating": "none",
-    "ratingMean": null,
+    "rating": "hold",
+    "ratingMean": 3.0,
     "numAnalysts": 13,
-    "targetMean": 8.04,
+    "targetMean": 8.08,
     "targetHigh": 11.0,
     "targetLow": 6.0,
-    "price": 9.65,
+    "price": 9.59,
     "currency": "USD"
   },
   "IQ": {
@@ -6947,7 +6947,7 @@ window.STOCK_ANALYST = {
     "targetMean": 1.11,
     "targetHigh": 1.58,
     "targetLow": 0.3,
-    "price": 0.53,
+    "price": 0.6,
     "currency": "USD"
   },
   "TDOC": {
@@ -6957,7 +6957,7 @@ window.STOCK_ANALYST = {
     "targetMean": 8.86,
     "targetHigh": 11.5,
     "targetLow": 6.0,
-    "price": 7.6,
+    "price": 7.62,
     "currency": "USD"
   },
   "COUR": {
@@ -6967,7 +6967,7 @@ window.STOCK_ANALYST = {
     "targetMean": 5.5,
     "targetHigh": 7.0,
     "targetLow": 4.5,
-    "price": 3.6,
+    "price": 3.69,
     "currency": "USD"
   },
   "AMPL": {
@@ -6977,7 +6977,7 @@ window.STOCK_ANALYST = {
     "targetMean": 21.73,
     "targetHigh": 24.0,
     "targetLow": 18.0,
-    "price": 18.55,
+    "price": 18.48,
     "currency": "USD"
   },
   "OXLC": {
@@ -6987,17 +6987,17 @@ window.STOCK_ANALYST = {
     "targetMean": 12.5,
     "targetHigh": 12.5,
     "targetLow": 12.5,
-    "price": 5.46,
+    "price": 5.56,
     "currency": "USD"
   },
   "CRON": {
     "rating": "strong_buy",
     "ratingMean": 1.4,
     "numAnalysts": 1,
-    "targetMean": 2.93,
-    "targetHigh": 2.93,
-    "targetLow": 2.93,
-    "price": 3.05,
+    "targetMean": 2.92,
+    "targetHigh": 2.92,
+    "targetLow": 2.92,
+    "price": 3.02,
     "currency": "USD"
   },
   "AMPH": {
@@ -7007,17 +7007,17 @@ window.STOCK_ANALYST = {
     "targetMean": 26.33,
     "targetHigh": 34.0,
     "targetLow": 20.0,
-    "price": 29.03,
+    "price": 28.98,
     "currency": "USD"
   },
   "SLI": {
     "rating": "none",
     "ratingMean": null,
     "numAnalysts": 4,
-    "targetMean": 3.71,
-    "targetHigh": 4.73,
-    "targetLow": 2.42,
-    "price": 1.02,
+    "targetMean": 3.7,
+    "targetHigh": 4.72,
+    "targetLow": 2.41,
+    "price": 1.01,
     "currency": "USD"
   },
   "INMD": {
@@ -7027,7 +7027,7 @@ window.STOCK_ANALYST = {
     "targetMean": 14.0,
     "targetHigh": 15.0,
     "targetLow": 13.0,
-    "price": 12.31,
+    "price": 12.25,
     "currency": "USD"
   },
   "SANA": {
@@ -7037,17 +7037,17 @@ window.STOCK_ANALYST = {
     "targetMean": 8.43,
     "targetHigh": 13.0,
     "targetLow": 6.0,
-    "price": 2.45,
+    "price": 2.46,
     "currency": "USD"
   },
   "JMIA": {
     "rating": "strong_buy",
     "ratingMean": 1.2,
     "numAnalysts": 5,
-    "targetMean": 6.43,
-    "targetHigh": 12.84,
-    "targetLow": 4.44,
-    "price": 4.19,
+    "targetMean": 6.41,
+    "targetHigh": 12.79,
+    "targetLow": 4.42,
+    "price": 4.22,
     "currency": "USD"
   },
   "AMC": {
@@ -7057,7 +7057,7 @@ window.STOCK_ANALYST = {
     "targetMean": 3.98,
     "targetHigh": 5.0,
     "targetLow": 2.6,
-    "price": 3.78,
+    "price": 3.68,
     "currency": "USD"
   },
   "ARKO": {
@@ -7067,7 +7067,7 @@ window.STOCK_ANALYST = {
     "targetMean": 8.5,
     "targetHigh": 10.0,
     "targetLow": 7.0,
-    "price": 3.2,
+    "price": 3.4,
     "currency": "USD"
   },
   "CRSR": {
@@ -7077,7 +7077,7 @@ window.STOCK_ANALYST = {
     "targetMean": 13.22,
     "targetHigh": 17.0,
     "targetLow": 11.0,
-    "price": 11.32,
+    "price": 11.1,
     "currency": "USD"
   },
   "TLRY": {
@@ -7087,7 +7087,7 @@ window.STOCK_ANALYST = {
     "targetMean": 5.61,
     "targetHigh": 13.0,
     "targetLow": 4.0,
-    "price": 1.84,
+    "price": 1.86,
     "currency": "USD"
   },
   "EH": {
@@ -7095,9 +7095,9 @@ window.STOCK_ANALYST = {
     "ratingMean": null,
     "numAnalysts": 8,
     "targetMean": 7.83,
-    "targetHigh": 16.12,
+    "targetHigh": 16.13,
     "targetLow": 3.93,
-    "price": 2.74,
+    "price": 2.71,
     "currency": "USD"
   },
   "NRDS": {
@@ -7107,7 +7107,7 @@ window.STOCK_ANALYST = {
     "targetMean": 9.5,
     "targetHigh": 12.0,
     "targetLow": 8.0,
-    "price": 7.64,
+    "price": 7.7,
     "currency": "USD"
   },
   "NEGG": {
@@ -7117,7 +7117,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 9.1,
+    "price": 9.29,
     "currency": "USD"
   },
   "FCEL": {
@@ -7127,7 +7127,7 @@ window.STOCK_ANALYST = {
     "targetMean": 21.1,
     "targetHigh": 32.0,
     "targetLow": 8.0,
-    "price": 8.48,
+    "price": 7.99,
     "currency": "USD"
   },
   "DNUT": {
@@ -7137,7 +7137,7 @@ window.STOCK_ANALYST = {
     "targetMean": 4.52,
     "targetHigh": 6.3,
     "targetLow": 3.0,
-    "price": 2.85,
+    "price": 2.73,
     "currency": "USD"
   },
   "AIV": {
@@ -7157,7 +7157,7 @@ window.STOCK_ANALYST = {
     "targetMean": 12.11,
     "targetHigh": 18.0,
     "targetLow": 8.0,
-    "price": 8.89,
+    "price": 9.01,
     "currency": "USD"
   },
   "TASK": {
@@ -7167,7 +7167,7 @@ window.STOCK_ANALYST = {
     "targetMean": 9.17,
     "targetHigh": 12.0,
     "targetLow": 8.0,
-    "price": 9.66,
+    "price": 9.74,
     "currency": "USD"
   },
   "TDUP": {
@@ -7177,7 +7177,7 @@ window.STOCK_ANALYST = {
     "targetMean": 2.6,
     "targetHigh": 3.5,
     "targetLow": 2.0,
-    "price": 1.29,
+    "price": 1.3,
     "currency": "USD"
   },
   "GEMI": {
@@ -7187,7 +7187,7 @@ window.STOCK_ANALYST = {
     "targetMean": 3.94,
     "targetHigh": 6.0,
     "targetLow": 1.75,
-    "price": 1.31,
+    "price": 1.24,
     "currency": "USD"
   },
   "DNA": {
@@ -7197,7 +7197,7 @@ window.STOCK_ANALYST = {
     "targetMean": 8.0,
     "targetHigh": 11.0,
     "targetLow": 5.0,
-    "price": 6.65,
+    "price": 6.77,
     "currency": "USD"
   },
   "BMBL": {
@@ -7207,7 +7207,7 @@ window.STOCK_ANALYST = {
     "targetMean": 4.51,
     "targetHigh": 6.05,
     "targetLow": 3.0,
-    "price": 6.01,
+    "price": 6.0,
     "currency": "USD"
   },
   "SFIX": {
@@ -7217,7 +7217,7 @@ window.STOCK_ANALYST = {
     "targetMean": 3.4,
     "targetHigh": 4.0,
     "targetLow": 2.5,
-    "price": 2.22,
+    "price": 3.45,
     "currency": "USD"
   },
   "BTBT": {
@@ -7227,7 +7227,7 @@ window.STOCK_ANALYST = {
     "targetMean": 3.25,
     "targetHigh": 3.5,
     "targetLow": 2.25,
-    "price": 0.53,
+    "price": 0.48,
     "currency": "USD"
   },
   "PUBM": {
@@ -7237,7 +7237,7 @@ window.STOCK_ANALYST = {
     "targetMean": 22.18,
     "targetHigh": 25.0,
     "targetLow": 18.0,
-    "price": 22.85,
+    "price": 22.76,
     "currency": "USD"
   },
   "CGC": {
@@ -7247,7 +7247,7 @@ window.STOCK_ANALYST = {
     "targetMean": 0.9,
     "targetHigh": 0.9,
     "targetLow": 0.9,
-    "price": 0.42,
+    "price": 0.43,
     "currency": "USD"
   },
   "BBW": {
@@ -7257,7 +7257,7 @@ window.STOCK_ANALYST = {
     "targetMean": 31.67,
     "targetHigh": 35.0,
     "targetLow": 30.0,
-    "price": 20.53,
+    "price": 20.37,
     "currency": "USD"
   },
   "BYND": {
@@ -7267,17 +7267,17 @@ window.STOCK_ANALYST = {
     "targetMean": 5.5,
     "targetHigh": 6.0,
     "targetLow": 5.0,
-    "price": 8.18,
+    "price": 7.86,
     "currency": "USD"
   },
   "FVRR": {
-    "rating": "none",
-    "ratingMean": null,
+    "rating": "hold",
+    "ratingMean": 3.0,
     "numAnalysts": 6,
     "targetMean": 9.42,
     "targetHigh": 10.0,
     "targetLow": 9.0,
-    "price": 7.15,
+    "price": 7.32,
     "currency": "USD"
   },
   "ATOM": {
@@ -7287,7 +7287,7 @@ window.STOCK_ANALYST = {
     "targetMean": 8.5,
     "targetHigh": 8.5,
     "targetLow": 8.5,
-    "price": 2.18,
+    "price": 2.0,
     "currency": "USD"
   },
   "OSPN": {
@@ -7297,7 +7297,7 @@ window.STOCK_ANALYST = {
     "targetMean": 23.5,
     "targetHigh": 32.0,
     "targetLow": 18.0,
-    "price": 25.15,
+    "price": 24.8,
     "currency": "USD"
   },
   "FUBO": {
@@ -7307,7 +7307,7 @@ window.STOCK_ANALYST = {
     "targetMean": 14.88,
     "targetHigh": 19.0,
     "targetLow": 10.0,
-    "price": 4.95,
+    "price": 4.87,
     "currency": "USD"
   },
   "NNDM": {
@@ -7317,7 +7317,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 0.98,
+    "price": 1.02,
     "currency": "USD"
   },
   "HNST": {
@@ -7327,7 +7327,7 @@ window.STOCK_ANALYST = {
     "targetMean": 5.31,
     "targetHigh": 6.0,
     "targetLow": 4.85,
-    "price": 4.41,
+    "price": 4.58,
     "currency": "USD"
   },
   "TCPC": {
@@ -7337,7 +7337,7 @@ window.STOCK_ANALYST = {
     "targetMean": 4.33,
     "targetHigh": 4.5,
     "targetLow": 4.0,
-    "price": 3.92,
+    "price": 3.98,
     "currency": "USD"
   },
   "ASPN": {
@@ -7357,7 +7357,7 @@ window.STOCK_ANALYST = {
     "targetMean": 15.75,
     "targetHigh": 27.0,
     "targetLow": 9.0,
-    "price": 13.05,
+    "price": 12.33,
     "currency": "USD"
   },
   "CLPT": {
@@ -7367,7 +7367,7 @@ window.STOCK_ANALYST = {
     "targetMean": 17.67,
     "targetHigh": 25.0,
     "targetLow": 10.0,
-    "price": 7.01,
+    "price": 7.11,
     "currency": "USD"
   },
   "EGHT": {
@@ -7377,7 +7377,7 @@ window.STOCK_ANALYST = {
     "targetMean": 2.58,
     "targetHigh": 3.25,
     "targetLow": 1.5,
-    "price": 1.94,
+    "price": 2.04,
     "currency": "USD"
   },
   "MLAC": {
@@ -7397,17 +7397,17 @@ window.STOCK_ANALYST = {
     "targetMean": 5.4,
     "targetHigh": 5.8,
     "targetLow": 5.0,
-    "price": 3.34,
+    "price": 3.59,
     "currency": "USD"
   },
   "ANGI": {
     "rating": "none",
     "ratingMean": null,
     "numAnalysts": 5,
-    "targetMean": 9.2,
+    "targetMean": 9.0,
     "targetHigh": 14.0,
-    "targetLow": 6.0,
-    "price": 5.14,
+    "targetLow": 5.0,
+    "price": 5.18,
     "currency": "USD"
   },
   "ABEO": {
@@ -7417,7 +7417,7 @@ window.STOCK_ANALYST = {
     "targetMean": 15.44,
     "targetHigh": 21.0,
     "targetLow": 7.5,
-    "price": 2.36,
+    "price": 2.43,
     "currency": "USD"
   },
   "GPRO": {
@@ -7427,7 +7427,7 @@ window.STOCK_ANALYST = {
     "targetMean": 0.45,
     "targetHigh": 0.45,
     "targetLow": 0.45,
-    "price": 0.49,
+    "price": 0.48,
     "currency": "USD"
   },
   "SPCE": {
@@ -7437,17 +7437,17 @@ window.STOCK_ANALYST = {
     "targetMean": 3.01,
     "targetHigh": 4.5,
     "targetLow": 1.75,
-    "price": 1.2,
+    "price": 1.16,
     "currency": "USD"
   },
   "FNKO": {
-    "rating": "none",
-    "ratingMean": null,
+    "rating": "buy",
+    "ratingMean": 2.0,
     "numAnalysts": 2,
     "targetMean": 7.62,
     "targetHigh": 8.0,
     "targetLow": 7.25,
-    "price": 5.98,
+    "price": 6.57,
     "currency": "USD"
   },
   "ARQQ": {
@@ -7457,7 +7457,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 17.14,
+    "price": 16.23,
     "currency": "USD"
   },
   "KLTR": {
@@ -7477,7 +7477,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 3.75,
+    "price": 3.76,
     "currency": "USD"
   },
   "VERI": {
@@ -7487,7 +7487,7 @@ window.STOCK_ANALYST = {
     "targetMean": 3.88,
     "targetHigh": 6.0,
     "targetLow": 2.0,
-    "price": 0.26,
+    "price": 0.23,
     "currency": "USD"
   },
   "PLBY": {
@@ -7497,7 +7497,7 @@ window.STOCK_ANALYST = {
     "targetMean": 2.75,
     "targetHigh": 4.0,
     "targetLow": 1.5,
-    "price": 0.83,
+    "price": 0.77,
     "currency": "USD"
   },
   "ONL": {
@@ -7507,7 +7507,7 @@ window.STOCK_ANALYST = {
     "targetMean": 3.5,
     "targetHigh": 3.5,
     "targetLow": 3.5,
-    "price": 2.29,
+    "price": 2.23,
     "currency": "USD"
   },
   "RENT": {
@@ -7517,7 +7517,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 1.75,
+    "price": 1.36,
     "currency": "USD"
   },
   "BYRN": {
@@ -7527,7 +7527,7 @@ window.STOCK_ANALYST = {
     "targetMean": 6.33,
     "targetHigh": 11.0,
     "targetLow": 3.5,
-    "price": 2.75,
+    "price": 2.62,
     "currency": "USD"
   },
   "SKLZ": {
@@ -7547,7 +7547,7 @@ window.STOCK_ANALYST = {
     "targetMean": 2.83,
     "targetHigh": 3.0,
     "targetLow": 2.5,
-    "price": 1.31,
+    "price": 1.4,
     "currency": "USD"
   },
   "AMWL": {
@@ -7557,7 +7557,7 @@ window.STOCK_ANALYST = {
     "targetMean": 13.6,
     "targetHigh": 18.0,
     "targetLow": 12.0,
-    "price": 10.1,
+    "price": 10.59,
     "currency": "USD"
   },
   "INO": {
@@ -7567,7 +7567,7 @@ window.STOCK_ANALYST = {
     "targetMean": 6.33,
     "targetHigh": 8.0,
     "targetLow": 5.0,
-    "price": 1.46,
+    "price": 1.37,
     "currency": "USD"
   },
   "GGR": {
@@ -7587,7 +7587,7 @@ window.STOCK_ANALYST = {
     "targetMean": 6.5,
     "targetHigh": 8.0,
     "targetLow": 5.0,
-    "price": 0.78,
+    "price": 0.77,
     "currency": "USD"
   },
   "PRTS": {
@@ -7597,7 +7597,7 @@ window.STOCK_ANALYST = {
     "targetMean": 11.0,
     "targetHigh": 15.0,
     "targetLow": 7.0,
-    "price": 6.47,
+    "price": 6.75,
     "currency": "USD"
   },
   "BIRD": {
@@ -7607,7 +7607,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 0.97,
+    "price": 0.94,
     "currency": "USD"
   },
   "INDO": {
@@ -7617,7 +7617,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 1.74,
+    "price": 1.69,
     "currency": "USD"
   },
   "FLUX": {
@@ -7627,7 +7627,7 @@ window.STOCK_ANALYST = {
     "targetMean": 1.87,
     "targetHigh": 3.0,
     "targetLow": 1.0,
-    "price": 0.21,
+    "price": 0.24,
     "currency": "USD"
   },
   "CTXR": {
@@ -7637,7 +7637,7 @@ window.STOCK_ANALYST = {
     "targetMean": 3.96,
     "targetHigh": 4.0,
     "targetLow": 3.92,
-    "price": 0.5,
+    "price": 0.51,
     "currency": "USD"
   },
   "SLAI": {
@@ -7657,7 +7657,7 @@ window.STOCK_ANALYST = {
     "targetMean": 4.0,
     "targetHigh": 4.0,
     "targetLow": 4.0,
-    "price": 0.94,
+    "price": 0.99,
     "currency": "USD"
   },
   "SMX": {
@@ -7667,7 +7667,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 3.07,
+    "price": 2.92,
     "currency": "USD"
   },
   "ATER": {
@@ -7677,7 +7677,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 1.78,
+    "price": 1.94,
     "currency": "USD"
   },
   "ENVB": {
@@ -7687,7 +7687,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 1.06,
+    "price": 0.84,
     "currency": "USD"
   },
   "NUWE": {
@@ -7697,7 +7697,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 5.22,
+    "price": 5.0,
     "currency": "USD"
   },
   "QVCAQ": {
@@ -7717,7 +7717,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 0.22,
+    "price": 0.2,
     "currency": "USD"
   },
   "BF.B": {
@@ -7727,17 +7727,17 @@ window.STOCK_ANALYST = {
     "targetMean": 29.08,
     "targetHigh": 35.0,
     "targetLow": 22.0,
-    "price": 28.97,
+    "price": 28.84,
     "currency": "USD"
   },
   "FCNCA": {
     "rating": "hold",
     "ratingMean": 2.69,
-    "numAnalysts": 13,
-    "targetMean": 2524.23,
+    "numAnalysts": 14,
+    "targetMean": 2508.21,
     "targetHigh": 2730.0,
     "targetLow": 2300.0,
-    "price": 1961.46,
+    "price": 1932.14,
     "currency": "USD"
   },
   "TEM": {
@@ -7747,7 +7747,7 @@ window.STOCK_ANALYST = {
     "targetMean": 86.95,
     "targetHigh": 120.0,
     "targetLow": 64.0,
-    "price": 54.55,
+    "price": 55.05,
     "currency": "USD"
   },
   "ACP": {
@@ -7757,7 +7757,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 16.31,
+    "price": 16.43,
     "currency": "USD"
   },
   "SLV": {
@@ -7767,7 +7767,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 39.27,
+    "price": 39.32,
     "currency": "USD"
   },
   "VTV": {
@@ -7777,7 +7777,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 218.57,
+    "price": 217.49,
     "currency": "USD"
   },
   "PGX": {
@@ -7787,7 +7787,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 9.64,
+    "price": 9.62,
     "currency": "USD"
   },
   "VIG": {
@@ -7797,7 +7797,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 238.74,
+    "price": 238.88,
     "currency": "USD"
   },
   "TLT": {
@@ -7807,7 +7807,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 81.55,
+    "price": 81.78,
     "currency": "USD"
   },
   "BND": {
@@ -7817,7 +7817,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 71.25,
+    "price": 71.34,
     "currency": "USD"
   },
   "QQQ": {
@@ -7827,7 +7827,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 632.6,
+    "price": 640.57,
     "currency": "USD"
   },
   "SMH": {
@@ -7837,7 +7837,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 413.49,
+    "price": 427.03,
     "currency": "USD"
   },
   "IEF": {
@@ -7847,7 +7847,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 91.52,
+    "price": 91.73,
     "currency": "USD"
   },
   "MBB": {
@@ -7857,7 +7857,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 91.51,
+    "price": 91.72,
     "currency": "USD"
   },
   "ICLN": {
@@ -7867,7 +7867,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 14.31,
+    "price": 14.4,
     "currency": "USD"
   },
   "IGOV": {
@@ -7877,7 +7877,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 39.38,
+    "price": 39.66,
     "currency": "USD"
   },
   "VNQI": {
@@ -7887,7 +7887,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 42.2,
+    "price": 42.68,
     "currency": "USD"
   },
   "SKYY": {
@@ -7897,7 +7897,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 148.39,
+    "price": 145.82,
     "currency": "USD"
   },
   "VTIP": {
@@ -7907,7 +7907,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 48.74,
+    "price": 48.7,
     "currency": "USD"
   },
   "BNDX": {
@@ -7917,7 +7917,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 47.9,
+    "price": 47.99,
     "currency": "USD"
   },
   "PDBC": {
@@ -7927,7 +7927,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 13.12,
+    "price": 12.83,
     "currency": "USD"
   },
   "CIBR": {
@@ -7937,7 +7937,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 106.21,
+    "price": 106.08,
     "currency": "USD"
   },
   "BOTZ": {
@@ -7947,7 +7947,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 29.17,
+    "price": 29.62,
     "currency": "USD"
   },
   "SPY": {
@@ -7957,7 +7957,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 703.5,
+    "price": 705.29,
     "currency": "USD"
   },
   "DIA": {
@@ -7967,7 +7967,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 491.58,
+    "price": 490.21,
     "currency": "USD"
   },
   "XLE": {
@@ -7977,7 +7977,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 61.79,
+    "price": 58.82,
     "currency": "USD"
   },
   "XLV": {
@@ -7987,7 +7987,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 179.64,
+    "price": 179.46,
     "currency": "USD"
   },
   "XLF": {
@@ -7997,7 +7997,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 54.67,
+    "price": 54.31,
     "currency": "USD"
   },
   "XLP": {
@@ -8007,7 +8007,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 89.91,
+    "price": 89.28,
     "currency": "USD"
   },
   "XLU": {
@@ -8017,7 +8017,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 42.88,
+    "price": 41.81,
     "currency": "USD"
   },
   "XLY": {
@@ -8027,7 +8027,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 114.36,
+    "price": 115.27,
     "currency": "USD"
   },
   "XLB": {
@@ -8037,7 +8037,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 49.75,
+    "price": 49.86,
     "currency": "USD"
   },
   "IWM": {
@@ -8047,7 +8047,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 264.13,
+    "price": 263.25,
     "currency": "USD"
   },
   "VTI": {
@@ -8057,7 +8057,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 347.49,
+    "price": 348.38,
     "currency": "USD"
   },
   "LQD": {
@@ -8067,7 +8067,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 103.75,
+    "price": 103.79,
     "currency": "USD"
   },
   "VGT": {
@@ -8077,7 +8077,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 100.83,
+    "price": 101.63,
     "currency": "USD"
   },
   "VNQ": {
@@ -8087,7 +8087,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 94.43,
+    "price": 94.86,
     "currency": "USD"
   },
   "FXI": {
@@ -8097,7 +8097,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 30.9,
+    "price": 31.46,
     "currency": "USD"
   },
   "VWO": {
@@ -8107,7 +8107,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 52.7,
+    "price": 53.07,
     "currency": "USD"
   },
   "USO": {
@@ -8117,7 +8117,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 136.33,
+    "price": 128.87,
     "currency": "USD"
   },
   "GDX": {
@@ -8127,7 +8127,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 78.49,
+    "price": 78.86,
     "currency": "USD"
   },
   "DBA": {
@@ -8137,7 +8137,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 26.28,
+    "price": 26.06,
     "currency": "USD"
   },
   "VEA": {
@@ -8147,7 +8147,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 65.86,
+    "price": 65.89,
     "currency": "USD"
   },
   "AOR": {
@@ -8157,7 +8157,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 65.74,
+    "price": 65.87,
     "currency": "USD"
   },
   "EIDO": {
@@ -8167,7 +8167,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 10.49,
+    "price": 10.41,
     "currency": "USD"
   },
   "ACWI": {
@@ -8177,7 +8177,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 146.45,
+    "price": 146.69,
     "currency": "USD"
   },
   "HDV": {
@@ -8187,7 +8187,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 30.09,
+    "price": 29.56,
     "currency": "USD"
   },
   "SPLV": {
@@ -8197,7 +8197,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 75.48,
+    "price": 74.58,
     "currency": "USD"
   },
   "SPHD": {
@@ -8207,7 +8207,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 51.19,
+    "price": 50.49,
     "currency": "USD"
   },
   "ARKK": {
@@ -8217,7 +8217,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 68.83,
+    "price": 69.29,
     "currency": "USD"
   },
   "JPIN": {
@@ -8227,7 +8227,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 71.87,
+    "price": 71.93,
     "currency": "USD"
   },
   "BLOK": {
@@ -8237,7 +8237,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 43.0,
+    "price": 42.29,
     "currency": "USD"
   },
   "GLD": {
@@ -8247,7 +8247,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 338.14,
+    "price": 340.79,
     "currency": "USD"
   },
   "IBIT": {
@@ -8257,7 +8257,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 26.75,
+    "price": 26.28,
     "currency": "USD"
   },
   "TQQQ": {
@@ -8267,7 +8267,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 44.38,
+    "price": 45.92,
     "currency": "USD"
   },
   "TSLL": {
@@ -8277,7 +8277,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 7.84,
+    "price": 7.91,
     "currency": "USD"
   },
   "SQQQ": {
@@ -8287,7 +8287,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 49.2,
+    "price": 47.46,
     "currency": "USD"
   },
   "CONL": {
@@ -8297,7 +8297,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 1.43,
+    "price": 1.35,
     "currency": "USD"
   },
   "SOXS": {
@@ -8307,7 +8307,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 54.81,
+    "price": 48.62,
     "currency": "USD"
   },
   "BITO": {
@@ -8317,7 +8317,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 12.53,
+    "price": 12.31,
     "currency": "USD"
   },
   "NVDL": {
@@ -8327,7 +8327,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 9.41,
+    "price": 9.69,
     "currency": "USD"
   },
   "SGOV": {
@@ -8337,7 +8337,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 100.5,
+    "price": 100.55,
     "currency": "USD"
   },
   "SOXL": {
@@ -8347,7 +8347,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 30.56,
+    "price": 33.73,
     "currency": "USD"
   },
   "VCIT": {
@@ -8357,7 +8357,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 79.22,
+    "price": 79.24,
     "currency": "USD"
   },
   "VXUS": {
@@ -8367,7 +8367,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 78.13,
+    "price": 78.26,
     "currency": "USD"
   },
   "QYLD": {
@@ -8377,7 +8377,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 16.51,
+    "price": 16.66,
     "currency": "USD"
   },
   "EWZ": {
@@ -8387,7 +8387,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 30.16,
+    "price": 30.24,
     "currency": "USD"
   },
   "MSTU": {
@@ -8397,7 +8397,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 5.55,
+    "price": 4.84,
     "currency": "USD"
   },
   "VCSH": {
@@ -8407,7 +8407,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 77.39,
+    "price": 77.41,
     "currency": "USD"
   },
   "JEPQ": {
@@ -8417,7 +8417,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 52.21,
+    "price": 52.86,
     "currency": "USD"
   },
   "EMB": {
@@ -8427,7 +8427,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 90.15,
+    "price": 90.09,
     "currency": "USD"
   },
   "SOXX": {
@@ -8437,7 +8437,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 128.74,
+    "price": 133.75,
     "currency": "USD"
   },
   "EWY": {
@@ -8447,7 +8447,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 142.93,
+    "price": 142.39,
     "currency": "USD"
   },
   "SHY": {
@@ -8457,7 +8457,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 81.32,
+    "price": 81.43,
     "currency": "USD"
   },
   "KWEB": {
@@ -8467,7 +8467,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 21.68,
+    "price": 22.39,
     "currency": "USD"
   },
   "MCHI": {
@@ -8477,7 +8477,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 46.66,
+    "price": 47.42,
     "currency": "USD"
   },
   "HYG": {
@@ -8487,7 +8487,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 75.95,
+    "price": 76.12,
     "currency": "USD"
   },
   "XBI": {
@@ -8497,7 +8497,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 156.48,
+    "price": 156.33,
     "currency": "USD"
   },
   "XLK": {
@@ -8507,7 +8507,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 154.2,
+    "price": 156.07,
     "currency": "USD"
   },
   "QQQM": {
@@ -8517,7 +8517,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 260.51,
+    "price": 263.72,
     "currency": "USD"
   },
   "FNGU": {
@@ -8527,7 +8527,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 18.87,
+    "price": 20.21,
     "currency": "USD"
   },
   "BOIL": {
@@ -8537,7 +8537,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 20.86,
+    "price": 20.97,
     "currency": "USD"
   },
   "UNG": {
@@ -8547,7 +8547,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 11.31,
+    "price": 11.26,
     "currency": "USD"
   },
   "XLRE": {
@@ -8557,7 +8557,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 43.37,
+    "price": 43.57,
     "currency": "USD"
   },
   "KOLD": {
@@ -8567,7 +8567,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 23.47,
+    "price": 23.33,
     "currency": "USD"
   },
   "IEI": {
@@ -8577,7 +8577,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 114.82,
+    "price": 115.0,
     "currency": "USD"
   },
   "IEMG": {
@@ -8587,7 +8587,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 69.7,
+    "price": 70.04,
     "currency": "USD"
   },
   "BUG": {
@@ -8597,7 +8597,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 53.93,
+    "price": 53.72,
     "currency": "USD"
   },
   "MSTZ": {
@@ -8607,7 +8607,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 9.72,
+    "price": 10.91,
     "currency": "USD"
   },
   "SCHG": {
@@ -8617,7 +8617,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 31.32,
+    "price": 31.63,
     "currency": "USD"
   },
   "AIQ": {
@@ -8627,7 +8627,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 54.71,
+    "price": 55.43,
     "currency": "USD"
   },
   "BITU": {
@@ -8637,7 +8637,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 4.45,
+    "price": 4.28,
     "currency": "USD"
   },
   "USIG": {
@@ -8647,7 +8647,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 49.22,
+    "price": 49.26,
     "currency": "USD"
   },
   "NVDY": {
@@ -8657,7 +8657,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 6.85,
+    "price": 6.95,
     "currency": "USD"
   },
   "IEFA": {
@@ -8667,7 +8667,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 91.77,
+    "price": 91.79,
     "currency": "USD"
   },
   "VT": {
@@ -8677,7 +8677,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 146.0,
+    "price": 146.11,
     "currency": "USD"
   },
   "EWT": {
@@ -8687,7 +8687,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 83.2,
+    "price": 82.39,
     "currency": "USD"
   },
   "VYMI": {
@@ -8697,7 +8697,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 96.72,
+    "price": 96.2,
     "currency": "USD"
   },
   "IAU": {
@@ -8707,7 +8707,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 69.35,
+    "price": 69.88,
     "currency": "USD"
   },
   "AGQ": {
@@ -8717,7 +8717,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 32.28,
+    "price": 32.37,
     "currency": "USD"
   },
   "COPX": {
@@ -8727,7 +8727,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 60.74,
+    "price": 60.99,
     "currency": "USD"
   },
   "TMF": {
@@ -8737,7 +8737,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 29.73,
+    "price": 29.97,
     "currency": "USD"
   },
   "EWJ": {
@@ -8747,7 +8747,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 87.11,
+    "price": 87.23,
     "currency": "USD"
   },
   "EWH": {
@@ -8757,7 +8757,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 22.01,
+    "price": 22.04,
     "currency": "USD"
   },
   "URA": {
@@ -8767,7 +8767,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 28.47,
+    "price": 28.67,
     "currency": "USD"
   },
   "EWA": {
@@ -8777,7 +8777,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 27.56,
+    "price": 27.38,
     "currency": "USD"
   },
   "YINN": {
@@ -8787,7 +8787,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 17.9,
+    "price": 18.86,
     "currency": "USD"
   },
   "XHB": {
@@ -8797,7 +8797,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 99.78,
+    "price": 100.66,
     "currency": "USD"
   },
   "VOO": {
@@ -8807,7 +8807,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 646.73,
+    "price": 648.43,
     "currency": "USD"
   },
   "QLD": {
@@ -8817,7 +8817,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 67.44,
+    "price": 69.11,
     "currency": "USD"
   },
   "GDXJ": {
@@ -8827,7 +8827,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 94.71,
+    "price": 95.1,
     "currency": "USD"
   },
   "SPYI": {
@@ -8837,7 +8837,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 49.03,
+    "price": 49.19,
     "currency": "USD"
   },
   "AGG": {
@@ -8847,7 +8847,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 96.09,
+    "price": 96.19,
     "currency": "USD"
   },
   "SGOL": {
@@ -8857,7 +8857,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 35.13,
+    "price": 35.39,
     "currency": "USD"
   },
   "UGL": {
@@ -8867,7 +8867,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 35.07,
+    "price": 35.61,
     "currency": "USD"
   },
   "JEPI": {
@@ -8877,7 +8877,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 55.13,
+    "price": 55.23,
     "currency": "USD"
   },
   "IVV": {
@@ -8887,7 +8887,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 706.65,
+    "price": 708.49,
     "currency": "USD"
   },
   "XRT": {
@@ -8897,7 +8897,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 85.13,
+    "price": 86.15,
     "currency": "USD"
   },
   "QQQE": {
@@ -8907,7 +8907,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 110.23,
+    "price": 110.95,
     "currency": "USD"
   },
   "JNK": {
@@ -8917,7 +8917,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 90.92,
+    "price": 91.11,
     "currency": "USD"
   },
   "MAGS": {
@@ -8927,7 +8927,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 62.42,
+    "price": 62.9,
     "currency": "USD"
   },
   "EWU": {
@@ -8937,7 +8937,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 46.68,
+    "price": 46.32,
     "currency": "USD"
   },
   "UPRO": {
@@ -8947,7 +8947,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 109.4,
+    "price": 110.16,
     "currency": "USD"
   },
   "AAAU": {
@@ -8957,7 +8957,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 36.38,
+    "price": 36.64,
     "currency": "USD"
   },
   "JETS": {
@@ -8967,7 +8967,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 27.26,
+    "price": 29.23,
     "currency": "USD"
   },
   "SPXL": {
@@ -8977,7 +8977,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 199.53,
+    "price": 200.99,
     "currency": "USD"
   },
   "INDA": {
@@ -8987,7 +8987,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 52.45,
+    "price": 53.31,
     "currency": "USD"
   },
   "URNM": {
@@ -8997,7 +8997,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 36.01,
+    "price": 36.33,
     "currency": "USD"
   },
   "FEPI": {
@@ -9007,7 +9007,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 33.89,
+    "price": 34.52,
     "currency": "USD"
   },
   "TAN": {
@@ -9017,7 +9017,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 36.18,
+    "price": 36.58,
     "currency": "USD"
   },
   "YMAX": {
@@ -9027,7 +9027,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 6.21,
+    "price": 6.27,
     "currency": "USD"
   },
   "REMX": {
@@ -9037,7 +9037,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 44.37,
+    "price": 44.32,
     "currency": "USD"
   },
   "EWC": {
@@ -9047,7 +9047,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 57.1,
+    "price": 57.0,
     "currency": "USD"
   },
   "PPLT": {
@@ -9057,7 +9057,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 11.82,
+    "price": 11.75,
     "currency": "USD"
   },
   "SJNK": {
@@ -9067,7 +9067,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 23.63,
+    "price": 23.7,
     "currency": "USD"
   },
   "DBC": {
@@ -9077,7 +9077,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 29.31,
+    "price": 28.73,
     "currency": "USD"
   },
   "SPMO": {
@@ -9087,7 +9087,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 122.51,
+    "price": 123.04,
     "currency": "USD"
   },
   "SHLD": {
@@ -9097,7 +9097,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 63.81,
+    "price": 63.64,
     "currency": "USD"
   },
   "JPST": {
@@ -9107,7 +9107,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 50.25,
+    "price": 50.27,
     "currency": "USD"
   },
   "USD": {
@@ -9117,7 +9117,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 35.41,
+    "price": 38.16,
     "currency": "USD"
   },
   "BNO": {
@@ -9127,7 +9127,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 58.76,
+    "price": 55.45,
     "currency": "USD"
   },
   "EMLC": {
@@ -9137,7 +9137,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 23.76,
+    "price": 23.86,
     "currency": "USD"
   },
   "AIPI": {
@@ -9147,7 +9147,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 28.71,
+    "price": 29.0,
     "currency": "USD"
   },
   "MSTY": {
@@ -9157,7 +9157,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 6.3,
+    "price": 5.94,
     "currency": "USD"
   },
   "TIP": {
@@ -9167,7 +9167,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 104.95,
+    "price": 104.9,
     "currency": "USD"
   },
   "EWG": {
@@ -9177,7 +9177,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 39.57,
+    "price": 39.41,
     "currency": "USD"
   },
   "CLOU": {
@@ -9187,7 +9187,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 25.82,
+    "price": 25.45,
     "currency": "USD"
   },
   "QTEC": {
@@ -9197,7 +9197,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 258.6,
+    "price": 262.99,
     "currency": "USD"
   },
   "LIT": {
@@ -9207,7 +9207,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 53.98,
+    "price": 54.34,
     "currency": "USD"
   },
   "CPER": {
@@ -9217,7 +9217,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 32.74,
+    "price": 32.49,
     "currency": "USD"
   },
   "TLH": {
@@ -9227,7 +9227,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 95.77,
+    "price": 96.01,
     "currency": "USD"
   },
   "CWEB": {
@@ -9237,7 +9237,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 13.93,
+    "price": 14.84,
     "currency": "USD"
   },
   "VUG": {
@@ -9247,7 +9247,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 77.51,
+    "price": 78.16,
     "currency": "USD"
   },
   "PALL": {
@@ -9257,7 +9257,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 16.35,
+    "price": 16.49,
     "currency": "USD"
   },
   "AMZY": {
@@ -9267,7 +9267,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 9.78,
+    "price": 9.9,
     "currency": "USD"
   },
   "BIL": {
@@ -9277,7 +9277,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 91.48,
+    "price": 91.51,
     "currency": "USD"
   },
   "AVUV": {
@@ -9287,7 +9287,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 113.54,
+    "price": 112.23,
     "currency": "USD"
   },
   "AVDV": {
@@ -9297,7 +9297,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 99.81,
+    "price": 99.85,
     "currency": "USD"
   },
   "DRIV": {
@@ -9307,7 +9307,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 25.66,
+    "price": 26.07,
     "currency": "USD"
   },
   "TSLY": {
@@ -9317,7 +9317,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 17.87,
+    "price": 17.98,
     "currency": "USD"
   },
   "SLVO": {
@@ -9327,7 +9327,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 46.08,
+    "price": 46.12,
     "currency": "USD"
   },
   "DBO": {
@@ -9337,7 +9337,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 22.15,
+    "price": 20.95,
     "currency": "USD"
   },
   "QCLN": {
@@ -9347,7 +9347,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 39.45,
+    "price": 40.06,
     "currency": "USD"
   },
   "CONY": {
@@ -9357,7 +9357,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 10.23,
+    "price": 10.02,
     "currency": "USD"
   },
   "FLOT": {
@@ -9367,7 +9367,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 50.85,
+    "price": 50.88,
     "currency": "USD"
   },
   "YMAG": {
@@ -9377,7 +9377,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 9.23,
+    "price": 9.33,
     "currency": "USD"
   },
   "EWS": {
@@ -9387,7 +9387,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 27.61,
+    "price": 27.33,
     "currency": "USD"
   },
   "HLAL": {
@@ -9397,7 +9397,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 63.88,
+    "price": 64.3,
     "currency": "USD"
   },
   "PBW": {
@@ -9407,7 +9407,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 21.26,
+    "price": 21.23,
     "currency": "USD"
   },
   "SPUS": {
@@ -9417,7 +9417,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 52.12,
+    "price": 52.42,
     "currency": "USD"
   },
   "ARKW": {
@@ -9427,7 +9427,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 132.48,
+    "price": 133.62,
     "currency": "USD"
   },
   "VNM": {
@@ -9437,7 +9437,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 15.97,
+    "price": 15.89,
     "currency": "USD"
   },
   "ROBO": {
@@ -9447,7 +9447,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 66.04,
+    "price": 66.61,
     "currency": "USD"
   },
   "EWQ": {
@@ -9457,7 +9457,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 41.98,
+    "price": 42.03,
     "currency": "USD"
   },
   "VOOG": {
@@ -9467,7 +9467,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 72.66,
+    "price": 73.43,
     "currency": "USD"
   },
   "EWI": {
@@ -9477,7 +9477,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 54.79,
+    "price": 54.53,
     "currency": "USD"
   },
   "VUSB": {
@@ -9487,7 +9487,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 49.4,
+    "price": 49.41,
     "currency": "USD"
   },
   "SDIV": {
@@ -9497,7 +9497,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 20.35,
+    "price": 20.27,
     "currency": "USD"
   },
   "THD": {
@@ -9507,7 +9507,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 64.82,
+    "price": 64.96,
     "currency": "USD"
   },
   "MGK": {
@@ -9517,7 +9517,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 78.78,
+    "price": 79.56,
     "currency": "USD"
   },
   "FLRN": {
@@ -9527,7 +9527,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 30.73,
+    "price": 30.74,
     "currency": "USD"
   },
   "QDTE": {
@@ -9537,7 +9537,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 24.72,
+    "price": 25.02,
     "currency": "USD"
   },
   "ARKF": {
@@ -9547,7 +9547,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 38.32,
+    "price": 38.94,
     "currency": "USD"
   },
   "BITQ": {
@@ -9557,7 +9557,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 14.34,
+    "price": 13.8,
     "currency": "USD"
   },
   "USOI": {
@@ -9567,7 +9567,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 40.29,
+    "price": 38.3,
     "currency": "USD"
   },
   "EWP": {
@@ -9577,7 +9577,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 55.68,
+    "price": 55.4,
     "currency": "USD"
   },
   "WEAT": {
@@ -9587,7 +9587,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 20.63,
+    "price": 20.41,
     "currency": "USD"
   },
   "IXN": {
@@ -9597,7 +9597,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 115.42,
+    "price": 116.9,
     "currency": "USD"
   },
   "HACK": {
@@ -9607,7 +9607,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 135.93,
+    "price": 135.53,
     "currency": "USD"
   },
   "BTCO": {
@@ -9617,7 +9617,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 47.02,
+    "price": 46.2,
     "currency": "USD"
   },
   "ARGT": {
@@ -9627,7 +9627,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 68.25,
+    "price": 68.98,
     "currency": "USD"
   },
   "EZA": {
@@ -9637,7 +9637,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 59.75,
+    "price": 60.6,
     "currency": "USD"
   },
   "ARKQ": {
@@ -9647,7 +9647,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 98.82,
+    "price": 99.87,
     "currency": "USD"
   },
   "EWM": {
@@ -9657,7 +9657,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 24.85,
+    "price": 24.88,
     "currency": "USD"
   },
   "ESPO": {
@@ -9667,7 +9667,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 104.69,
+    "price": 104.33,
     "currency": "USD"
   },
   "AMDY": {
@@ -9677,7 +9677,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 30.79,
+    "price": 31.65,
     "currency": "USD"
   },
   "ARKG": {
@@ -9687,7 +9687,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 42.0,
+    "price": 42.02,
     "currency": "USD"
   },
   "RDTE": {
@@ -9697,7 +9697,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 23.87,
+    "price": 23.84,
     "currency": "USD"
   },
   "KTEC": {
@@ -9707,7 +9707,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 9.83,
+    "price": 10.12,
     "currency": "USD"
   },
   "GSG": {
@@ -9717,7 +9717,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 32.07,
+    "price": 31.16,
     "currency": "USD"
   },
   "IDRV": {
@@ -9727,7 +9727,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 27.44,
+    "price": 28.08,
     "currency": "USD"
   },
   "QDTY": {
@@ -9737,7 +9737,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 31.91,
+    "price": 32.3,
     "currency": "USD"
   },
   "NVDW": {
@@ -9747,7 +9747,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 16.51,
+    "price": 16.88,
     "currency": "USD"
   },
   "CORN": {
@@ -9757,7 +9757,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 16.91,
+    "price": 16.87,
     "currency": "USD"
   },
   "CTEC": {
@@ -9767,7 +9767,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 44.48,
+    "price": 44.54,
     "currency": "USD"
   },
   "SOYB": {
@@ -9777,7 +9777,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 26.5,
+    "price": 26.33,
     "currency": "USD"
   },
   "KARS": {
@@ -9787,7 +9787,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 22.45,
+    "price": 22.94,
     "currency": "USD"
   },
   "ARKX": {
@@ -9797,7 +9797,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 27.65,
+    "price": 27.81,
     "currency": "USD"
   },
   "ASEA": {
@@ -9807,7 +9807,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 18.41,
+    "price": 18.31,
     "currency": "USD"
   },
   "XDTE": {
@@ -9817,7 +9817,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 34.92,
+    "price": 35.04,
     "currency": "USD"
   },
   "GPTY": {
@@ -9827,7 +9827,7 @@ window.STOCK_ANALYST = {
     "targetMean": null,
     "targetHigh": null,
     "targetLow": null,
-    "price": 31.46,
+    "price": 31.84,
     "currency": "USD"
   },
   "HRTX": {
@@ -9837,7 +9837,7 @@ window.STOCK_ANALYST = {
     "targetMean": 7.0,
     "targetHigh": 9.0,
     "targetLow": 5.0,
-    "price": 0.29,
+    "price": 0.27,
     "currency": "USD"
   }
 };
