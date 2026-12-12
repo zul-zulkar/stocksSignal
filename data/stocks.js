@@ -269,7 +269,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Costco filings"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 0.55, payoutRatio: 26.7, marketCapB: 466 },
+    fundamentals: { dividendYield: 0.56, payoutRatio: 26.7, marketCapB: 466 },
     signals: { technical: 43, momentum: 45, sentiment: 49, news: 0, policy: 10, profile: 25, valuation: -65 }
   },
   {
@@ -3844,7 +3844,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 3.6, payoutRatio: 87.7, marketCapB: 27 },
-    signals: { technical: 40, momentum: 39, sentiment: 10, news: 0, policy: 0, profile: 25, valuation: 18 }
+    signals: { technical: 40, momentum: 39, sentiment: 10, news: 0, policy: 0, profile: 25, valuation: 17 }
   },
   {
     ticker: "AWK", name: "American Water Works Company, Inc.", sector: "Utilities",
