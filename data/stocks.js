@@ -37,7 +37,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0.89, payoutRatio: 19.0, marketCapB: 3358 },
-    signals: { technical: 36, momentum: 72, sentiment: 83, news: 0, policy: 10, profile: 65, valuation: 4 }
+    signals: { technical: 36, momentum: 72, sentiment: 83, news: 0, policy: 10, profile: 65, valuation: 3 }
   },
   {
     ticker: "GOOGL", name: "Alphabet Inc. (Google)", sector: "Technology",
@@ -314,7 +314,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 4.82, payoutRatio: 78.8, marketCapB: 47 },
-    signals: { technical: -35, momentum: -80, sentiment: 3, news: 0, policy: 0, profile: 25, valuation: -9 }
+    signals: { technical: -35, momentum: -80, sentiment: 3, news: 0, policy: 0, profile: 25, valuation: -11 }
   },
   {
     ticker: "PG", name: "Procter & Gamble", sector: "Consumer Defensive",
@@ -360,7 +360,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 3.62, payoutRatio: 51.8, marketCapB: 391 },
-    signals: { technical: 45, momentum: 49, sentiment: 66, news: 0, policy: -10, profile: 50, valuation: 23 }
+    signals: { technical: 45, momentum: 49, sentiment: 66, news: 0, policy: -10, profile: 50, valuation: 22 }
   },
   {
     ticker: "XOM", name: "Exxon Mobil Corp.", sector: "Energy",
@@ -660,7 +660,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 5.62, payoutRatio: 222.3, marketCapB: 55 },
-    signals: { technical: -37, momentum: -15, sentiment: 24, news: 0, policy: 5, profile: 45, valuation: -52 }
+    signals: { technical: -37, momentum: -15, sentiment: 24, news: 0, policy: 5, profile: 45, valuation: -50 }
   },
 
   // ---------- ETF ----------
@@ -885,7 +885,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 2.92, payoutRatio: 42.0, marketCapB: 246 },
-    signals: { technical: 49, momentum: -36, sentiment: 54, news: 0, policy: 0, profile: 60, valuation: 21 }
+    signals: { technical: 49, momentum: -36, sentiment: 54, news: 0, policy: 0, profile: 60, valuation: 17 }
   },
   {
     ticker: "SHEL", name: "Shell plc", sector: "Energy",
@@ -896,7 +896,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 3.38, payoutRatio: 26.2, marketCapB: 262 },
-    signals: { technical: 44, momentum: 61, sentiment: 38, news: 0, policy: 0, profile: 50, valuation: 34 }
+    signals: { technical: 44, momentum: 61, sentiment: 38, news: 0, policy: 0, profile: 50, valuation: 35 }
   },
   {
     ticker: "WFC", name: "Wells Fargo & Company", sector: "Financial Services",
@@ -1028,7 +1028,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 5.38, payoutRatio: 68.8, marketCapB: 188 },
-    signals: { technical: -32, momentum: -30, sentiment: 31, news: 0, policy: 0, profile: 50, valuation: 13 }
+    signals: { technical: -32, momentum: -30, sentiment: 31, news: 0, policy: 0, profile: 50, valuation: 12 }
   },
   {
     ticker: "SAP", name: "SAP SE", sector: "Technology",
