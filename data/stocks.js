@@ -2095,7 +2095,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0, payoutRatio: 0, marketCapB: 142 },
-    signals: { technical: 50, momentum: 100, sentiment: 61, news: 0, policy: 0, profile: -15, valuation: 0 }
+    signals: { technical: 50, momentum: 100, sentiment: 60, news: 0, policy: 0, profile: -15, valuation: 0 }
   },
   {
     ticker: "DASH", name: "DoorDash, Inc.", sector: "Consumer Cyclical",
@@ -2381,7 +2381,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0.92, payoutRatio: 36.9, marketCapB: 91 },
-    signals: { technical: 33, momentum: 100, sentiment: 40, news: 0, policy: 0, profile: 25, valuation: -51 }
+    signals: { technical: 33, momentum: 100, sentiment: 40, news: 0, policy: 0, profile: 25, valuation: -49 }
   },
   {
     ticker: "CNI", name: "Canadian National Railway Company", sector: "Industrials",
@@ -2645,7 +2645,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0, payoutRatio: 0, marketCapB: 89 },
-    signals: { technical: 48, momentum: 88, sentiment: 52, news: 0, policy: 0, profile: 15, valuation: -52 }
+    signals: { technical: 48, momentum: 88, sentiment: 50, news: 0, policy: 0, profile: 15, valuation: -52 }
   },
   {
     ticker: "CVE", name: "Cenovus Energy Inc.", sector: "Energy",
@@ -2810,7 +2810,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0, payoutRatio: 0, marketCapB: 27 },
-    signals: { technical: -39, momentum: -100, sentiment: 59, news: 0, policy: 0, profile: -15, valuation: -62 }
+    signals: { technical: -39, momentum: -100, sentiment: 57, news: 0, policy: 0, profile: -15, valuation: -62 }
   },
   {
     ticker: "DDOG", name: "Datadog, Inc.", sector: "Technology",
@@ -7683,7 +7683,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0, payoutRatio: 0, marketCapB: 0 },
-    signals: { technical: -41, momentum: -100, sentiment: 30, news: 0, policy: 0, profile: -45, valuation: -87 }
+    signals: { technical: -41, momentum: -100, sentiment: 28, news: 0, policy: 0, profile: -45, valuation: -87 }
   },
   {
     ticker: "TDOC", name: "Teladoc Health, Inc.", sector: "Healthcare",
