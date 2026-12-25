@@ -2854,9 +2854,9 @@ window.STOCK_ANALYST = {
     "rating": "none",
     "ratingMean": null,
     "numAnalysts": 1,
-    "targetMean": 167.06,
-    "targetHigh": 167.06,
-    "targetLow": 167.06,
+    "targetMean": 167.86,
+    "targetHigh": 167.86,
+    "targetLow": 167.86,
     "price": 107.72,
     "currency": "USD"
   },
