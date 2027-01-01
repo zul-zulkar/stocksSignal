@@ -2491,13 +2491,13 @@ window.STOCK_ANALYST = {
     "currency": "USD"
   },
   "EA": {
-    "rating": "hold",
-    "ratingMean": 2.88,
-    "numAnalysts": 13,
-    "targetMean": 205.46,
-    "targetHigh": 210.0,
-    "targetLow": 168.0,
-    "price": 209.7,
+    "rating": null,
+    "ratingMean": null,
+    "numAnalysts": 0,
+    "targetMean": null,
+    "targetHigh": null,
+    "targetLow": null,
+    "price": null,
     "currency": "USD"
   },
   "INFY": {
