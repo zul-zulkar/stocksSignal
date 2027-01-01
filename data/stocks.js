@@ -36,7 +36,7 @@ window.STOCK_UNIVERSE = [
       sources: ["+972 Magazine", "Who Profits", "AP News (2024)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 0.85, payoutRatio: 19.0, marketCapB: 3396 },
+    fundamentals: { dividendYield: 0.86, payoutRatio: 19.0, marketCapB: 3396 },
     signals: { technical: 39, momentum: 72, sentiment: 83, news: 0, policy: 10, profile: 65, valuation: 3 }
   },
   {
@@ -80,7 +80,7 @@ window.STOCK_UNIVERSE = [
       sources: ["NVIDIA Israel press", "Mellanox acquisition"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 0.73, payoutRatio: 5.6, marketCapB: 3236 },
+    fundamentals: { dividendYield: 0.74, payoutRatio: 5.6, marketCapB: 3236 },
     signals: { technical: -46, momentum: -91, sentiment: 67, news: 0, policy: 10, profile: 65, valuation: 35 }
   },
   {
@@ -113,7 +113,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Forbes", "TechCrunch", "Oracle Israel press"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.76, payoutRatio: 34.1, marketCapB: 349 },
+    fundamentals: { dividendYield: 1.8, payoutRatio: 34.1, marketCapB: 349 },
     signals: { technical: -35, momentum: -63, sentiment: 76, news: 0, policy: 10, profile: 45, valuation: 29 }
   },
   {
@@ -124,7 +124,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Edwin Black 'IBM and the Holocaust'", "IBM Israel press"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.37, payoutRatio: 57.5, marketCapB: 264 },
+    fundamentals: { dividendYield: 2.42, payoutRatio: 57.5, marketCapB: 264 },
     signals: { technical: 44, momentum: -10, sentiment: 38, news: 0, policy: 0, profile: 50, valuation: -3 }
   },
   {
@@ -157,8 +157,8 @@ window.STOCK_UNIVERSE = [
       sources: ["TSMC annual report"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.18, payoutRatio: 24.5, marketCapB: 1759 },
-    signals: { technical: -44, momentum: -71, sentiment: 81, news: 0, policy: 10, profile: 75, valuation: 16 }
+    fundamentals: { dividendYield: 1.19, payoutRatio: 24.5, marketCapB: 1759 },
+    signals: { technical: -44, momentum: -71, sentiment: 80, news: 0, policy: 10, profile: 75, valuation: 16 }
   },
   {
     ticker: "BABA", name: "Alibaba Group", sector: "Consumer Cyclical",
@@ -168,7 +168,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Public filings"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.29, payoutRatio: 15.8, marketCapB: 205 },
+    fundamentals: { dividendYield: 1.28, payoutRatio: 15.8, marketCapB: 205 },
     signals: { technical: -36, momentum: -41, sentiment: 80, news: 0, policy: -15, profile: 50, valuation: 32 }
   },
   {
@@ -179,7 +179,7 @@ window.STOCK_UNIVERSE = [
       sources: ["ASML annual report"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 0.68, payoutRatio: 22.3, marketCapB: 522 },
+    fundamentals: { dividendYield: 0.69, payoutRatio: 22.3, marketCapB: 522 },
     signals: { technical: -36, momentum: -73, sentiment: 82, news: 0, policy: 5, profile: 65, valuation: -3 }
   },
 
@@ -192,7 +192,7 @@ window.STOCK_UNIVERSE = [
       sources: ["BDS Movement", "Reuters", "AP News"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.35, payoutRatio: 112.2, marketCapB: 121 },
+    fundamentals: { dividendYield: 2.38, payoutRatio: 112.2, marketCapB: 121 },
     signals: { technical: 37, momentum: 23, sentiment: 34, news: 0, policy: -20, profile: 40, valuation: -25 }
   },
   {
@@ -203,7 +203,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Reuters", "BDS Movement", "Financial Times"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.67, payoutRatio: 58.9, marketCapB: 204 },
+    fundamentals: { dividendYield: 2.68, payoutRatio: 58.9, marketCapB: 204 },
     signals: { technical: 34, momentum: 22, sentiment: 42, news: 0, policy: -15, profile: 60, valuation: -3 }
   },
   {
@@ -214,7 +214,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Who Profits database", "BDS Movement"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.25, payoutRatio: 62.0, marketCapB: 401 },
+    fundamentals: { dividendYield: 2.27, payoutRatio: 62.0, marketCapB: 401 },
     signals: { technical: 44, momentum: 53, sentiment: 60, news: 0, policy: -10, profile: 60, valuation: -19 }
   },
   {
@@ -225,7 +225,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Who Profits", "BDS Movement"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 4.27, payoutRatio: 73.0, marketCapB: 190 },
+    fundamentals: { dividendYield: 4.25, payoutRatio: 73.0, marketCapB: 190 },
     signals: { technical: -41, momentum: 2, sentiment: 6, news: 0, policy: -10, profile: 35, valuation: 11 }
   },
   {
@@ -236,8 +236,8 @@ window.STOCK_UNIVERSE = [
       sources: ["Variety", "BDS Movement"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.48, payoutRatio: 26.6, marketCapB: 227 },
-    signals: { technical: 34, momentum: 100, sentiment: 71, news: 0, policy: -5, profile: 40, valuation: 13 }
+    fundamentals: { dividendYield: 1.5, payoutRatio: 26.6, marketCapB: 227 },
+    signals: { technical: 34, momentum: 100, sentiment: 72, news: 0, policy: -5, profile: 40, valuation: 13 }
   },
   {
     ticker: "NFLX", name: "Netflix Inc.", sector: "Communication Services",
@@ -280,7 +280,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Public reporting"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.93, payoutRatio: 42.6, marketCapB: 71 },
+    fundamentals: { dividendYield: 2.96, payoutRatio: 42.6, marketCapB: 71 },
     signals: { technical: 37, momentum: 93, sentiment: 21, news: 0, policy: 0, profile: 20, valuation: 11 }
   },
   {
@@ -291,7 +291,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Forbes", "Public donor records"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.87, payoutRatio: 64.5, marketCapB: 319 },
+    fundamentals: { dividendYield: 2.91, payoutRatio: 64.5, marketCapB: 319 },
     signals: { technical: 44, momentum: -17, sentiment: 56, news: 0, policy: 5, profile: 25, valuation: -1 }
   },
   {
@@ -302,7 +302,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Public filings"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.32, payoutRatio: 41.1, marketCapB: 119 },
+    fundamentals: { dividendYield: 2.35, payoutRatio: 41.1, marketCapB: 119 },
     signals: { technical: 40, momentum: -4, sentiment: 53, news: 0, policy: 5, profile: 40, valuation: 9 }
   },
   {
@@ -313,8 +313,8 @@ window.STOCK_UNIVERSE = [
       sources: ["Reuters", "Times of Israel"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 5.05, payoutRatio: 85.9, marketCapB: 48 },
-    signals: { technical: -40, momentum: -71, sentiment: 1, news: 0, policy: 0, profile: 25, valuation: -18 }
+    fundamentals: { dividendYield: 5.06, payoutRatio: 85.9, marketCapB: 48 },
+    signals: { technical: -40, momentum: -71, sentiment: 1, news: 0, policy: 0, profile: 25, valuation: -15 }
   },
   {
     ticker: "PG", name: "Procter & Gamble", sector: "Consumer Defensive",
@@ -324,7 +324,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Public filings"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.5, payoutRatio: 64.6, marketCapB: 400 },
+    fundamentals: { dividendYield: 2.52, payoutRatio: 64.6, marketCapB: 400 },
     signals: { technical: 40, momentum: 64, sentiment: 50, news: 0, policy: 5, profile: 50, valuation: -9 }
   },
   {
@@ -346,7 +346,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Public filings"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 5.13, payoutRatio: 97.3, marketCapB: 61 },
+    fundamentals: { dividendYield: 5.16, payoutRatio: 97.3, marketCapB: 61 },
     signals: { technical: 44, momentum: -28, sentiment: 25, news: 0, policy: 5, profile: 20, valuation: 18 }
   },
 
@@ -359,7 +359,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Reuters", "Who Profits", "BDS Movement"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 3.34, payoutRatio: 51.8, marketCapB: 421 },
+    fundamentals: { dividendYield: 3.3, payoutRatio: 51.8, marketCapB: 421 },
     signals: { technical: 33, momentum: 100, sentiment: 66, news: 0, policy: -10, profile: 50, valuation: 20 }
   },
   {
@@ -370,7 +370,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Public filings"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.65, payoutRatio: 42.4, marketCapB: 668 },
+    fundamentals: { dividendYield: 2.61, payoutRatio: 42.4, marketCapB: 668 },
     signals: { technical: 34, momentum: 78, sentiment: 34, news: 0, policy: 0, profile: 65, valuation: 19 }
   },
 
@@ -383,8 +383,8 @@ window.STOCK_UNIVERSE = [
       sources: ["US DoD records", "Stockholm SIPRI"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.27, payoutRatio: 49.0, marketCapB: 145 },
-    signals: { technical: 36, momentum: 68, sentiment: 44, news: 0, policy: -25, profile: 25, valuation: 3 }
+    fundamentals: { dividendYield: 2.29, payoutRatio: 49.0, marketCapB: 145 },
+    signals: { technical: 36, momentum: 68, sentiment: 43, news: 0, policy: -25, profile: 25, valuation: 3 }
   },
   {
     ticker: "RTX", name: "RTX Corp. (Raytheon)", sector: "Industrials",
@@ -394,7 +394,7 @@ window.STOCK_UNIVERSE = [
       sources: ["SIPRI", "Reuters"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.4, payoutRatio: 45.9, marketCapB: 280 },
+    fundamentals: { dividendYield: 1.41, payoutRatio: 45.9, marketCapB: 280 },
     signals: { technical: 36, momentum: 22, sentiment: 50, news: 0, policy: -20, profile: 40, valuation: -17 }
   },
   {
@@ -416,7 +416,7 @@ window.STOCK_UNIVERSE = [
       sources: ["SIPRI", "US DoD"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.66, payoutRatio: 36.9, marketCapB: 103 },
+    fundamentals: { dividendYield: 1.67, payoutRatio: 36.9, marketCapB: 103 },
     signals: { technical: 34, momentum: 15, sentiment: 38, news: 0, policy: -20, profile: 40, valuation: 0 }
   },
   {
@@ -427,7 +427,7 @@ window.STOCK_UNIVERSE = [
       sources: ["SIPRI"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.68, payoutRatio: 30.2, marketCapB: 83 },
+    fundamentals: { dividendYield: 1.69, payoutRatio: 30.2, marketCapB: 83 },
     signals: { technical: -46, momentum: 35, sentiment: 56, news: 0, policy: -20, profile: 35, valuation: 1 }
   },
   {
@@ -438,7 +438,7 @@ window.STOCK_UNIVERSE = [
       sources: ["BDS Movement", "Human Rights Watch"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.14, payoutRatio: 24.2, marketCapB: 260 },
+    fundamentals: { dividendYield: 1.15, payoutRatio: 24.2, marketCapB: 260 },
     signals: { technical: -41, momentum: -100, sentiment: 54, news: 0, policy: -15, profile: 35, valuation: 7 }
   },
 
@@ -451,7 +451,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Bloomberg", "Don't Buy Into Occupation report"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.14, payoutRatio: 25.8, marketCapB: 811 },
+    fundamentals: { dividendYield: 2.16, payoutRatio: 25.8, marketCapB: 811 },
     signals: { technical: -40, momentum: -19, sentiment: 50, news: 0, policy: 5, profile: 75, valuation: 24 }
   },
   {
@@ -462,7 +462,7 @@ window.STOCK_UNIVERSE = [
       sources: ["DBIO 2023 report"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.74, payoutRatio: 27.6, marketCapB: 321 },
+    fundamentals: { dividendYield: 2.75, payoutRatio: 27.6, marketCapB: 321 },
     signals: { technical: -40, momentum: -62, sentiment: 71, news: 0, policy: 0, profile: 60, valuation: 32 }
   },
   {
@@ -473,8 +473,8 @@ window.STOCK_UNIVERSE = [
       sources: ["Public filings"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 0.7, payoutRatio: 21.8, marketCapB: 810 },
-    signals: { technical: 38, momentum: 83, sentiment: 76, news: 0, policy: 5, profile: 65, valuation: -16 }
+    fundamentals: { dividendYield: 0.72, payoutRatio: 21.8, marketCapB: 810 },
+    signals: { technical: 38, momentum: 83, sentiment: 76, news: 0, policy: 5, profile: 65, valuation: -15 }
   },
   {
     ticker: "MA", name: "Mastercard Inc.", sector: "Financial Services",
@@ -484,7 +484,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Public filings"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 0.59, payoutRatio: 17.6, marketCapB: 578 },
+    fundamentals: { dividendYield: 0.6, payoutRatio: 17.6, marketCapB: 578 },
     signals: { technical: 39, momentum: 93, sentiment: 76, news: 0, policy: 5, profile: 50, valuation: -25 }
   },
   {
@@ -519,8 +519,8 @@ window.STOCK_UNIVERSE = [
       sources: ["Reuters", "BMJ"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 6.48, payoutRatio: 245.7, marketCapB: 151 },
-    signals: { technical: 42, momentum: 49, sentiment: 30, news: 0, policy: 0, profile: 40, valuation: 32 }
+    fundamentals: { dividendYield: 6.51, payoutRatio: 245.7, marketCapB: 151 },
+    signals: { technical: 42, momentum: 49, sentiment: 30, news: 0, policy: 0, profile: 40, valuation: 33 }
   },
   {
     ticker: "MRK", name: "Merck & Co.", sector: "Healthcare",
@@ -530,8 +530,8 @@ window.STOCK_UNIVERSE = [
       sources: ["Public filings"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.57, payoutRatio: 343.4, marketCapB: 339 },
-    signals: { technical: 41, momentum: 39, sentiment: 59, news: 0, policy: 5, profile: 35, valuation: 13 }
+    fundamentals: { dividendYield: 2.56, payoutRatio: 343.4, marketCapB: 339 },
+    signals: { technical: 41, momentum: 39, sentiment: 59, news: 0, policy: 5, profile: 35, valuation: 14 }
   },
   {
     ticker: "ABBV", name: "AbbVie Inc.", sector: "Healthcare",
@@ -541,7 +541,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Public filings"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.37, payoutRatio: 117.3, marketCapB: 514 },
+    fundamentals: { dividendYield: 2.38, payoutRatio: 117.3, marketCapB: 514 },
     signals: { technical: 40, momentum: 59, sentiment: 65, news: 0, policy: 5, profile: 65, valuation: 6 }
   },
   {
@@ -552,7 +552,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Public filings"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.66, payoutRatio: 51.7, marketCapB: 314 },
+    fundamentals: { dividendYield: 2.65, payoutRatio: 51.7, marketCapB: 314 },
     signals: { technical: -39, momentum: -42, sentiment: 74, news: 0, policy: 5, profile: 35, valuation: 15 }
   },
   {
@@ -563,8 +563,8 @@ window.STOCK_UNIVERSE = [
       sources: ["Public filings"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 4.51, payoutRatio: 45.4, marketCapB: 175 },
-    signals: { technical: -42, momentum: -52, sentiment: 7, news: 0, policy: 5, profile: 60, valuation: 25 }
+    fundamentals: { dividendYield: 4.53, payoutRatio: 45.4, marketCapB: 175 },
+    signals: { technical: -42, momentum: -52, sentiment: 7, news: 0, policy: 5, profile: 60, valuation: 26 }
   },
 
   // ---------- TELECOM & UTIL ----------
@@ -576,7 +576,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Public filings"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 4.58, payoutRatio: 59.4, marketCapB: 163 },
+    fundamentals: { dividendYield: 4.57, payoutRatio: 59.4, marketCapB: 163 },
     signals: { technical: -48, momentum: 71, sentiment: 46, news: 0, policy: 5, profile: 50, valuation: 31 }
   },
   {
@@ -587,7 +587,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Public filings"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 5.52, payoutRatio: 71.8, marketCapB: 212 },
+    fundamentals: { dividendYield: 5.53, payoutRatio: 71.8, marketCapB: 212 },
     signals: { technical: 6, momentum: 83, sentiment: 32, news: 0, policy: 5, profile: 50, valuation: 31 }
   },
 
@@ -611,8 +611,8 @@ window.STOCK_UNIVERSE = [
       sources: ["Public filings"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 4.83, payoutRatio: 64.1, marketCapB: 49 },
-    signals: { technical: -36, momentum: -22, sentiment: 38, news: 0, policy: 0, profile: -20, valuation: 39 }
+    fundamentals: { dividendYield: 4.84, payoutRatio: 64.1, marketCapB: 49 },
+    signals: { technical: -36, momentum: -22, sentiment: 38, news: 0, policy: 0, profile: -20, valuation: 40 }
   },
   {
     ticker: "GM", name: "General Motors", sector: "Consumer Cyclical",
@@ -622,7 +622,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Public filings"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 0.79, payoutRatio: 15.1, marketCapB: 76 },
+    fundamentals: { dividendYield: 0.8, payoutRatio: 15.1, marketCapB: 76 },
     signals: { technical: 43, momentum: 65, sentiment: 74, news: 0, policy: 0, profile: -5, valuation: 41 }
   },
 
@@ -635,7 +635,7 @@ window.STOCK_UNIVERSE = [
       sources: ["UN OHCHR database", "HRW report 2018"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.14, payoutRatio: 17.8, marketCapB: 108 },
+    fundamentals: { dividendYield: 1.16, payoutRatio: 17.8, marketCapB: 108 },
     signals: { technical: -37, momentum: -53, sentiment: 73, news: 0, policy: -10, profile: 60, valuation: 24 }
   },
   {
@@ -659,8 +659,8 @@ window.STOCK_UNIVERSE = [
       sources: ["Public filings"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 5.59, payoutRatio: 222.3, marketCapB: 55 },
-    signals: { technical: -36, momentum: -17, sentiment: 24, news: 0, policy: 5, profile: 45, valuation: -46 }
+    fundamentals: { dividendYield: 5.71, payoutRatio: 222.3, marketCapB: 55 },
+    signals: { technical: -36, momentum: -17, sentiment: 24, news: 0, policy: 5, profile: 45, valuation: -51 }
   },
 
   // ---------- ETF ----------
@@ -708,8 +708,8 @@ window.STOCK_UNIVERSE = [
       sources: ["(auto-default: tidak ada laporan spesifik ditemukan)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 0.73, payoutRatio: 27.9, marketCapB: 1851 },
-    signals: { technical: -34, momentum: 23, sentiment: 86, news: 0, policy: 0, profile: 65, valuation: 22 }
+    fundamentals: { dividendYield: 0.74, payoutRatio: 27.9, marketCapB: 1851 },
+    signals: { technical: -34, momentum: 23, sentiment: 85, news: 0, policy: 0, profile: 65, valuation: 22 }
   },
   {
     ticker: "LLY", name: "Eli Lilly and Company", sector: "Healthcare",
@@ -719,7 +719,7 @@ window.STOCK_UNIVERSE = [
       sources: ["(auto-default: tidak ada laporan spesifik ditemukan)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 0.59, payoutRatio: 21.7, marketCapB: 1182 },
+    fundamentals: { dividendYield: 0.6, payoutRatio: 21.7, marketCapB: 1182 },
     signals: { technical: 41, momentum: 47, sentiment: 69, news: 0, policy: 0, profile: 65, valuation: -18 }
   },
   {
@@ -741,7 +741,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Who Profits (partial)", "AFSC Investigate", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.22, payoutRatio: 44.4, marketCapB: 530 },
+    fundamentals: { dividendYield: 1.25, payoutRatio: 44.4, marketCapB: 530 },
     signals: { technical: 20, momentum: 71, sentiment: 59, news: 0, policy: 0, profile: 75, valuation: -6 }
   },
   {
@@ -763,7 +763,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 0.75, payoutRatio: 16.5, marketCapB: 215 },
+    fundamentals: { dividendYield: 0.77, payoutRatio: 16.5, marketCapB: 215 },
     signals: { technical: -45, momentum: -100, sentiment: 81, news: 0, policy: 0, profile: 50, valuation: 17 }
   },
   {
@@ -774,7 +774,7 @@ window.STOCK_UNIVERSE = [
       sources: ["AFSC Investigate (financial)", "Who Profits (partial)", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.59, payoutRatio: 53.6, marketCapB: 262 },
+    fundamentals: { dividendYield: 2.6, payoutRatio: 53.6, marketCapB: 262 },
     signals: { technical: -38, momentum: -61, sentiment: 34, news: 0, policy: 0, profile: 60, valuation: 35 }
   },
   {
@@ -785,7 +785,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 0.73, payoutRatio: 15.7, marketCapB: 225 },
+    fundamentals: { dividendYield: 0.74, payoutRatio: 15.7, marketCapB: 225 },
     signals: { technical: -45, momentum: -100, sentiment: 78, news: 0, policy: 0, profile: 50, valuation: 25 }
   },
   {
@@ -796,7 +796,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Who Profits (financial)", "AFSC Investigate", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.8, payoutRatio: 32.9, marketCapB: 256 },
+    fundamentals: { dividendYield: 2.81, payoutRatio: 32.9, marketCapB: 256 },
     signals: { technical: -38, momentum: -75, sentiment: 38, news: 0, policy: 0, profile: 45, valuation: 23 }
   },
   {
@@ -807,7 +807,7 @@ window.STOCK_UNIVERSE = [
       sources: ["AFSC Investigate", "Federation of American Scientists", "Defense contracts", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 0.53, payoutRatio: 20.2, marketCapB: 352 },
+    fundamentals: { dividendYield: 0.55, payoutRatio: 20.2, marketCapB: 352 },
     signals: { technical: 40, momentum: -21, sentiment: 75, news: 0, policy: 0, profile: 40, valuation: -49 }
   },
   {
@@ -829,7 +829,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.82, payoutRatio: 45.4, marketCapB: 272 },
+    fundamentals: { dividendYield: 1.83, payoutRatio: 45.4, marketCapB: 272 },
     signals: { technical: 40, momentum: -13, sentiment: 66, news: 0, policy: 0, profile: 50, valuation: 13 }
   },
   {
@@ -840,7 +840,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 3.15, payoutRatio: 90.5, marketCapB: 283 },
+    fundamentals: { dividendYield: 3.17, payoutRatio: 90.5, marketCapB: 283 },
     signals: { technical: 42, momentum: 0, sentiment: 27, news: 0, policy: 0, profile: 50, valuation: 14 }
   },
   {
@@ -851,7 +851,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Who Profits", "AFSC Investigate (financial)", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.49, payoutRatio: 25.9, marketCapB: 230 },
+    fundamentals: { dividendYield: 2.51, payoutRatio: 25.9, marketCapB: 230 },
     signals: { technical: -39, momentum: -69, sentiment: 36, news: 0, policy: 0, profile: 45, valuation: 27 }
   },
   {
@@ -862,7 +862,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 3.47, payoutRatio: 87.7, marketCapB: 286 },
+    fundamentals: { dividendYield: 3.48, payoutRatio: 87.7, marketCapB: 286 },
     signals: { technical: 42, momentum: 10, sentiment: 62, news: 0, policy: 0, profile: 60, valuation: -1 }
   },
   {
@@ -873,7 +873,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "Who Profits (partial)", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.12, payoutRatio: 73.7, marketCapB: 259 },
+    fundamentals: { dividendYield: 2.14, payoutRatio: 73.7, marketCapB: 259 },
     signals: { technical: 41, momentum: -9, sentiment: 55, news: 0, policy: 0, profile: 60, valuation: -12 }
   },
   {
@@ -884,8 +884,8 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.88, payoutRatio: 42.0, marketCapB: 247 },
-    signals: { technical: -35, momentum: -33, sentiment: 50, news: 0, policy: 0, profile: 60, valuation: 17 }
+    fundamentals: { dividendYield: 2.92, payoutRatio: 42.0, marketCapB: 247 },
+    signals: { technical: -35, momentum: -33, sentiment: 50, news: 0, policy: 0, profile: 60, valuation: 21 }
   },
   {
     ticker: "SHEL", name: "Shell plc", sector: "Energy",
@@ -895,7 +895,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 3.16, payoutRatio: 26.2, marketCapB: 277 },
+    fundamentals: { dividendYield: 3.15, payoutRatio: 26.2, marketCapB: 277 },
     signals: { technical: 34, momentum: 100, sentiment: 42, news: 0, policy: 0, profile: 50, valuation: 33 }
   },
   {
@@ -906,7 +906,7 @@ window.STOCK_UNIVERSE = [
       sources: ["AFSC Investigate (financial)", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.55, payoutRatio: 26.1, marketCapB: 234 },
+    fundamentals: { dividendYield: 2.56, payoutRatio: 26.1, marketCapB: 234 },
     signals: { technical: -40, momentum: -23, sentiment: 64, news: 0, policy: 0, profile: 60, valuation: 30 }
   },
   {
@@ -917,7 +917,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.26, payoutRatio: 41.8, marketCapB: 229 },
+    fundamentals: { dividendYield: 1.28, payoutRatio: 41.8, marketCapB: 229 },
     signals: { technical: 41, momentum: -13, sentiment: 69, news: 0, policy: 0, profile: 50, valuation: -16 }
   },
   {
@@ -928,7 +928,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 0.67, payoutRatio: 21.0, marketCapB: 175 },
+    fundamentals: { dividendYield: 0.69, payoutRatio: 21.0, marketCapB: 175 },
     signals: { technical: -43, momentum: -100, sentiment: 62, news: 0, policy: 0, profile: 50, valuation: 2 }
   },
   {
@@ -961,7 +961,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.26, payoutRatio: 15.3, marketCapB: 200 },
+    fundamentals: { dividendYield: 1.27, payoutRatio: 15.3, marketCapB: 200 },
     signals: { technical: -40, momentum: -41, sentiment: 43, news: 0, policy: 0, profile: 50, valuation: 15 }
   },
   {
@@ -983,7 +983,7 @@ window.STOCK_UNIVERSE = [
       sources: ["AFSC Investigate (financial)", "Who Profits (partial)", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.42, payoutRatio: 24.1, marketCapB: 182 },
+    fundamentals: { dividendYield: 2.44, payoutRatio: 24.1, marketCapB: 182 },
     signals: { technical: -40, momentum: -67, sentiment: 76, news: 0, policy: 0, profile: 60, valuation: 34 }
   },
   {
@@ -994,7 +994,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.78, payoutRatio: 39.3, marketCapB: 179 },
+    fundamentals: { dividendYield: 2.77, payoutRatio: 39.3, marketCapB: 179 },
     signals: { technical: -45, momentum: -11, sentiment: 72, news: 0, policy: 0, profile: 35, valuation: 24 }
   },
   {
@@ -1005,7 +1005,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company disclosures", "Reuters", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 4.48, payoutRatio: 39.9, marketCapB: 185 },
+    fundamentals: { dividendYield: 4.49, payoutRatio: 39.9, marketCapB: 185 },
     signals: { technical: -44, momentum: 49, sentiment: 41, news: 0, policy: 0, profile: 50, valuation: 39 }
   },
   {
@@ -1016,7 +1016,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 3.0, payoutRatio: 43.9, marketCapB: 173 },
+    fundamentals: { dividendYield: 3.03, payoutRatio: 43.9, marketCapB: 173 },
     signals: { technical: -41, momentum: -7, sentiment: 55, news: 0, policy: 0, profile: 60, valuation: 3 }
   },
   {
@@ -1027,7 +1027,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 5.34, payoutRatio: 68.8, marketCapB: 192 },
+    fundamentals: { dividendYield: 5.23, payoutRatio: 68.8, marketCapB: 192 },
     signals: { technical: -40, momentum: -19, sentiment: 25, news: 0, policy: 0, profile: 50, valuation: 12 }
   },
   {
@@ -1038,7 +1038,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company disclosures", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.42, payoutRatio: 36.5, marketCapB: 237 },
+    fundamentals: { dividendYield: 1.43, payoutRatio: 36.5, marketCapB: 237 },
     signals: { technical: 40, momentum: 100, sentiment: 69, news: 0, policy: 0, profile: 60, valuation: -4 }
   },
   {
@@ -1049,7 +1049,7 @@ window.STOCK_UNIVERSE = [
       sources: ["(auto-default: tidak ada laporan spesifik ditemukan)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.24, payoutRatio: 42.0, marketCapB: 169 },
+    fundamentals: { dividendYield: 1.26, payoutRatio: 42.0, marketCapB: 169 },
     signals: { technical: -38, momentum: -20, sentiment: 82, news: 0, policy: 0, profile: 60, valuation: 6 }
   },
   {
@@ -1060,8 +1060,8 @@ window.STOCK_UNIVERSE = [
       sources: ["Company R&D disclosures", "Who Profits (partial)", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.29, payoutRatio: 28.5, marketCapB: 169 },
-    signals: { technical: -41, momentum: -38, sentiment: 19, news: 0, policy: 0, profile: 60, valuation: 21 }
+    fundamentals: { dividendYield: 2.33, payoutRatio: 28.5, marketCapB: 169 },
+    signals: { technical: -41, momentum: -38, sentiment: 19, news: 0, policy: 0, profile: 60, valuation: 20 }
   },
   {
     ticker: "AMGN", name: "Amgen Inc.", sector: "Healthcare",
@@ -1071,7 +1071,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.23, payoutRatio: 57.6, marketCapB: 254 },
+    fundamentals: { dividendYield: 2.25, payoutRatio: 57.6, marketCapB: 254 },
     signals: { technical: 38, momentum: 100, sentiment: 20, news: 0, policy: 0, profile: 45, valuation: 3 }
   },
   {
@@ -1082,7 +1082,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.94, payoutRatio: 44.3, marketCapB: 176 },
+    fundamentals: { dividendYield: 2.97, payoutRatio: 44.3, marketCapB: 176 },
     signals: { technical: 42, momentum: -22, sentiment: 32, news: 0, policy: 0, profile: 60, valuation: 23 }
   },
   {
@@ -1093,7 +1093,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.54, payoutRatio: 25.9, marketCapB: 161 },
+    fundamentals: { dividendYield: 2.57, payoutRatio: 25.9, marketCapB: 161 },
     signals: { technical: -41, momentum: -61, sentiment: 17, news: 0, policy: 0, profile: 60, valuation: 36 }
   },
   {
@@ -1104,7 +1104,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.37, payoutRatio: 32.8, marketCapB: 151 },
+    fundamentals: { dividendYield: 1.39, payoutRatio: 32.8, marketCapB: 151 },
     signals: { technical: -39, momentum: -16, sentiment: 65, news: 0, policy: 0, profile: 40, valuation: -12 }
   },
   {
@@ -1126,7 +1126,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.33, payoutRatio: 43.4, marketCapB: 126 },
+    fundamentals: { dividendYield: 1.36, payoutRatio: 43.4, marketCapB: 126 },
     signals: { technical: -43, momentum: -59, sentiment: 62, news: 0, policy: 0, profile: 50, valuation: 0 }
   },
   {
@@ -1137,7 +1137,7 @@ window.STOCK_UNIVERSE = [
       sources: ["AFSC Investigate", "BlackRock shareholder records", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.04, payoutRatio: 51.0, marketCapB: 171 },
+    fundamentals: { dividendYield: 2.08, payoutRatio: 51.0, marketCapB: 171 },
     signals: { technical: 40, momentum: 42, sentiment: 82, news: 0, policy: 0, profile: 60, valuation: 8 }
   },
   {
@@ -1148,7 +1148,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.99, payoutRatio: 43.5, marketCapB: 203 },
+    fundamentals: { dividendYield: 2.0, payoutRatio: 43.5, marketCapB: 203 },
     signals: { technical: 35, momentum: 99, sentiment: 64, news: 0, policy: 0, profile: -5, valuation: 11 }
   },
   {
@@ -1159,7 +1159,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 0.5, payoutRatio: 15.5, marketCapB: 138 },
+    fundamentals: { dividendYield: 0.51, payoutRatio: 15.5, marketCapB: 138 },
     signals: { technical: -40, momentum: -90, sentiment: 73, news: 0, policy: 0, profile: 50, valuation: 32 }
   },
   {
@@ -1181,7 +1181,7 @@ window.STOCK_UNIVERSE = [
       sources: ["ETF classification (auto)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.37, payoutRatio: 21.0, marketCapB: 159 },
+    fundamentals: { dividendYield: 1.39, payoutRatio: 21.0, marketCapB: 159 },
     signals: { technical: -38, momentum: -15, sentiment: 60, news: 0, policy: 0, profile: 60, valuation: 24 }
   },
   {
@@ -1192,7 +1192,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.95, payoutRatio: 43.4, marketCapB: 172 },
+    fundamentals: { dividendYield: 1.97, payoutRatio: 43.4, marketCapB: 172 },
     signals: { technical: 37, momentum: 19, sentiment: 60, news: 0, policy: 0, profile: 60, valuation: 0 }
   },
   {
@@ -1203,7 +1203,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Who Profits (partial)", "Media reports", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.08, payoutRatio: 36.1, marketCapB: 166 },
+    fundamentals: { dividendYield: 1.1, payoutRatio: 36.1, marketCapB: 166 },
     signals: { technical: 43, momentum: 1, sentiment: 54, news: 0, policy: 0, profile: 35, valuation: -10 }
   },
   {
@@ -1214,7 +1214,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.4, payoutRatio: 92.5, marketCapB: 191 },
+    fundamentals: { dividendYield: 2.44, payoutRatio: 92.5, marketCapB: 191 },
     signals: { technical: 36, momentum: 62, sentiment: 72, news: 0, policy: 0, profile: 40, valuation: 4 }
   },
   {
@@ -1225,7 +1225,7 @@ window.STOCK_UNIVERSE = [
       sources: ["AFSC Investigate (financial)", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 4.46, payoutRatio: 116.5, marketCapB: 138 },
+    fundamentals: { dividendYield: 4.54, payoutRatio: 116.5, marketCapB: 138 },
     signals: { technical: -43, momentum: -20, sentiment: 46, news: 0, policy: 0, profile: 60, valuation: 14 }
   },
   {
@@ -1258,7 +1258,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.69, payoutRatio: 35.4, marketCapB: 165 },
+    fundamentals: { dividendYield: 2.67, payoutRatio: 35.4, marketCapB: 165 },
     signals: { technical: 33, momentum: 100, sentiment: 49, news: 0, policy: 0, profile: 50, valuation: 22 }
   },
   {
@@ -1291,7 +1291,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.2, payoutRatio: 27.4, marketCapB: 144 },
+    fundamentals: { dividendYield: 2.21, payoutRatio: 27.4, marketCapB: 144 },
     signals: { technical: 48, momentum: -13, sentiment: 71, news: 0, policy: 0, profile: 50, valuation: 13 }
   },
   {
@@ -1313,8 +1313,8 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 3.72, payoutRatio: 52.3, marketCapB: 125 },
-    signals: { technical: -43, momentum: -35, sentiment: -30, news: 0, policy: 0, profile: 60, valuation: 0 }
+    fundamentals: { dividendYield: 3.56, payoutRatio: 52.3, marketCapB: 125 },
+    signals: { technical: -43, momentum: -35, sentiment: -30, news: 0, policy: 0, profile: 60, valuation: 1 }
   },
   {
     ticker: "DELL", name: "Dell Technologies Inc.", sector: "Technology",
@@ -1335,7 +1335,7 @@ window.STOCK_UNIVERSE = [
       sources: ["(auto-default: tidak ada laporan spesifik ditemukan)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.07, payoutRatio: 45.3, marketCapB: 88 },
+    fundamentals: { dividendYield: 1.09, payoutRatio: 45.3, marketCapB: 88 },
     signals: { technical: -45, momentum: -100, sentiment: 76, news: 0, policy: 0, profile: 35, valuation: -7 }
   },
   {
@@ -1346,7 +1346,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 13.4, payoutRatio: 33.9, marketCapB: 107 },
+    fundamentals: { dividendYield: 13.37, payoutRatio: 33.9, marketCapB: 107 },
     signals: { technical: -39, momentum: 17, sentiment: 60, news: 0, policy: 0, profile: 50, valuation: 48 }
   },
   {
@@ -1357,7 +1357,7 @@ window.STOCK_UNIVERSE = [
       sources: ["AFSC Investigate", "Defense contract records", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.2, payoutRatio: 38.9, marketCapB: 72 },
+    fundamentals: { dividendYield: 1.23, payoutRatio: 38.9, marketCapB: 72 },
     signals: { technical: -43, momentum: 6, sentiment: 46, news: 0, policy: 0, profile: 35, valuation: -9 }
   },
   {
@@ -1368,7 +1368,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 3.3, payoutRatio: 93.0, marketCapB: 124 },
+    fundamentals: { dividendYield: 3.35, payoutRatio: 93.0, marketCapB: 124 },
     signals: { technical: -38, momentum: -17, sentiment: 64, news: 0, policy: 0, profile: 60, valuation: -46 }
   },
   {
@@ -1379,7 +1379,7 @@ window.STOCK_UNIVERSE = [
       sources: ["BBC News (2021-2022)", "BDS Movement", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 3.23, payoutRatio: 46.4, marketCapB: 138 },
+    fundamentals: { dividendYield: 3.25, payoutRatio: 46.4, marketCapB: 138 },
     signals: { technical: 42, momentum: 26, sentiment: 66, news: 0, policy: 0, profile: 50, valuation: 10 }
   },
   {
@@ -1390,7 +1390,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 5.76, payoutRatio: 84.0, marketCapB: 124 },
+    fundamentals: { dividendYield: 5.78, payoutRatio: 84.0, marketCapB: 124 },
     signals: { technical: 39, momentum: -7, sentiment: 78, news: 0, policy: 0, profile: 60, valuation: 26 }
   },
   {
@@ -1434,7 +1434,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 5.75, payoutRatio: 88.4, marketCapB: 127 },
+    fundamentals: { dividendYield: 5.8, payoutRatio: 88.4, marketCapB: 127 },
     signals: { technical: 40, momentum: 33, sentiment: 20, news: 0, policy: 0, profile: 60, valuation: 21 }
   },
   {
@@ -1445,7 +1445,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 0.67, payoutRatio: 25.2, marketCapB: 166 },
+    fundamentals: { dividendYield: 0.68, payoutRatio: 25.2, marketCapB: 166 },
     signals: { technical: 39, momentum: 85, sentiment: 79, news: 0, policy: 0, profile: 40, valuation: -16 }
   },
   {
@@ -1456,7 +1456,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 4.87, payoutRatio: 47.6, marketCapB: 125 },
+    fundamentals: { dividendYield: 4.92, payoutRatio: 47.6, marketCapB: 125 },
     signals: { technical: -39, momentum: -29, sentiment: 0, news: 0, policy: 0, profile: 60, valuation: 34 }
   },
   {
@@ -1478,7 +1478,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 5.63, payoutRatio: 133.8, marketCapB: 108 },
+    fundamentals: { dividendYield: 5.7, payoutRatio: 133.8, marketCapB: 108 },
     signals: { technical: -43, momentum: -18, sentiment: 40, news: 0, policy: 0, profile: 40, valuation: -6 }
   },
   {
@@ -1489,7 +1489,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 4.53, payoutRatio: 55.9, marketCapB: 113 },
+    fundamentals: { dividendYield: 4.59, payoutRatio: 55.9, marketCapB: 113 },
     signals: { technical: 37, momentum: 3, sentiment: 25, news: 0, policy: 0, profile: 50, valuation: 35 }
   },
   {
@@ -1500,7 +1500,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 6.0, payoutRatio: 70.0, marketCapB: 133 },
+    fundamentals: { dividendYield: 6.04, payoutRatio: 70.0, marketCapB: 133 },
     signals: { technical: 38, momentum: 9, sentiment: 14, news: 0, policy: 0, profile: 50, valuation: 16 }
   },
   {
@@ -1511,7 +1511,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 0.99, payoutRatio: 11.9, marketCapB: 110 },
+    fundamentals: { dividendYield: 0.98, payoutRatio: 11.9, marketCapB: 110 },
     signals: { technical: -40, momentum: 38, sentiment: 70, news: 0, policy: 0, profile: 50, valuation: 28 }
   },
   {
@@ -1534,7 +1534,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0, payoutRatio: 0, marketCapB: 278 },
-    signals: { technical: 43, momentum: 100, sentiment: 72, news: 0, policy: 0, profile: 25, valuation: -100 }
+    signals: { technical: 43, momentum: 100, sentiment: 68, news: 0, policy: 0, profile: 25, valuation: -100 }
   },
   {
     ticker: "SYK", name: "Stryker Corporation", sector: "Healthcare",
@@ -1544,7 +1544,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.26, payoutRatio: 37.5, marketCapB: 110 },
+    fundamentals: { dividendYield: 1.27, payoutRatio: 37.5, marketCapB: 110 },
     signals: { technical: -39, momentum: -24, sentiment: 55, news: 0, policy: 0, profile: 50, valuation: 6 }
   },
   {
@@ -1556,7 +1556,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 4.55, payoutRatio: 120.6, marketCapB: 128 },
-    signals: { technical: 32, momentum: 94, sentiment: 60, news: 0, policy: 0, profile: 40, valuation: 43 }
+    signals: { technical: 32, momentum: 94, sentiment: 60, news: 0, policy: 0, profile: 40, valuation: 30 }
   },
   {
     ticker: "CEG", name: "Constellation Energy Corporation", sector: "Utilities",
@@ -1566,7 +1566,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 0.63, payoutRatio: 13.4, marketCapB: 94 },
+    fundamentals: { dividendYield: 0.64, payoutRatio: 13.4, marketCapB: 94 },
     signals: { technical: -40, momentum: 40, sentiment: 62, news: 0, policy: 0, profile: 25, valuation: 0 }
   },
   {
@@ -1578,7 +1578,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0.08, payoutRatio: 4.0, marketCapB: 99 },
-    signals: { technical: -47, momentum: 4, sentiment: 78, news: 0, policy: 0, profile: 10, valuation: -30 }
+    signals: { technical: -47, momentum: 4, sentiment: 78, news: 0, policy: 0, profile: 10, valuation: -31 }
   },
   {
     ticker: "ACN", name: "Accenture plc", sector: "Technology",
@@ -1588,7 +1588,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company disclosures", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.96, payoutRatio: 46.9, marketCapB: 138 },
+    fundamentals: { dividendYield: 2.92, payoutRatio: 46.9, marketCapB: 138 },
     signals: { technical: 39, momentum: 100, sentiment: 40, news: 0, policy: 0, profile: 50, valuation: 15 }
   },
   {
@@ -1599,7 +1599,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.0, payoutRatio: 28.3, marketCapB: 72 },
+    fundamentals: { dividendYield: 2.01, payoutRatio: 28.3, marketCapB: 72 },
     signals: { technical: -33, momentum: 15, sentiment: 43, news: 0, policy: 0, profile: 45, valuation: 28 }
   },
   {
@@ -1621,8 +1621,8 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.94, payoutRatio: 121.1, marketCapB: 104 },
-    signals: { technical: -40, momentum: 28, sentiment: 78, news: 0, policy: 0, profile: 50, valuation: -93 }
+    fundamentals: { dividendYield: 1.97, payoutRatio: 121.1, marketCapB: 104 },
+    signals: { technical: -40, momentum: 28, sentiment: 78, news: 0, policy: 0, profile: 50, valuation: -94 }
   },
   {
     ticker: "BMO", name: "Bank of Montreal", sector: "Financial Services",
@@ -1632,7 +1632,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 3.31, payoutRatio: 53.2, marketCapB: 101 },
+    fundamentals: { dividendYield: 3.36, payoutRatio: 53.2, marketCapB: 101 },
     signals: { technical: -37, momentum: -44, sentiment: 3, news: 0, policy: 0, profile: 60, valuation: 26 }
   },
   {
@@ -1654,8 +1654,8 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 3.1, payoutRatio: 55.0, marketCapB: 114 },
-    signals: { technical: 43, momentum: 50, sentiment: 63, news: 0, policy: 0, profile: 50, valuation: 15 }
+    fundamentals: { dividendYield: 3.11, payoutRatio: 55.0, marketCapB: 114 },
+    signals: { technical: 43, momentum: 50, sentiment: 64, news: 0, policy: 0, profile: 50, valuation: 15 }
   },
   {
     ticker: "GSK", name: "GSK plc", sector: "Healthcare",
@@ -1665,7 +1665,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 3.77, payoutRatio: 63.3, marketCapB: 98 },
+    fundamentals: { dividendYield: 3.78, payoutRatio: 63.3, marketCapB: 98 },
     signals: { technical: -39, momentum: -16, sentiment: 5, news: 0, policy: 0, profile: 35, valuation: 30 }
   },
   {
@@ -1676,7 +1676,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 3.39, payoutRatio: 62.8, marketCapB: 99 },
+    fundamentals: { dividendYield: 3.42, payoutRatio: 62.8, marketCapB: 99 },
     signals: { technical: 39, momentum: 14, sentiment: 42, news: 0, policy: 0, profile: 35, valuation: 6 }
   },
   {
@@ -1698,7 +1698,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 3.97, payoutRatio: 31.5, marketCapB: 94 },
+    fundamentals: { dividendYield: 3.93, payoutRatio: 31.5, marketCapB: 94 },
     signals: { technical: 36, momentum: 90, sentiment: -6, news: 0, policy: 0, profile: 25, valuation: 37 }
   },
   {
@@ -1709,7 +1709,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 3.75, payoutRatio: 36.4, marketCapB: 95 },
+    fundamentals: { dividendYield: 3.72, payoutRatio: 36.4, marketCapB: 95 },
     signals: { technical: 36, momentum: 73, sentiment: 39, news: 0, policy: 0, profile: 45, valuation: 27 }
   },
   {
@@ -1720,7 +1720,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 4.82, payoutRatio: 41.8, marketCapB: 97 },
+    fundamentals: { dividendYield: 4.84, payoutRatio: 41.8, marketCapB: 97 },
     signals: { technical: 38, momentum: 67, sentiment: 27, news: 0, policy: 0, profile: 25, valuation: 36 }
   },
   {
@@ -1743,7 +1743,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0.23, payoutRatio: 9.8, marketCapB: 95 },
-    signals: { technical: -38, momentum: -34, sentiment: 86, news: 0, policy: 0, profile: 35, valuation: -48 }
+    signals: { technical: -38, momentum: -34, sentiment: 86, news: 0, policy: 0, profile: 35, valuation: -47 }
   },
   {
     ticker: "BNS", name: "The Bank of Nova Scotia", sector: "Financial Services",
@@ -1753,7 +1753,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 3.93, payoutRatio: 55.0, marketCapB: 96 },
+    fundamentals: { dividendYield: 3.97, payoutRatio: 55.0, marketCapB: 96 },
     signals: { technical: 46, momentum: -16, sentiment: 18, news: 0, policy: 0, profile: 45, valuation: 27 }
   },
   {
@@ -1775,7 +1775,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 0.72, payoutRatio: 27.9, marketCapB: 103 },
+    fundamentals: { dividendYield: 0.73, payoutRatio: 27.9, marketCapB: 103 },
     signals: { technical: 40, momentum: 29, sentiment: 38, news: 0, policy: 0, profile: 50, valuation: -28 }
   },
   {
@@ -1797,7 +1797,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.57, payoutRatio: 31.3, marketCapB: 72 },
+    fundamentals: { dividendYield: 1.58, payoutRatio: 31.3, marketCapB: 72 },
     signals: { technical: 36, momentum: 10, sentiment: 64, news: 0, policy: 0, profile: 20, valuation: 15 }
   },
   {
@@ -1809,7 +1809,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0, payoutRatio: 0, marketCapB: 75 },
-    signals: { technical: -41, momentum: -48, sentiment: 74, news: 0, policy: 0, profile: 10, valuation: -23 }
+    signals: { technical: -41, momentum: -48, sentiment: 74, news: 0, policy: 0, profile: 10, valuation: -24 }
   },
   {
     ticker: "SNPS", name: "Synopsys, Inc.", sector: "Technology",
@@ -1830,7 +1830,7 @@ window.STOCK_UNIVERSE = [
       sources: ["AFSC Investigate (financial)", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 0.85, payoutRatio: 22.3, marketCapB: 83 },
+    fundamentals: { dividendYield: 0.87, payoutRatio: 22.3, marketCapB: 83 },
     signals: { technical: -42, momentum: -8, sentiment: 69, news: 0, policy: 0, profile: 25, valuation: 22 }
   },
   {
@@ -1841,8 +1841,8 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.84, payoutRatio: 81.7, marketCapB: 91 },
-    signals: { technical: -42, momentum: 11, sentiment: 80, news: 0, policy: 0, profile: 45, valuation: -26 }
+    fundamentals: { dividendYield: 2.89, payoutRatio: 81.7, marketCapB: 91 },
+    signals: { technical: -42, momentum: 11, sentiment: 80, news: 0, policy: 0, profile: 45, valuation: -25 }
   },
   {
     ticker: "WM", name: "Waste Management, Inc.", sector: "Industrials",
@@ -1874,7 +1874,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.1, payoutRatio: 14.3, marketCapB: 84 },
+    fundamentals: { dividendYield: 1.09, payoutRatio: 14.3, marketCapB: 84 },
     signals: { technical: -40, momentum: 35, sentiment: 64, news: 0, policy: 0, profile: 45, valuation: 14 }
   },
   {
@@ -1885,7 +1885,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 5.73, payoutRatio: 126.4, marketCapB: 97 },
+    fundamentals: { dividendYield: 5.75, payoutRatio: 126.4, marketCapB: 97 },
     signals: { technical: 33, momentum: 24, sentiment: 40, news: 0, policy: 0, profile: 5, valuation: 17 }
   },
   {
@@ -1907,7 +1907,7 @@ window.STOCK_UNIVERSE = [
       sources: ["(auto-default: tidak ada laporan spesifik ditemukan)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.13, payoutRatio: 33.9, marketCapB: 83 },
+    fundamentals: { dividendYield: 1.15, payoutRatio: 33.9, marketCapB: 83 },
     signals: { technical: -42, momentum: 3, sentiment: 52, news: 0, policy: 0, profile: 35, valuation: 3 }
   },
   {
@@ -1918,7 +1918,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 4.11, payoutRatio: 40.9, marketCapB: 80 },
+    fundamentals: { dividendYield: 4.18, payoutRatio: 40.9, marketCapB: 80 },
     signals: { technical: -38, momentum: -47, sentiment: 60, news: 0, policy: 0, profile: 45, valuation: 33 }
   },
   {
@@ -1929,7 +1929,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.36, payoutRatio: 60.3, marketCapB: 125 },
+    fundamentals: { dividendYield: 2.39, payoutRatio: 60.3, marketCapB: 125 },
     signals: { technical: 35, momentum: 100, sentiment: 23, news: 0, policy: 0, profile: 60, valuation: -10 }
   },
   {
@@ -1940,7 +1940,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.51, payoutRatio: 56.8, marketCapB: 69 },
+    fundamentals: { dividendYield: 2.53, payoutRatio: 56.8, marketCapB: 69 },
     signals: { technical: -46, momentum: 18, sentiment: 75, news: 0, policy: 0, profile: 25, valuation: 14 }
   },
   {
@@ -1951,7 +1951,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 3.64, payoutRatio: 99.6, marketCapB: 91 },
+    fundamentals: { dividendYield: 3.66, payoutRatio: 99.6, marketCapB: 91 },
     signals: { technical: 44, momentum: 81, sentiment: 75, news: 0, policy: 0, profile: 30, valuation: -23 }
   },
   {
@@ -1973,7 +1973,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.13, payoutRatio: 28.6, marketCapB: 91 },
+    fundamentals: { dividendYield: 1.14, payoutRatio: 28.6, marketCapB: 91 },
     signals: { technical: 35, momentum: 14, sentiment: 46, news: 0, policy: 0, profile: 45, valuation: -2 }
   },
   {
@@ -1984,7 +1984,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 4.51, payoutRatio: 48.2, marketCapB: 82 },
+    fundamentals: { dividendYield: 4.55, payoutRatio: 48.2, marketCapB: 82 },
     signals: { technical: -39, momentum: -27, sentiment: 17, news: 0, policy: 0, profile: 45, valuation: 31 }
   },
   {
@@ -2006,7 +2006,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.2, payoutRatio: 25.2, marketCapB: 81 },
+    fundamentals: { dividendYield: 1.07, payoutRatio: 25.2, marketCapB: 81 },
     signals: { technical: -42, momentum: -13, sentiment: 61, news: 0, policy: 0, profile: 35, valuation: 18 }
   },
   {
@@ -2017,7 +2017,7 @@ window.STOCK_UNIVERSE = [
       sources: ["(auto-default: tidak ada laporan spesifik ditemukan)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.86, payoutRatio: 44.1, marketCapB: 101 },
+    fundamentals: { dividendYield: 1.87, payoutRatio: 44.1, marketCapB: 101 },
     signals: { technical: 37, momentum: 82, sentiment: 30, news: 0, policy: 0, profile: 50, valuation: 4 }
   },
   {
@@ -2028,7 +2028,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.97, payoutRatio: 23.0, marketCapB: 68 },
+    fundamentals: { dividendYield: 3.01, payoutRatio: 23.0, marketCapB: 68 },
     signals: { technical: -38, momentum: -80, sentiment: 38, news: 0, policy: 0, profile: 45, valuation: 40 }
   },
   {
@@ -2039,7 +2039,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.68, payoutRatio: 25.5, marketCapB: 79 },
+    fundamentals: { dividendYield: 2.67, payoutRatio: 25.5, marketCapB: 79 },
     signals: { technical: 36, momentum: 96, sentiment: 50, news: 0, policy: 0, profile: 35, valuation: 32 }
   },
   {
@@ -2050,7 +2050,7 @@ window.STOCK_UNIVERSE = [
       sources: ["AFSC Investigate (partial)", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 0.86, payoutRatio: 24.6, marketCapB: 82 },
+    fundamentals: { dividendYield: 0.87, payoutRatio: 24.6, marketCapB: 82 },
     signals: { technical: 41, momentum: -4, sentiment: 66, news: 0, policy: 0, profile: 20, valuation: -16 }
   },
   {
@@ -2061,7 +2061,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 3.29, payoutRatio: 63.7, marketCapB: 79 },
+    fundamentals: { dividendYield: 3.31, payoutRatio: 63.7, marketCapB: 79 },
     signals: { technical: 42, momentum: 32, sentiment: 60, news: 0, policy: 0, profile: 35, valuation: 3 }
   },
   {
@@ -2072,7 +2072,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 0.57, payoutRatio: 41.6, marketCapB: 67 },
+    fundamentals: { dividendYield: 0.58, payoutRatio: 41.6, marketCapB: 67 },
     signals: { technical: -40, momentum: 21, sentiment: 90, news: 0, policy: 0, profile: 35, valuation: -28 }
   },
   {
@@ -2083,7 +2083,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.46, payoutRatio: 46.4, marketCapB: 88 },
+    fundamentals: { dividendYield: 1.49, payoutRatio: 46.4, marketCapB: 88 },
     signals: { technical: 38, momentum: 54, sentiment: 49, news: 0, policy: 0, profile: 35, valuation: 0 }
   },
   {
@@ -2127,7 +2127,7 @@ window.STOCK_UNIVERSE = [
       sources: ["AFSC Investigate (financial)", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.97, payoutRatio: 75.0, marketCapB: 67 },
+    fundamentals: { dividendYield: 2.0, payoutRatio: 75.0, marketCapB: 67 },
     signals: { technical: -44, momentum: -13, sentiment: 56, news: 0, policy: 0, profile: -5, valuation: 27 }
   },
   {
@@ -2149,7 +2149,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.94, payoutRatio: 26.3, marketCapB: 77 },
+    fundamentals: { dividendYield: 2.95, payoutRatio: 26.3, marketCapB: 77 },
     signals: { technical: 35, momentum: 62, sentiment: 29, news: 0, policy: 0, profile: 45, valuation: 33 }
   },
   {
@@ -2160,7 +2160,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 3.11, payoutRatio: 62.1, marketCapB: 67 },
+    fundamentals: { dividendYield: 3.13, payoutRatio: 62.1, marketCapB: 67 },
     signals: { technical: -41, momentum: -17, sentiment: 55, news: 0, policy: 0, profile: 35, valuation: 6 }
   },
   {
@@ -2171,7 +2171,7 @@ window.STOCK_UNIVERSE = [
       sources: ["(auto-default: tidak ada laporan spesifik ditemukan)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.66, payoutRatio: 45.8, marketCapB: 96 },
+    fundamentals: { dividendYield: 1.68, payoutRatio: 45.8, marketCapB: 96 },
     signals: { technical: 37, momentum: 67, sentiment: 34, news: 0, policy: 0, profile: 20, valuation: 3 }
   },
   {
@@ -2182,8 +2182,8 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.28, payoutRatio: 10.8, marketCapB: 106 },
-    signals: { technical: 36, momentum: 100, sentiment: 32, news: 0, policy: 0, profile: 40, valuation: 37 }
+    fundamentals: { dividendYield: 1.27, payoutRatio: 10.8, marketCapB: 106 },
+    signals: { technical: 36, momentum: 100, sentiment: 32, news: 0, policy: 0, profile: 40, valuation: 34 }
   },
   {
     ticker: "ROST", name: "Ross Stores, Inc.", sector: "Consumer Cyclical",
@@ -2204,7 +2204,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.49, payoutRatio: 58.4, marketCapB: 78 },
+    fundamentals: { dividendYield: 2.52, payoutRatio: 58.4, marketCapB: 78 },
     signals: { technical: 41, momentum: 10, sentiment: -19, news: 0, policy: 0, profile: 20, valuation: -6 }
   },
   {
@@ -2215,7 +2215,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Public statements", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 0.36, payoutRatio: 8.2, marketCapB: 106 },
+    fundamentals: { dividendYield: 0.37, payoutRatio: 8.2, marketCapB: 106 },
     signals: { technical: 38, momentum: 100, sentiment: 60, news: 0, policy: 0, profile: 50, valuation: 17 }
   },
   {
@@ -2226,7 +2226,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.09, payoutRatio: 39.7, marketCapB: 84 },
+    fundamentals: { dividendYield: 1.11, payoutRatio: 39.7, marketCapB: 84 },
     signals: { technical: 41, momentum: 30, sentiment: 79, news: 0, policy: 0, profile: 35, valuation: -35 }
   },
   {
@@ -2237,8 +2237,8 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.67, payoutRatio: 40.4, marketCapB: 70 },
-    signals: { technical: -36, momentum: -41, sentiment: 84, news: 0, policy: 0, profile: 45, valuation: 27 }
+    fundamentals: { dividendYield: 2.68, payoutRatio: 40.4, marketCapB: 70 },
+    signals: { technical: -36, momentum: -41, sentiment: 83, news: 0, policy: 0, profile: 45, valuation: 27 }
   },
   {
     ticker: "HLT", name: "Hilton Worldwide Holdings Inc.", sector: "Consumer Cyclical",
@@ -2259,7 +2259,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.17, payoutRatio: 7.9, marketCapB: 103 },
+    fundamentals: { dividendYield: 1.16, payoutRatio: 7.9, marketCapB: 103 },
     signals: { technical: 36, momentum: 100, sentiment: 26, news: 0, policy: 0, profile: 40, valuation: 37 }
   },
   {
@@ -2270,7 +2270,7 @@ window.STOCK_UNIVERSE = [
       sources: ["(auto-default: tidak ada laporan spesifik ditemukan)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 0.93, payoutRatio: 38.9, marketCapB: 94 },
+    fundamentals: { dividendYield: 0.95, payoutRatio: 38.9, marketCapB: 94 },
     signals: { technical: 32, momentum: 100, sentiment: 50, news: 0, policy: 0, profile: 10, valuation: -26 }
   },
   {
@@ -2281,7 +2281,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 3.5, payoutRatio: 72.8, marketCapB: 74 },
+    fundamentals: { dividendYield: 3.57, payoutRatio: 72.8, marketCapB: 74 },
     signals: { technical: 36, momentum: 29, sentiment: 48, news: 0, policy: 0, profile: 35, valuation: -6 }
   },
   {
@@ -2292,7 +2292,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.96, payoutRatio: 32.5, marketCapB: 79 },
+    fundamentals: { dividendYield: 2.02, payoutRatio: 32.5, marketCapB: 79 },
     signals: { technical: 37, momentum: 22, sentiment: 76, news: 0, policy: 0, profile: 45, valuation: 16 }
   },
   {
@@ -2303,7 +2303,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.63, payoutRatio: 45.3, marketCapB: 74 },
+    fundamentals: { dividendYield: 1.64, payoutRatio: 45.3, marketCapB: 74 },
     signals: { technical: 36, momentum: 19, sentiment: 22, news: 0, policy: 0, profile: 45, valuation: -7 }
   },
   {
@@ -2314,7 +2314,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.05, payoutRatio: 16.1, marketCapB: 102 },
+    fundamentals: { dividendYield: 2.04, payoutRatio: 16.1, marketCapB: 102 },
     signals: { technical: 34, momentum: 100, sentiment: 52, news: 0, policy: 0, profile: 40, valuation: 32 }
   },
   {
@@ -2336,7 +2336,7 @@ window.STOCK_UNIVERSE = [
       sources: ["ETF classification (auto)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.87, payoutRatio: 205.9, marketCapB: 64 },
+    fundamentals: { dividendYield: 2.91, payoutRatio: 205.9, marketCapB: 64 },
     signals: { technical: -38, momentum: 0, sentiment: 81, news: 0, policy: 0, profile: 35, valuation: -100 }
   },
   {
@@ -2347,7 +2347,7 @@ window.STOCK_UNIVERSE = [
       sources: ["(auto-default: tidak ada laporan spesifik ditemukan)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.63, payoutRatio: 100.2, marketCapB: 46 },
+    fundamentals: { dividendYield: 1.65, payoutRatio: 100.2, marketCapB: 46 },
     signals: { technical: -39, momentum: -100, sentiment: 69, news: 0, policy: 0, profile: 20, valuation: 9 }
   },
   {
@@ -2358,8 +2358,8 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 8.9, payoutRatio: 527.0, marketCapB: 41 },
-    signals: { technical: -37, momentum: -100, sentiment: 40, news: 0, policy: 0, profile: 10, valuation: 42 }
+    fundamentals: { dividendYield: 8.83, payoutRatio: 527.0, marketCapB: 41 },
+    signals: { technical: -37, momentum: -100, sentiment: 40, news: 0, policy: 0, profile: 10, valuation: 43 }
   },
   {
     ticker: "BKR", name: "Baker Hughes Company", sector: "Energy",
@@ -2369,7 +2369,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.89, payoutRatio: 31.6, marketCapB: 47 },
+    fundamentals: { dividendYield: 1.92, payoutRatio: 31.6, marketCapB: 47 },
     signals: { technical: -42, momentum: -21, sentiment: 75, news: 0, policy: 0, profile: 35, valuation: 8 }
   },
   {
@@ -2380,7 +2380,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 0.91, payoutRatio: 36.9, marketCapB: 90 },
+    fundamentals: { dividendYield: 0.92, payoutRatio: 36.9, marketCapB: 90 },
     signals: { technical: 39, momentum: 100, sentiment: 40, news: 0, policy: 0, profile: 25, valuation: -48 }
   },
   {
@@ -2391,7 +2391,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.05, payoutRatio: 45.6, marketCapB: 73 },
+    fundamentals: { dividendYield: 2.08, payoutRatio: 45.6, marketCapB: 73 },
     signals: { technical: 37, momentum: 12, sentiment: 36, news: 0, policy: 0, profile: 45, valuation: 2 }
   },
   {
@@ -2402,7 +2402,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.47, payoutRatio: 302.1, marketCapB: 64 },
+    fundamentals: { dividendYield: 2.5, payoutRatio: 302.1, marketCapB: 64 },
     signals: { technical: 39, momentum: -9, sentiment: 56, news: 0, policy: 0, profile: 20, valuation: 4 }
   },
   {
@@ -2424,7 +2424,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.36, payoutRatio: 39.8, marketCapB: 67 },
+    fundamentals: { dividendYield: 1.37, payoutRatio: 39.8, marketCapB: 67 },
     signals: { technical: -46, momentum: -86, sentiment: 100, news: 0, policy: 0, profile: 25, valuation: 22 }
   },
   {
@@ -2436,7 +2436,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0, payoutRatio: 0, marketCapB: 63 },
-    signals: { technical: -43, momentum: -100, sentiment: 66, news: 0, policy: 0, profile: 20, valuation: -6 }
+    signals: { technical: -43, momentum: -100, sentiment: 67, news: 0, policy: 0, profile: 20, valuation: -6 }
   },
   {
     ticker: "SPG", name: "Simon Property Group, Inc.", sector: "Real Estate",
@@ -2446,7 +2446,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 4.14, payoutRatio: 64.3, marketCapB: 83 },
+    fundamentals: { dividendYield: 4.21, payoutRatio: 64.3, marketCapB: 83 },
     signals: { technical: 43, momentum: 2, sentiment: 26, news: 0, policy: 0, profile: 30, valuation: -34 }
   },
   {
@@ -2457,7 +2457,7 @@ window.STOCK_UNIVERSE = [
       sources: ["(auto-default: tidak ada laporan spesifik ditemukan)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 0.34, payoutRatio: 6.5, marketCapB: 40 },
+    fundamentals: { dividendYield: 0.35, payoutRatio: 6.5, marketCapB: 40 },
     signals: { technical: -45, momentum: -100, sentiment: 74, news: 0, policy: 0, profile: 25, valuation: 8 }
   },
   {
@@ -2468,7 +2468,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 3.3, payoutRatio: 54.3, marketCapB: 66 },
+    fundamentals: { dividendYield: 3.34, payoutRatio: 54.3, marketCapB: 66 },
     signals: { technical: 42, momentum: 3, sentiment: 44, news: 0, policy: 0, profile: 35, valuation: 26 }
   },
   {
@@ -2479,8 +2479,8 @@ window.STOCK_UNIVERSE = [
       sources: ["(auto-default: tidak ada laporan spesifik ditemukan)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.03, payoutRatio: 24.2, marketCapB: 57 },
-    signals: { technical: -40, momentum: -16, sentiment: 56, news: 0, policy: 0, profile: 45, valuation: 34 }
+    fundamentals: { dividendYield: 2.01, payoutRatio: 24.2, marketCapB: 57 },
+    signals: { technical: -40, momentum: -16, sentiment: 54, news: 0, policy: 0, profile: 45, valuation: 34 }
   },
   {
     ticker: "FTNT", name: "Fortinet, Inc.", sector: "Technology",
@@ -2524,7 +2524,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0, payoutRatio: 0, marketCapB: 50 },
-    signals: { technical: -37, momentum: -13, sentiment: 71, news: 0, policy: 0, profile: 35, valuation: 8 }
+    signals: { technical: -37, momentum: -13, sentiment: 75, news: 0, policy: 0, profile: 35, valuation: 8 }
   },
   {
     ticker: "DB", name: "Deutsche Bank Aktiengesellschaft", sector: "Financial Services",
@@ -2534,7 +2534,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Who Profits (partial)", "AFSC Investigate", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 3.56, payoutRatio: 30.0, marketCapB: 59 },
+    fundamentals: { dividendYield: 3.6, payoutRatio: 30.0, marketCapB: 59 },
     signals: { technical: -43, momentum: -30, sentiment: 50, news: 0, policy: 0, profile: 45, valuation: 38 }
   },
   {
@@ -2556,7 +2556,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.7, payoutRatio: 57.2, marketCapB: 51 },
+    fundamentals: { dividendYield: 2.71, payoutRatio: 57.2, marketCapB: 51 },
     signals: { technical: -45, momentum: 13, sentiment: 72, news: 0, policy: 0, profile: 35, valuation: 34 }
   },
   {
@@ -2567,7 +2567,7 @@ window.STOCK_UNIVERSE = [
       sources: ["AFSC Investigate", "Who Profits", "Defense contracts", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.81, payoutRatio: 46.1, marketCapB: 51 },
+    fundamentals: { dividendYield: 1.83, payoutRatio: 46.1, marketCapB: 51 },
     signals: { technical: -44, momentum: -18, sentiment: 55, news: 0, policy: 0, profile: 25, valuation: 0 }
   },
   {
@@ -2578,7 +2578,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.12, payoutRatio: 23.2, marketCapB: 53 },
+    fundamentals: { dividendYield: 2.11, payoutRatio: 23.2, marketCapB: 53 },
     signals: { technical: -45, momentum: 41, sentiment: 36, news: 0, policy: 0, profile: 45, valuation: 29 }
   },
   {
@@ -2600,7 +2600,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 8.2, payoutRatio: 100.6, marketCapB: 59 },
+    fundamentals: { dividendYield: 8.32, payoutRatio: 100.6, marketCapB: 59 },
     signals: { technical: 39, momentum: 19, sentiment: 34, news: 0, policy: 0, profile: 35, valuation: 23 }
   },
   {
@@ -2611,7 +2611,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 0.59, payoutRatio: 16.3, marketCapB: 61 },
+    fundamentals: { dividendYield: 0.58, payoutRatio: 16.3, marketCapB: 61 },
     signals: { technical: -40, momentum: 67, sentiment: 84, news: 0, policy: 0, profile: 35, valuation: -22 }
   },
   {
@@ -2622,7 +2622,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 4.03, payoutRatio: 88.1, marketCapB: 58 },
+    fundamentals: { dividendYield: 4.07, payoutRatio: 88.1, marketCapB: 58 },
     signals: { technical: 37, momentum: -5, sentiment: 25, news: 0, policy: 0, profile: 35, valuation: 8 }
   },
   {
@@ -2633,7 +2633,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.64, payoutRatio: 9.6, marketCapB: 65 },
+    fundamentals: { dividendYield: 1.65, payoutRatio: 9.6, marketCapB: 65 },
     signals: { technical: 37, momentum: 30, sentiment: 28, news: 0, policy: 0, profile: 35, valuation: 32 }
   },
   {
@@ -2655,7 +2655,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.32, payoutRatio: 17.9, marketCapB: 49 },
+    fundamentals: { dividendYield: 2.29, payoutRatio: 17.9, marketCapB: 49 },
     signals: { technical: -44, momentum: 43, sentiment: 76, news: 0, policy: 0, profile: 35, valuation: 38 }
   },
   {
@@ -2666,7 +2666,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 0.7, payoutRatio: 20.9, marketCapB: 65 },
+    fundamentals: { dividendYield: 0.71, payoutRatio: 20.9, marketCapB: 65 },
     signals: { technical: 42, momentum: 17, sentiment: 13, news: 0, policy: 0, profile: 25, valuation: -20 }
   },
   {
@@ -2688,7 +2688,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 3.73, payoutRatio: 126.2, marketCapB: 59 },
+    fundamentals: { dividendYield: 3.79, payoutRatio: 126.2, marketCapB: 59 },
     signals: { technical: 44, momentum: 4, sentiment: 23, news: 0, policy: 0, profile: 45, valuation: -47 }
   },
   {
@@ -2699,7 +2699,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 0.57, payoutRatio: 18.8, marketCapB: 54 },
+    fundamentals: { dividendYield: 0.58, payoutRatio: 18.8, marketCapB: 54 },
     signals: { technical: 39, momentum: 9, sentiment: 64, news: 0, policy: 0, profile: 25, valuation: -12 }
   },
   {
@@ -2721,7 +2721,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 0.65, payoutRatio: 12.4, marketCapB: 47 },
+    fundamentals: { dividendYield: 0.67, payoutRatio: 12.4, marketCapB: 47 },
     signals: { technical: -37, momentum: -27, sentiment: 82, news: 0, policy: 0, profile: 10, valuation: 17 }
   },
   {
@@ -2732,7 +2732,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.04, payoutRatio: 31.7, marketCapB: 64 },
+    fundamentals: { dividendYield: 1.05, payoutRatio: 31.7, marketCapB: 64 },
     signals: { technical: 33, momentum: 100, sentiment: 61, news: 0, policy: 0, profile: 45, valuation: -12 }
   },
   {
@@ -2754,7 +2754,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 3.01, payoutRatio: 54.7, marketCapB: 50 },
+    fundamentals: { dividendYield: 3.02, payoutRatio: 54.7, marketCapB: 50 },
     signals: { technical: 38, momentum: 4, sentiment: 78, news: 0, policy: 0, profile: 35, valuation: 8 }
   },
   {
@@ -2765,8 +2765,8 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 0.83, payoutRatio: 14.3, marketCapB: 62 },
-    signals: { technical: 40, momentum: 86, sentiment: 76, news: 0, policy: 0, profile: 15, valuation: 26 }
+    fundamentals: { dividendYield: 0.85, payoutRatio: 14.3, marketCapB: 62 },
+    signals: { technical: 40, momentum: 86, sentiment: 76, news: 0, policy: 0, profile: 15, valuation: 27 }
   },
   {
     ticker: "MCHP", name: "Microchip Technology Incorporated", sector: "Technology",
@@ -2776,7 +2776,7 @@ window.STOCK_UNIVERSE = [
       sources: ["(auto-default: tidak ada laporan spesifik ditemukan)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.76, payoutRatio: 136.8, marketCapB: 35 },
+    fundamentals: { dividendYield: 2.8, payoutRatio: 136.8, marketCapB: 35 },
     signals: { technical: -36, momentum: -73, sentiment: 75, news: 0, policy: 0, profile: 35, valuation: 16 }
   },
   {
@@ -2798,7 +2798,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 4.64, payoutRatio: 65.4, marketCapB: 48 },
+    fundamentals: { dividendYield: 4.61, payoutRatio: 65.4, marketCapB: 48 },
     signals: { technical: 40, momentum: 43, sentiment: 20, news: 0, policy: 0, profile: 35, valuation: 17 }
   },
   {
@@ -2831,7 +2831,7 @@ window.STOCK_UNIVERSE = [
       sources: ["(auto-default: tidak ada laporan spesifik ditemukan)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.66, payoutRatio: 35.2, marketCapB: 33 },
+    fundamentals: { dividendYield: 2.68, payoutRatio: 35.2, marketCapB: 33 },
     signals: { technical: -36, momentum: 41, sentiment: 22, news: 0, policy: 0, profile: 30, valuation: 21 }
   },
   {
@@ -2875,8 +2875,8 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 5.93, payoutRatio: 58.8, marketCapB: 37 },
-    signals: { technical: -39, momentum: -30, sentiment: 65, news: 0, policy: 0, profile: 45, valuation: 34 }
+    fundamentals: { dividendYield: 5.89, payoutRatio: 58.8, marketCapB: 37 },
+    signals: { technical: -39, momentum: -30, sentiment: 65, news: 0, policy: 0, profile: 45, valuation: 35 }
   },
   {
     ticker: "GRMN", name: "Garmin Ltd.", sector: "Technology",
@@ -2886,7 +2886,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.46, payoutRatio: 37.5, marketCapB: 55 },
+    fundamentals: { dividendYield: 1.47, payoutRatio: 37.5, marketCapB: 55 },
     signals: { technical: 37, momentum: 66, sentiment: 28, news: 0, policy: 0, profile: 45, valuation: -14 }
   },
   {
@@ -2919,7 +2919,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.46, payoutRatio: 44.0, marketCapB: 43 },
+    fundamentals: { dividendYield: 1.48, payoutRatio: 44.0, marketCapB: 43 },
     signals: { technical: -39, momentum: -51, sentiment: 34, news: 0, policy: 0, profile: 35, valuation: -10 }
   },
   {
@@ -2941,7 +2941,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Human Rights Watch (2021)", "Mondoweiss", "Electronic Intifada", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.0, payoutRatio: 10.7, marketCapB: 45 },
+    fundamentals: { dividendYield: 1.03, payoutRatio: 10.7, marketCapB: 45 },
     signals: { technical: 39, momentum: 81, sentiment: -1, news: 0, policy: 0, profile: 35, valuation: 32 }
   },
   {
@@ -2952,7 +2952,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.02, payoutRatio: 15.5, marketCapB: 54 },
+    fundamentals: { dividendYield: 1.05, payoutRatio: 15.5, marketCapB: 54 },
     signals: { technical: 41, momentum: -24, sentiment: 84, news: 0, policy: 0, profile: 20, valuation: 27 }
   },
   {
@@ -2974,7 +2974,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.08, payoutRatio: 106.5, marketCapB: 53 },
+    fundamentals: { dividendYield: 2.09, payoutRatio: 106.5, marketCapB: 53 },
     signals: { technical: 43, momentum: 69, sentiment: 50, news: 0, policy: 0, profile: 25, valuation: 19 }
   },
   {
@@ -2985,8 +2985,8 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 0.99, payoutRatio: 52.9, marketCapB: 45 },
-    signals: { technical: -40, momentum: -15, sentiment: 50, news: 0, policy: 0, profile: 10, valuation: 33 }
+    fundamentals: { dividendYield: 1.0, payoutRatio: 52.9, marketCapB: 45 },
+    signals: { technical: -40, momentum: -15, sentiment: 50, news: 0, policy: 0, profile: 20, valuation: 33 }
   },
   {
     ticker: "YUM", name: "Yum! Brands, Inc.", sector: "Consumer Cyclical",
@@ -2996,7 +2996,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Times of Israel (2023)", "BDS Movement campaign", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.82, payoutRatio: 23.8, marketCapB: 44 },
+    fundamentals: { dividendYield: 1.83, payoutRatio: 23.8, marketCapB: 44 },
     signals: { technical: 41, momentum: 7, sentiment: 40, news: 0, policy: 0, profile: 45, valuation: -13 }
   },
   {
@@ -3007,7 +3007,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 0.68, payoutRatio: 20.6, marketCapB: 35 },
+    fundamentals: { dividendYield: 0.69, payoutRatio: 20.6, marketCapB: 35 },
     signals: { technical: -44, momentum: -61, sentiment: 46, news: 0, policy: 0, profile: 35, valuation: -14 }
   },
   {
@@ -3018,7 +3018,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.26, payoutRatio: 42.0, marketCapB: 46 },
+    fundamentals: { dividendYield: 1.27, payoutRatio: 42.0, marketCapB: 46 },
     signals: { technical: 36, momentum: 30, sentiment: 76, news: 0, policy: 0, profile: 45, valuation: -26 }
   },
   {
@@ -3040,7 +3040,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.57, payoutRatio: 17.8, marketCapB: 33 },
+    fundamentals: { dividendYield: 1.6, payoutRatio: 17.8, marketCapB: 33 },
     signals: { technical: -15, momentum: -56, sentiment: 7, news: 0, policy: 0, profile: 25, valuation: 25 }
   },
   {
@@ -3051,7 +3051,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.98, payoutRatio: 83.0, marketCapB: 57 },
+    fundamentals: { dividendYield: 2.01, payoutRatio: 83.0, marketCapB: 57 },
     signals: { technical: 38, momentum: 100, sentiment: 50, news: 0, policy: 0, profile: 25, valuation: 15 }
   },
   {
@@ -3063,7 +3063,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0, payoutRatio: 0, marketCapB: 46 },
-    signals: { technical: 37, momentum: 38, sentiment: 57, news: 0, policy: 0, profile: 10, valuation: -22 }
+    signals: { technical: 37, momentum: 38, sentiment: 57, news: 0, policy: 0, profile: 10, valuation: -23 }
   },
   {
     ticker: "AIG", name: "American International Group, Inc.", sector: "Financial Services",
@@ -3073,7 +3073,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.59, payoutRatio: 31.0, marketCapB: 40 },
+    fundamentals: { dividendYield: 2.6, payoutRatio: 31.0, marketCapB: 40 },
     signals: { technical: 37, momentum: -3, sentiment: 34, news: 0, policy: 0, profile: 35, valuation: 33 }
   },
   {
@@ -3095,7 +3095,7 @@ window.STOCK_UNIVERSE = [
       sources: ["(auto-default: tidak ada laporan spesifik ditemukan)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.56, payoutRatio: 79.1, marketCapB: 44 },
+    fundamentals: { dividendYield: 2.59, payoutRatio: 79.1, marketCapB: 44 },
     signals: { technical: 39, momentum: 62, sentiment: 60, news: 0, policy: 0, profile: 35, valuation: -4 }
   },
   {
@@ -3106,7 +3106,7 @@ window.STOCK_UNIVERSE = [
       sources: ["ETF classification (auto)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.5, payoutRatio: 0, marketCapB: 20 },
+    fundamentals: { dividendYield: 1.52, payoutRatio: 0, marketCapB: 20 },
     signals: { technical: -38, momentum: -100, sentiment: 64, news: 0, policy: 0, profile: 15, valuation: 29 }
   },
   {
@@ -3117,7 +3117,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 3.04, payoutRatio: 56.4, marketCapB: 43 },
+    fundamentals: { dividendYield: 3.07, payoutRatio: 56.4, marketCapB: 43 },
     signals: { technical: 42, momentum: 23, sentiment: -10, news: 0, policy: 0, profile: 35, valuation: 6 }
   },
   {
@@ -3128,7 +3128,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 3.77, payoutRatio: 62.9, marketCapB: 36 },
+    fundamentals: { dividendYield: 3.75, payoutRatio: 62.9, marketCapB: 36 },
     signals: { technical: -36, momentum: 10, sentiment: 76, news: 0, policy: 0, profile: 20, valuation: 41 }
   },
   {
@@ -3140,7 +3140,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0, payoutRatio: 0, marketCapB: 38 },
-    signals: { technical: -47, momentum: -57, sentiment: 90, news: 0, policy: 0, profile: -15, valuation: 0 }
+    signals: { technical: -47, momentum: -57, sentiment: 90, news: 0, policy: 0, profile: -15, valuation: 1 }
   },
   {
     ticker: "ALNY", name: "Alnylam Pharmaceuticals, Inc.", sector: "Healthcare",
@@ -3172,7 +3172,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 4.77, payoutRatio: 170.7, marketCapB: 38 },
+    fundamentals: { dividendYield: 4.78, payoutRatio: 170.7, marketCapB: 38 },
     signals: { technical: 43, momentum: 73, sentiment: 42, news: 0, policy: 0, profile: 45, valuation: -30 }
   },
   {
@@ -3183,7 +3183,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.51, payoutRatio: 28.1, marketCapB: 37 },
+    fundamentals: { dividendYield: 2.52, payoutRatio: 28.1, marketCapB: 37 },
     signals: { technical: -41, momentum: -10, sentiment: 100, news: 0, policy: 0, profile: 45, valuation: 39 }
   },
   {
@@ -3194,7 +3194,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 6.06, payoutRatio: 31.8, marketCapB: 31 },
+    fundamentals: { dividendYield: 6.03, payoutRatio: 31.8, marketCapB: 31 },
     signals: { technical: -38, momentum: 22, sentiment: 56, news: 0, policy: 0, profile: 45, valuation: 37 }
   },
   {
@@ -3205,7 +3205,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Who Profits database", "AFSC Investigate", "Don't Buy Into Occupation report", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.38, payoutRatio: 18.6, marketCapB: 64 },
+    fundamentals: { dividendYield: 1.4, payoutRatio: 18.6, marketCapB: 64 },
     signals: { technical: 44, momentum: 54, sentiment: 50, news: 0, policy: 0, profile: 25, valuation: 35 }
   },
   {
@@ -3216,7 +3216,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 3.46, payoutRatio: 225.9, marketCapB: 34 },
+    fundamentals: { dividendYield: 3.52, payoutRatio: 225.9, marketCapB: 34 },
     signals: { technical: -39, momentum: 1, sentiment: 64, news: 0, policy: 0, profile: 25, valuation: -64 }
   },
   {
@@ -3227,7 +3227,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.28, payoutRatio: 18.7, marketCapB: 29 },
+    fundamentals: { dividendYield: 2.3, payoutRatio: 18.7, marketCapB: 29 },
     signals: { technical: -42, momentum: -34, sentiment: 88, news: 0, policy: 0, profile: 45, valuation: 14 }
   },
   {
@@ -3260,7 +3260,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 3.3, payoutRatio: 64.8, marketCapB: 35 },
+    fundamentals: { dividendYield: 3.29, payoutRatio: 64.8, marketCapB: 35 },
     signals: { technical: -41, momentum: 9, sentiment: 19, news: 0, policy: 0, profile: 35, valuation: 3 }
   },
   {
@@ -3271,7 +3271,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.65, payoutRatio: 19.8, marketCapB: 39 },
+    fundamentals: { dividendYield: 2.76, payoutRatio: 19.8, marketCapB: 39 },
     signals: { technical: 42, momentum: 30, sentiment: 68, news: 0, policy: 0, profile: 35, valuation: 31 }
   },
   {
@@ -3293,8 +3293,8 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 3.35, payoutRatio: 40.4, marketCapB: 30 },
-    signals: { technical: -40, momentum: -52, sentiment: 9, news: 0, policy: 0, profile: 20, valuation: 26 }
+    fundamentals: { dividendYield: 3.31, payoutRatio: 40.4, marketCapB: 30 },
+    signals: { technical: -40, momentum: -52, sentiment: 8, news: 0, policy: 0, profile: 20, valuation: 26 }
   },
   {
     ticker: "ALC", name: "Alcon Inc.", sector: "Healthcare",
@@ -3315,7 +3315,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 3.32, payoutRatio: 47.9, marketCapB: 31 },
+    fundamentals: { dividendYield: 3.34, payoutRatio: 47.9, marketCapB: 31 },
     signals: { technical: -41, momentum: 19, sentiment: 36, news: 0, policy: 0, profile: 25, valuation: 21 }
   },
   {
@@ -3326,8 +3326,8 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 3.35, payoutRatio: 47.1, marketCapB: 21 },
-    signals: { technical: -36, momentum: -65, sentiment: 55, news: 0, policy: 0, profile: 35, valuation: 23 }
+    fundamentals: { dividendYield: 3.36, payoutRatio: 47.1, marketCapB: 21 },
+    signals: { technical: -36, momentum: -65, sentiment: 55, news: 0, policy: 0, profile: 35, valuation: 25 }
   },
   {
     ticker: "SYY", name: "Sysco Corporation", sector: "Consumer Defensive",
@@ -3337,8 +3337,8 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.81, payoutRatio: 58.0, marketCapB: 38 },
-    signals: { technical: 39, momentum: -14, sentiment: 40, news: 0, policy: 0, profile: 5, valuation: 16 }
+    fundamentals: { dividendYield: 2.84, payoutRatio: 58.0, marketCapB: 45 },
+    signals: { technical: 39, momentum: -14, sentiment: 40, news: 0, policy: 0, profile: 5, valuation: 20 }
   },
   {
     ticker: "KGC", name: "Kinross Gold Corporation", sector: "Basic Materials",
@@ -3348,7 +3348,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 0.9, payoutRatio: 5.9, marketCapB: 21 },
+    fundamentals: { dividendYield: 0.89, payoutRatio: 5.9, marketCapB: 21 },
     signals: { technical: -39, momentum: -79, sentiment: 56, news: 0, policy: 0, profile: 35, valuation: 37 }
   },
   {
@@ -3359,7 +3359,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.17, payoutRatio: 28.6, marketCapB: 26 },
+    fundamentals: { dividendYield: 2.19, payoutRatio: 28.6, marketCapB: 26 },
     signals: { technical: -45, momentum: -6, sentiment: 64, news: 0, policy: 0, profile: 25, valuation: 28 }
   },
   {
@@ -3370,7 +3370,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 5.04, payoutRatio: 50.5, marketCapB: 38 },
+    fundamentals: { dividendYield: 5.08, payoutRatio: 50.5, marketCapB: 38 },
     signals: { technical: 37, momentum: 0, sentiment: -24, news: 0, policy: 0, profile: 25, valuation: 36 }
   },
   {
@@ -3392,7 +3392,7 @@ window.STOCK_UNIVERSE = [
       sources: ["ETF classification (auto)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 4.68, payoutRatio: 50.8, marketCapB: 27 },
+    fundamentals: { dividendYield: 4.69, payoutRatio: 50.8, marketCapB: 27 },
     signals: { technical: -40, momentum: -74, sentiment: 59, news: 0, policy: 0, profile: 45, valuation: 37 }
   },
   {
@@ -3414,7 +3414,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 4.16, payoutRatio: 91.9, marketCapB: 41 },
+    fundamentals: { dividendYield: 4.18, payoutRatio: 91.9, marketCapB: 41 },
     signals: { technical: 36, momentum: 38, sentiment: 5, news: 0, policy: 0, profile: 45, valuation: 6 }
   },
   {
@@ -3436,7 +3436,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.78, payoutRatio: 32.6, marketCapB: 22 },
+    fundamentals: { dividendYield: 1.81, payoutRatio: 32.6, marketCapB: 22 },
     signals: { technical: -40, momentum: -73, sentiment: 76, news: 0, policy: 0, profile: 5, valuation: 26 }
   },
   {
@@ -3458,7 +3458,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 0.57, payoutRatio: 19.8, marketCapB: 51 },
+    fundamentals: { dividendYield: 0.58, payoutRatio: 19.8, marketCapB: 51 },
     signals: { technical: 39, momentum: 100, sentiment: 63, news: 0, policy: 0, profile: 25, valuation: -12 }
   },
   {
@@ -3491,7 +3491,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 3.81, payoutRatio: 31.4, marketCapB: 27 },
+    fundamentals: { dividendYield: 3.82, payoutRatio: 31.4, marketCapB: 27 },
     signals: { technical: -36, momentum: -59, sentiment: 16, news: 0, policy: 0, profile: 45, valuation: 33 }
   },
   {
@@ -3502,7 +3502,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 7.81, payoutRatio: 83.8, marketCapB: 26 },
+    fundamentals: { dividendYield: 7.92, payoutRatio: 83.8, marketCapB: 26 },
     signals: { technical: -36, momentum: -31, sentiment: 56, news: 0, policy: 0, profile: 35, valuation: 36 }
   },
   {
@@ -3524,7 +3524,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.49, payoutRatio: 47.1, marketCapB: 28 },
+    fundamentals: { dividendYield: 2.5, payoutRatio: 47.1, marketCapB: 28 },
     signals: { technical: -36, momentum: -7, sentiment: 15, news: 0, policy: 0, profile: 45, valuation: 10 }
   },
   {
@@ -3546,7 +3546,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 3.24, payoutRatio: 37.5, marketCapB: 31 },
+    fundamentals: { dividendYield: 3.26, payoutRatio: 37.5, marketCapB: 31 },
     signals: { technical: -43, momentum: -100, sentiment: -10, news: 0, policy: 0, profile: 45, valuation: 18 }
   },
   {
@@ -3568,7 +3568,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.08, payoutRatio: 24.3, marketCapB: 25 },
+    fundamentals: { dividendYield: 1.1, payoutRatio: 24.3, marketCapB: 25 },
     signals: { technical: -40, momentum: -24, sentiment: 65, news: 0, policy: 0, profile: 35, valuation: 11 }
   },
   {
@@ -3579,7 +3579,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.59, payoutRatio: 18.1, marketCapB: 29 },
+    fundamentals: { dividendYield: 1.6, payoutRatio: 18.1, marketCapB: 29 },
     signals: { technical: -36, momentum: -20, sentiment: 28, news: 0, policy: 0, profile: 35, valuation: 32 }
   },
   {
@@ -3590,7 +3590,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 0.84, payoutRatio: 10.8, marketCapB: 27 },
+    fundamentals: { dividendYield: 0.85, payoutRatio: 10.8, marketCapB: 27 },
     signals: { technical: -40, momentum: -40, sentiment: 37, news: 0, policy: 0, profile: 25, valuation: 32 }
   },
   {
@@ -3612,7 +3612,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 4.13, payoutRatio: 131.7, marketCapB: 34 },
+    fundamentals: { dividendYield: 4.19, payoutRatio: 131.7, marketCapB: 34 },
     signals: { technical: 42, momentum: 31, sentiment: 40, news: 0, policy: 0, profile: 45, valuation: -33 }
   },
   {
@@ -3634,7 +3634,7 @@ window.STOCK_UNIVERSE = [
       sources: ["(auto-default: tidak ada laporan spesifik ditemukan)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.53, payoutRatio: 42.8, marketCapB: 26 },
+    fundamentals: { dividendYield: 2.56, payoutRatio: 42.8, marketCapB: 26 },
     signals: { technical: 41, momentum: -9, sentiment: 34, news: 0, policy: 0, profile: 35, valuation: 13 }
   },
   {
@@ -3645,7 +3645,7 @@ window.STOCK_UNIVERSE = [
       sources: ["(auto-default: tidak ada laporan spesifik ditemukan)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 5.34, payoutRatio: 31.3, marketCapB: 25 },
+    fundamentals: { dividendYield: 5.29, payoutRatio: 31.3, marketCapB: 25 },
     signals: { technical: -41, momentum: -38, sentiment: -12, news: 0, policy: 0, profile: 35, valuation: 42 }
   },
   {
@@ -3656,7 +3656,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 5.34, payoutRatio: 700.0, marketCapB: 19 },
+    fundamentals: { dividendYield: 5.31, payoutRatio: 700.0, marketCapB: 19 },
     signals: { technical: -43, momentum: 0, sentiment: 23, news: 0, policy: 0, profile: -15, valuation: 15 }
   },
   {
@@ -3678,7 +3678,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.38, payoutRatio: 140.0, marketCapB: 37 },
+    fundamentals: { dividendYield: 1.39, payoutRatio: 140.0, marketCapB: 37 },
     signals: { technical: 36, momentum: 74, sentiment: 38, news: 0, policy: 0, profile: 5, valuation: -14 }
   },
   {
@@ -3689,7 +3689,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 0.8, payoutRatio: 34.5, marketCapB: 53 },
+    fundamentals: { dividendYield: 0.81, payoutRatio: 34.5, marketCapB: 53 },
     signals: { technical: 36, momentum: 51, sentiment: 69, news: 0, policy: 0, profile: 10, valuation: -4 }
   },
   {
@@ -3722,7 +3722,7 @@ window.STOCK_UNIVERSE = [
       sources: ["(auto-default: tidak ada laporan spesifik ditemukan)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.79, payoutRatio: 37.5, marketCapB: 22 },
+    fundamentals: { dividendYield: 1.81, payoutRatio: 37.5, marketCapB: 22 },
     signals: { technical: -39, momentum: -55, sentiment: 48, news: 0, policy: 0, profile: 35, valuation: 10 }
   },
   {
@@ -3733,7 +3733,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.53, payoutRatio: 22.7, marketCapB: 30 },
+    fundamentals: { dividendYield: 1.57, payoutRatio: 22.7, marketCapB: 30 },
     signals: { technical: -38, momentum: -37, sentiment: 84, news: 0, policy: 0, profile: 35, valuation: 19 }
   },
   {
@@ -3744,7 +3744,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 4.1, payoutRatio: 87.9, marketCapB: 26 },
+    fundamentals: { dividendYield: 4.14, payoutRatio: 87.9, marketCapB: 26 },
     signals: { technical: -37, momentum: -7, sentiment: 50, news: 0, policy: 0, profile: 10, valuation: 14 }
   },
   {
@@ -3755,7 +3755,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Historical records", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 6.67, payoutRatio: 73.1, marketCapB: 28 },
+    fundamentals: { dividendYield: 6.65, payoutRatio: 73.1, marketCapB: 28 },
     signals: { technical: 38, momentum: 1, sentiment: -2, news: 0, policy: 0, profile: -5, valuation: 24 }
   },
   {
@@ -3778,7 +3778,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0.88, payoutRatio: 12.1, marketCapB: 28 },
-    signals: { technical: 37, momentum: 100, sentiment: 0, news: 0, policy: 0, profile: 25, valuation: 21 }
+    signals: { technical: 37, momentum: 100, sentiment: 0, news: 0, policy: 0, profile: 25, valuation: 18 }
   },
   {
     ticker: "FOXA", name: "Fox Corporation", sector: "Communication Services",
@@ -3788,8 +3788,8 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 0.78, payoutRatio: 12.1, marketCapB: 42 },
-    signals: { technical: 37, momentum: 100, sentiment: 66, news: 0, policy: 0, profile: 25, valuation: 16 }
+    fundamentals: { dividendYield: 0.79, payoutRatio: 12.1, marketCapB: 42 },
+    signals: { technical: 37, momentum: 100, sentiment: 66, news: 0, policy: 0, profile: 25, valuation: 18 }
   },
   {
     ticker: "SYF", name: "Synchrony Financial", sector: "Financial Services",
@@ -3799,7 +3799,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.19, payoutRatio: 12.9, marketCapB: 19 },
+    fundamentals: { dividendYield: 2.2, payoutRatio: 12.9, marketCapB: 19 },
     signals: { technical: -37, momentum: -54, sentiment: 48, news: 0, policy: 0, profile: 35, valuation: 42 }
   },
   {
@@ -3821,7 +3821,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.66, payoutRatio: 29.8, marketCapB: 31 },
+    fundamentals: { dividendYield: 1.68, payoutRatio: 29.8, marketCapB: 31 },
     signals: { technical: 42, momentum: 82, sentiment: 40, news: 0, policy: 0, profile: 20, valuation: 9 }
   },
   {
@@ -3832,7 +3832,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.09, payoutRatio: 21.6, marketCapB: 27 },
+    fundamentals: { dividendYield: 2.1, payoutRatio: 21.6, marketCapB: 27 },
     signals: { technical: 38, momentum: -6, sentiment: 25, news: 0, policy: 0, profile: 45, valuation: 1 }
   },
   {
@@ -3843,7 +3843,7 @@ window.STOCK_UNIVERSE = [
       sources: ["(auto-default: tidak ada laporan spesifik ditemukan)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 3.54, payoutRatio: 87.7, marketCapB: 28 },
+    fundamentals: { dividendYield: 3.56, payoutRatio: 87.7, marketCapB: 28 },
     signals: { technical: 39, momentum: 15, sentiment: 10, news: 0, policy: 0, profile: 25, valuation: 16 }
   },
   {
@@ -3854,7 +3854,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.35, payoutRatio: 59.6, marketCapB: 30 },
+    fundamentals: { dividendYield: 2.37, payoutRatio: 59.6, marketCapB: 30 },
     signals: { technical: 42, momentum: 57, sentiment: 8, news: 0, policy: 0, profile: 45, valuation: -8 }
   },
   {
@@ -3865,7 +3865,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.16, payoutRatio: 23.7, marketCapB: 28 },
+    fundamentals: { dividendYield: 2.14, payoutRatio: 23.7, marketCapB: 28 },
     signals: { technical: 37, momentum: 100, sentiment: 31, news: 0, policy: 0, profile: 35, valuation: 30 }
   },
   {
@@ -3876,7 +3876,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 0.92, payoutRatio: 34.4, marketCapB: 31 },
+    fundamentals: { dividendYield: 0.93, payoutRatio: 34.4, marketCapB: 31 },
     signals: { technical: 29, momentum: 100, sentiment: 50, news: 0, policy: 0, profile: 35, valuation: -35 }
   },
   {
@@ -3898,7 +3898,7 @@ window.STOCK_UNIVERSE = [
       sources: ["(auto-default: tidak ada laporan spesifik ditemukan)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.03, payoutRatio: 34.5, marketCapB: 19 },
+    fundamentals: { dividendYield: 1.1, payoutRatio: 34.5, marketCapB: 19 },
     signals: { technical: -38, momentum: -70, sentiment: 84, news: 0, policy: 0, profile: 10, valuation: 16 }
   },
   {
@@ -3909,7 +3909,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 5.88, payoutRatio: 83.3, marketCapB: 15 },
+    fundamentals: { dividendYield: 5.82, payoutRatio: 83.3, marketCapB: 15 },
     signals: { technical: -43, momentum: -22, sentiment: 7, news: 0, policy: 0, profile: 10, valuation: 36 }
   },
   {
@@ -3920,7 +3920,7 @@ window.STOCK_UNIVERSE = [
       sources: ["(auto-default: tidak ada laporan spesifik ditemukan)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 7.35, payoutRatio: 25.7, marketCapB: 12 },
+    fundamentals: { dividendYield: 7.34, payoutRatio: 25.7, marketCapB: 12 },
     signals: { technical: -40, momentum: -100, sentiment: 16, news: 0, policy: 0, profile: 25, valuation: 46 }
   },
   {
@@ -3931,7 +3931,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.56, payoutRatio: 40.3, marketCapB: 25 },
+    fundamentals: { dividendYield: 2.6, payoutRatio: 40.3, marketCapB: 25 },
     signals: { technical: 40, momentum: -15, sentiment: 48, news: 0, policy: 0, profile: 25, valuation: 20 }
   },
   {
@@ -3942,7 +3942,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 4.59, payoutRatio: 45.0, marketCapB: 19 },
+    fundamentals: { dividendYield: 4.62, payoutRatio: 45.0, marketCapB: 19 },
     signals: { technical: -38, momentum: -68, sentiment: 50, news: 0, policy: 0, profile: 35, valuation: 35 }
   },
   {
@@ -3964,7 +3964,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 0.8, payoutRatio: 25.2, marketCapB: 21 },
+    fundamentals: { dividendYield: 0.81, payoutRatio: 25.2, marketCapB: 21 },
     signals: { technical: -44, momentum: -53, sentiment: 54, news: 0, policy: 0, profile: 15, valuation: -8 }
   },
   {
@@ -3976,7 +3976,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0, payoutRatio: 0, marketCapB: 32 },
-    signals: { technical: 37, momentum: 100, sentiment: 74, news: 0, policy: 0, profile: 10, valuation: 2 }
+    signals: { technical: 37, momentum: 100, sentiment: 70, news: 0, policy: 0, profile: 10, valuation: 2 }
   },
   {
     ticker: "ULTA", name: "Ulta Beauty, Inc.", sector: "Consumer Cyclical",
@@ -3997,7 +3997,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.06, payoutRatio: 39.2, marketCapB: 10 },
+    fundamentals: { dividendYield: 2.02, payoutRatio: 39.2, marketCapB: 10 },
     signals: { technical: -39, momentum: -100, sentiment: 59, news: 0, policy: 0, profile: 25, valuation: 20 }
   },
   {
@@ -4030,8 +4030,8 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 0.98, payoutRatio: 11.1, marketCapB: 20 },
-    signals: { technical: 66, momentum: -46, sentiment: 50, news: 0, policy: 0, profile: 15, valuation: 25 }
+    fundamentals: { dividendYield: 1.0, payoutRatio: 11.1, marketCapB: 20 },
+    signals: { technical: 66, momentum: -46, sentiment: 50, news: 0, policy: 0, profile: 25, valuation: 25 }
   },
   {
     ticker: "AFRM", name: "Affirm Holdings, Inc.", sector: "Financial Services",
@@ -4063,7 +4063,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 3.26, payoutRatio: 159.4, marketCapB: 22 },
+    fundamentals: { dividendYield: 3.24, payoutRatio: 159.4, marketCapB: 22 },
     signals: { technical: 35, momentum: 42, sentiment: 32, news: 0, policy: 0, profile: 20, valuation: 17 }
   },
   {
@@ -4074,7 +4074,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 5.62, payoutRatio: 52.3, marketCapB: 20 },
+    fundamentals: { dividendYield: 5.66, payoutRatio: 52.3, marketCapB: 20 },
     signals: { technical: -11, momentum: -64, sentiment: -24, news: 0, policy: 0, profile: 35, valuation: 32 }
   },
   {
@@ -4096,7 +4096,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.01, payoutRatio: 26.5, marketCapB: 40 },
+    fundamentals: { dividendYield: 1.03, payoutRatio: 26.5, marketCapB: 40 },
     signals: { technical: 52, momentum: 91, sentiment: 29, news: 0, policy: 0, profile: 35, valuation: 11 }
   },
   {
@@ -4107,7 +4107,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 5.07, payoutRatio: 16.9, marketCapB: 25 },
+    fundamentals: { dividendYield: 5.11, payoutRatio: 16.9, marketCapB: 25 },
     signals: { technical: -41, momentum: -15, sentiment: 100, news: 0, policy: 0, profile: 20, valuation: 14 }
   },
   {
@@ -4118,8 +4118,8 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.07, payoutRatio: 22.0, marketCapB: 22 },
-    signals: { technical: 38, momentum: -11, sentiment: 74, news: 0, policy: 0, profile: 35, valuation: 7 }
+    fundamentals: { dividendYield: 1.09, payoutRatio: 22.0, marketCapB: 22 },
+    signals: { technical: 38, momentum: -11, sentiment: 74, news: 0, policy: 0, profile: 35, valuation: 8 }
   },
   {
     ticker: "OMC", name: "Omnicom Group Inc.", sector: "Communication Services",
@@ -4129,7 +4129,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 3.49, payoutRatio: 323.2, marketCapB: 25 },
+    fundamentals: { dividendYield: 3.56, payoutRatio: 323.2, marketCapB: 25 },
     signals: { technical: 36, momentum: 53, sentiment: 42, news: 0, policy: 0, profile: 20, valuation: 35 }
   },
   {
@@ -4152,7 +4152,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 3.3, payoutRatio: 37.9, marketCapB: 14 },
-    signals: { technical: -20, momentum: -90, sentiment: -26, news: 0, policy: 0, profile: 10, valuation: 34 }
+    signals: { technical: -20, momentum: -90, sentiment: -26, news: 0, policy: 0, profile: 10, valuation: 24 }
   },
   {
     ticker: "FUTU", name: "Futu Holdings Limited", sector: "Financial Services",
@@ -4162,7 +4162,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 3.0, payoutRatio: 75.3, marketCapB: 12 },
+    fundamentals: { dividendYield: 2.98, payoutRatio: 75.3, marketCapB: 12 },
     signals: { technical: -39, momentum: -24, sentiment: 82, news: 0, policy: 0, profile: 35, valuation: 37 }
   },
   {
@@ -4173,7 +4173,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 0.28, payoutRatio: 15.6, marketCapB: 21 },
+    fundamentals: { dividendYield: 0.29, payoutRatio: 15.6, marketCapB: 21 },
     signals: { technical: 34, momentum: -1, sentiment: 62, news: 0, policy: 0, profile: 25, valuation: -13 }
   },
   {
@@ -4184,7 +4184,7 @@ window.STOCK_UNIVERSE = [
       sources: ["(auto-default: tidak ada laporan spesifik ditemukan)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.76, payoutRatio: 28.9, marketCapB: 20 },
+    fundamentals: { dividendYield: 1.79, payoutRatio: 28.9, marketCapB: 20 },
     signals: { technical: 69, momentum: -68, sentiment: 46, news: 0, policy: 0, profile: 25, valuation: 11 }
   },
   {
@@ -4218,7 +4218,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0, payoutRatio: 0, marketCapB: 10 },
-    signals: { technical: -51, momentum: -100, sentiment: 25, news: 0, policy: 0, profile: 0, valuation: 0 }
+    signals: { technical: -51, momentum: -100, sentiment: 30, news: 0, policy: 0, profile: 0, valuation: 0 }
   },
   {
     ticker: "CHTR", name: "Charter Communications, Inc.", sector: "Communication Services",
@@ -4250,7 +4250,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.76, payoutRatio: 45.2, marketCapB: 17 },
+    fundamentals: { dividendYield: 1.7, payoutRatio: 45.2, marketCapB: 17 },
     signals: { technical: -44, momentum: -55, sentiment: 70, news: 0, policy: 0, profile: 10, valuation: 0 }
   },
   {
@@ -4283,7 +4283,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 4.03, payoutRatio: 48.3, marketCapB: 10 },
+    fundamentals: { dividendYield: 4.1, payoutRatio: 48.3, marketCapB: 10 },
     signals: { technical: -45, momentum: -100, sentiment: 33, news: 0, policy: 0, profile: 10, valuation: 32 }
   },
   {
@@ -4305,7 +4305,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.15, payoutRatio: 178.6, marketCapB: 23 },
+    fundamentals: { dividendYield: 1.16, payoutRatio: 178.6, marketCapB: 23 },
     signals: { technical: 37, momentum: 51, sentiment: 41, news: 0, policy: 0, profile: -5, valuation: 43 }
   },
   {
@@ -4327,7 +4327,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.89, payoutRatio: 50.7, marketCapB: 18 },
+    fundamentals: { dividendYield: 2.93, payoutRatio: 50.7, marketCapB: 18 },
     signals: { technical: -37, momentum: -44, sentiment: 27, news: 0, policy: 0, profile: 25, valuation: 10 }
   },
   {
@@ -4338,7 +4338,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 0.79, payoutRatio: 20.1, marketCapB: 26 },
+    fundamentals: { dividendYield: 0.8, payoutRatio: 20.1, marketCapB: 26 },
     signals: { technical: 34, momentum: 88, sentiment: 3, news: 0, policy: 0, profile: 15, valuation: -3 }
   },
   {
@@ -4349,7 +4349,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.61, payoutRatio: 67.8, marketCapB: 20 },
+    fundamentals: { dividendYield: 2.67, payoutRatio: 67.8, marketCapB: 20 },
     signals: { technical: 45, momentum: -4, sentiment: 55, news: 0, policy: 0, profile: 25, valuation: 12 }
   },
   {
@@ -4371,7 +4371,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 3.05, payoutRatio: 58.8, marketCapB: 18 },
+    fundamentals: { dividendYield: 3.07, payoutRatio: 58.8, marketCapB: 18 },
     signals: { technical: 42, momentum: -18, sentiment: 43, news: 0, policy: 0, profile: 35, valuation: 3 }
   },
   {
@@ -4382,7 +4382,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Who Profits (partial)", "BDS Movement", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 3.87, payoutRatio: 45.8, marketCapB: 28 },
+    fundamentals: { dividendYield: 3.9, payoutRatio: 45.8, marketCapB: 28 },
     signals: { technical: 35, momentum: 100, sentiment: -28, news: 0, policy: 0, profile: 5, valuation: 32 }
   },
   {
@@ -4393,7 +4393,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.58, payoutRatio: 83.6, marketCapB: 20 },
+    fundamentals: { dividendYield: 1.6, payoutRatio: 83.6, marketCapB: 20 },
     signals: { technical: 38, momentum: 33, sentiment: 66, news: 0, policy: 0, profile: 10, valuation: 5 }
   },
   {
@@ -4404,8 +4404,8 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.65, payoutRatio: 35.1, marketCapB: 21 },
-    signals: { technical: 35, momentum: -45, sentiment: 29, news: 0, policy: 0, profile: 20, valuation: 31 }
+    fundamentals: { dividendYield: 1.71, payoutRatio: 35.1, marketCapB: 21 },
+    signals: { technical: 35, momentum: -45, sentiment: 29, news: 0, policy: 0, profile: 20, valuation: 30 }
   },
   {
     ticker: "CF", name: "CF Industries Holdings, Inc.", sector: "Basic Materials",
@@ -4437,7 +4437,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 8.08, payoutRatio: 59.4, marketCapB: 16 },
+    fundamentals: { dividendYield: 8.1, payoutRatio: 59.4, marketCapB: 16 },
     signals: { technical: -40, momentum: -43, sentiment: 0, news: 0, policy: 0, profile: -25, valuation: 30 }
   },
   {
@@ -4481,7 +4481,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.66, payoutRatio: 51.1, marketCapB: 18 },
+    fundamentals: { dividendYield: 2.73, payoutRatio: 51.1, marketCapB: 18 },
     signals: { technical: 37, momentum: 67, sentiment: 40, news: 0, policy: 0, profile: 0, valuation: 8 }
   },
   {
@@ -4492,7 +4492,7 @@ window.STOCK_UNIVERSE = [
       sources: ["(auto-default: tidak ada laporan spesifik ditemukan)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 3.86, payoutRatio: 147.4, marketCapB: 13 },
+    fundamentals: { dividendYield: 3.93, payoutRatio: 147.4, marketCapB: 13 },
     signals: { technical: -44, momentum: -51, sentiment: 32, news: 0, policy: 0, profile: 10, valuation: 37 }
   },
   {
@@ -4515,7 +4515,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0, payoutRatio: 0, marketCapB: 12 },
-    signals: { technical: -42, momentum: 22, sentiment: 31, news: 0, policy: 0, profile: -25, valuation: -73 }
+    signals: { technical: -42, momentum: 22, sentiment: 31, news: 0, policy: 0, profile: -25, valuation: -36 }
   },
   {
     ticker: "VTRS", name: "Viatris Inc.", sector: "Healthcare",
@@ -4525,7 +4525,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.51, payoutRatio: 960.0, marketCapB: 22 },
+    fundamentals: { dividendYield: 2.52, payoutRatio: 960.0, marketCapB: 22 },
     signals: { technical: 43, momentum: 56, sentiment: 50, news: 0, policy: 0, profile: -5, valuation: 39 }
   },
   {
@@ -4536,7 +4536,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 6.48, payoutRatio: 111.6, marketCapB: 19 },
+    fundamentals: { dividendYield: 6.58, payoutRatio: 111.6, marketCapB: 19 },
     signals: { technical: 44, momentum: -21, sentiment: 43, news: 0, policy: 0, profile: 10, valuation: 31 }
   },
   {
@@ -4547,7 +4547,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.43, payoutRatio: 29.4, marketCapB: 23 },
+    fundamentals: { dividendYield: 1.45, payoutRatio: 29.4, marketCapB: 23 },
     signals: { technical: 40, momentum: 100, sentiment: 60, news: 0, policy: 0, profile: 5, valuation: 14 }
   },
   {
@@ -4591,7 +4591,7 @@ window.STOCK_UNIVERSE = [
       sources: ["ETF classification (auto)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 3.76, payoutRatio: 191.8, marketCapB: 19 },
+    fundamentals: { dividendYield: 3.81, payoutRatio: 191.8, marketCapB: 19 },
     signals: { technical: -37, momentum: -17, sentiment: 21, news: 0, policy: 0, profile: 25, valuation: -69 }
   },
   {
@@ -4602,7 +4602,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 16.88, payoutRatio: 201.4, marketCapB: 13 },
+    fundamentals: { dividendYield: 17.54, payoutRatio: 201.4, marketCapB: 13 },
     signals: { technical: -35, momentum: -73, sentiment: 54, news: 0, policy: 0, profile: 10, valuation: 43 }
   },
   {
@@ -4613,7 +4613,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 3.57, payoutRatio: 1282.1, marketCapB: 57 },
+    fundamentals: { dividendYield: 3.62, payoutRatio: 1282.1, marketCapB: 57 },
     signals: { technical: 35, momentum: 100, sentiment: 50, news: 0, policy: 0, profile: 5, valuation: -100 }
   },
   {
@@ -4625,7 +4625,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0, payoutRatio: 0, marketCapB: 17 },
-    signals: { technical: -40, momentum: -6, sentiment: 3, news: 0, policy: 0, profile: 5, valuation: 48 }
+    signals: { technical: -40, momentum: -6, sentiment: 3, news: 0, policy: 0, profile: 5, valuation: 49 }
   },
   {
     ticker: "THC", name: "Tenet Healthcare Corporation", sector: "Healthcare",
@@ -4646,7 +4646,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 0.92, payoutRatio: 24.2, marketCapB: 20 },
+    fundamentals: { dividendYield: 0.93, payoutRatio: 24.2, marketCapB: 20 },
     signals: { technical: 42, momentum: 61, sentiment: 36, news: 0, policy: 0, profile: 5, valuation: 25 }
   },
   {
@@ -4668,7 +4668,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 4.42, payoutRatio: 67.0, marketCapB: 16 },
+    fundamentals: { dividendYield: 4.49, payoutRatio: 67.0, marketCapB: 16 },
     signals: { technical: 39, momentum: -28, sentiment: 18, news: 0, policy: 0, profile: 25, valuation: 34 }
   },
   {
@@ -4690,7 +4690,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 0.33, payoutRatio: 31.2, marketCapB: 17 },
+    fundamentals: { dividendYield: 0.34, payoutRatio: 31.2, marketCapB: 17 },
     signals: { technical: 41, momentum: -16, sentiment: 56, news: 0, policy: 0, profile: 5, valuation: -46 }
   },
   {
@@ -4713,7 +4713,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0, payoutRatio: 0, marketCapB: 5 },
-    signals: { technical: -53, momentum: -100, sentiment: 72, news: 0, policy: 0, profile: -25, valuation: -80 }
+    signals: { technical: -53, momentum: -100, sentiment: 72, news: 0, policy: 0, profile: -25, valuation: -24 }
   },
   {
     ticker: "GRAB", name: "Grab Holdings Limited", sector: "Technology",
@@ -4767,7 +4767,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.36, payoutRatio: 55.4, marketCapB: 18 },
+    fundamentals: { dividendYield: 2.38, payoutRatio: 55.4, marketCapB: 18 },
     signals: { technical: 37, momentum: 88, sentiment: 74, news: 0, policy: 0, profile: 0, valuation: 8 }
   },
   {
@@ -4778,7 +4778,7 @@ window.STOCK_UNIVERSE = [
       sources: ["(auto-default: tidak ada laporan spesifik ditemukan)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 3.6, payoutRatio: 1622.1, marketCapB: 16 },
+    fundamentals: { dividendYield: 3.65, payoutRatio: 1622.1, marketCapB: 16 },
     signals: { technical: 42, momentum: -19, sentiment: 34, news: 0, policy: 0, profile: 10, valuation: 17 }
   },
   {
@@ -4800,7 +4800,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.66, payoutRatio: 30.8, marketCapB: 14 },
+    fundamentals: { dividendYield: 1.7, payoutRatio: 30.8, marketCapB: 14 },
     signals: { technical: -41, momentum: 13, sentiment: 10, news: 0, policy: 0, profile: 25, valuation: 11 }
   },
   {
@@ -4811,7 +4811,7 @@ window.STOCK_UNIVERSE = [
       sources: ["AFSC Investigate (defense sector)", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.75, payoutRatio: 29.7, marketCapB: 13 },
+    fundamentals: { dividendYield: 1.76, payoutRatio: 29.7, marketCapB: 13 },
     signals: { technical: -43, momentum: 40, sentiment: 46, news: 0, policy: 0, profile: 15, valuation: 13 }
   },
   {
@@ -4833,7 +4833,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.43, payoutRatio: 84.2, marketCapB: 42 },
+    fundamentals: { dividendYield: 1.45, payoutRatio: 84.2, marketCapB: 42 },
     signals: { technical: 42, momentum: 60, sentiment: 75, news: 0, policy: 0, profile: 25, valuation: -90 }
   },
   {
@@ -4844,8 +4844,8 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.35, payoutRatio: 29.8, marketCapB: 17 },
-    signals: { technical: 37, momentum: 70, sentiment: 52, news: 0, policy: 0, profile: 35, valuation: 29 }
+    fundamentals: { dividendYield: 2.33, payoutRatio: 29.8, marketCapB: 17 },
+    signals: { technical: 37, momentum: 70, sentiment: 52, news: 0, policy: 0, profile: 35, valuation: 28 }
   },
   {
     ticker: "ARCC", name: "Ares Capital Corporation", sector: "Financial Services",
@@ -4855,7 +4855,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 10.69, payoutRatio: 157.4, marketCapB: 13 },
+    fundamentals: { dividendYield: 10.68, payoutRatio: 157.4, marketCapB: 13 },
     signals: { technical: -39, momentum: 1, sentiment: 77, news: 0, policy: 0, profile: 25, valuation: 32 }
   },
   {
@@ -4888,7 +4888,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.69, payoutRatio: 41.7, marketCapB: 15 },
+    fundamentals: { dividendYield: 2.65, payoutRatio: 41.7, marketCapB: 15 },
     signals: { technical: 42, momentum: 100, sentiment: 72, news: 0, policy: 0, profile: 10, valuation: 14 }
   },
   {
@@ -4910,7 +4910,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 3.79, payoutRatio: 27.5, marketCapB: 11 },
+    fundamentals: { dividendYield: 3.8, payoutRatio: 27.5, marketCapB: 11 },
     signals: { technical: -39, momentum: -55, sentiment: 60, news: 0, policy: 0, profile: 25, valuation: 41 }
   },
   {
@@ -4943,7 +4943,7 @@ window.STOCK_UNIVERSE = [
       sources: ["(auto-default: tidak ada laporan spesifik ditemukan)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.5, payoutRatio: 53.2, marketCapB: 13 },
+    fundamentals: { dividendYield: 2.52, payoutRatio: 53.2, marketCapB: 13 },
     signals: { technical: 41, momentum: 22, sentiment: 8, news: 0, policy: 0, profile: 25, valuation: 20 }
   },
   {
@@ -4966,7 +4966,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0, payoutRatio: 0, marketCapB: 10 },
-    signals: { technical: -40, momentum: -68, sentiment: 38, news: 0, policy: 0, profile: 15, valuation: 25 }
+    signals: { technical: -40, momentum: -68, sentiment: 44, news: 0, policy: 0, profile: 15, valuation: 25 }
   },
   {
     ticker: "NYT", name: "The New York Times Company", sector: "Communication Services",
@@ -4976,8 +4976,8 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.17, payoutRatio: 32.8, marketCapB: 13 },
-    signals: { technical: -41, momentum: 34, sentiment: 55, news: 0, policy: 0, profile: 25, valuation: -13 }
+    fundamentals: { dividendYield: 1.18, payoutRatio: 32.8, marketCapB: 13 },
+    signals: { technical: -41, momentum: 34, sentiment: 55, news: 0, policy: 0, profile: 25, valuation: -14 }
   },
   {
     ticker: "FIVE", name: "Five Below, Inc.", sector: "Consumer Cyclical",
@@ -4998,7 +4998,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 4.08, payoutRatio: 54.6, marketCapB: 19 },
+    fundamentals: { dividendYield: 4.11, payoutRatio: 54.6, marketCapB: 19 },
     signals: { technical: 36, momentum: 77, sentiment: 9, news: 0, policy: 0, profile: 10, valuation: 22 }
   },
   {
@@ -5009,7 +5009,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 18.0, payoutRatio: 7200.0, marketCapB: 10 },
+    fundamentals: { dividendYield: 18.25, payoutRatio: 7200.0, marketCapB: 10 },
     signals: { technical: -36, momentum: -85, sentiment: 18, news: 0, policy: 0, profile: 10, valuation: 43 }
   },
   {
@@ -5031,8 +5031,8 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 5.63, payoutRatio: 61.5, marketCapB: 12 },
-    signals: { technical: -45, momentum: 3, sentiment: 25, news: 0, policy: 0, profile: 15, valuation: -27 }
+    fundamentals: { dividendYield: 5.67, payoutRatio: 61.5, marketCapB: 12 },
+    signals: { technical: -45, momentum: 3, sentiment: 25, news: 0, policy: 0, profile: 15, valuation: -21 }
   },
   {
     ticker: "HUBS", name: "HubSpot, Inc.", sector: "Technology",
@@ -5064,7 +5064,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 3.38, payoutRatio: 59.7, marketCapB: 14 },
+    fundamentals: { dividendYield: 3.47, payoutRatio: 59.7, marketCapB: 14 },
     signals: { technical: 37, momentum: 27, sentiment: 14, news: 0, policy: 0, profile: 15, valuation: 15 }
   },
   {
@@ -5119,8 +5119,8 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 6.36, payoutRatio: 127.2, marketCapB: 10 },
-    signals: { technical: -46, momentum: -65, sentiment: 0, news: 0, policy: 0, profile: 10, valuation: 20 }
+    fundamentals: { dividendYield: 6.33, payoutRatio: 127.2, marketCapB: 10 },
+    signals: { technical: -46, momentum: -65, sentiment: 0, news: 0, policy: 0, profile: 10, valuation: 24 }
   },
   {
     ticker: "ALLE", name: "Allegion plc", sector: "Industrials",
@@ -5130,7 +5130,7 @@ window.STOCK_UNIVERSE = [
       sources: ["(auto-default: tidak ada laporan spesifik ditemukan)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.21, payoutRatio: 26.9, marketCapB: 15 },
+    fundamentals: { dividendYield: 1.22, payoutRatio: 26.9, marketCapB: 15 },
     signals: { technical: 39, momentum: 100, sentiment: 46, news: 0, policy: 0, profile: 25, valuation: 6 }
   },
   {
@@ -5152,7 +5152,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 3.97, payoutRatio: 105.7, marketCapB: 13 },
+    fundamentals: { dividendYield: 4.02, payoutRatio: 105.7, marketCapB: 13 },
     signals: { technical: 42, momentum: 2, sentiment: 50, news: 0, policy: 0, profile: 35, valuation: -71 }
   },
   {
@@ -5164,7 +5164,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0, payoutRatio: 0, marketCapB: 12 },
-    signals: { technical: 39, momentum: 93, sentiment: 28, news: 0, policy: 0, profile: 15, valuation: 32 }
+    signals: { technical: 39, momentum: 93, sentiment: 28, news: 0, policy: 0, profile: 15, valuation: 31 }
   },
   {
     ticker: "IVZ", name: "Invesco Ltd.", sector: "Financial Services",
@@ -5174,7 +5174,7 @@ window.STOCK_UNIVERSE = [
       sources: ["ETF classification (auto)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 3.1, payoutRatio: 56.5, marketCapB: 12 },
+    fundamentals: { dividendYield: 3.16, payoutRatio: 56.5, marketCapB: 12 },
     signals: { technical: -41, momentum: 4, sentiment: 38, news: 0, policy: 0, profile: -15, valuation: 34 }
   },
   {
@@ -5185,7 +5185,7 @@ window.STOCK_UNIVERSE = [
       sources: ["(auto-default: tidak ada laporan spesifik ditemukan)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 0.72, payoutRatio: 13.5, marketCapB: 8 },
+    fundamentals: { dividendYield: 0.73, payoutRatio: 13.5, marketCapB: 8 },
     signals: { technical: -35, momentum: -79, sentiment: 92, news: 0, policy: 0, profile: 15, valuation: 13 }
   },
   {
@@ -5230,7 +5230,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0, payoutRatio: 0, marketCapB: 14 },
-    signals: { technical: 48, momentum: 16, sentiment: 44, news: 0, policy: 0, profile: 25, valuation: 1 }
+    signals: { technical: 48, momentum: 16, sentiment: 44, news: 0, policy: 0, profile: 25, valuation: 0 }
   },
   {
     ticker: "DPZ", name: "Domino's Pizza, Inc.", sector: "Consumer Cyclical",
@@ -5240,7 +5240,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.1, payoutRatio: 42.5, marketCapB: 12 },
+    fundamentals: { dividendYield: 2.11, payoutRatio: 42.5, marketCapB: 12 },
     signals: { technical: 35, momentum: 90, sentiment: 38, news: 0, policy: 0, profile: 25, valuation: 4 }
   },
   {
@@ -5251,7 +5251,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.25, payoutRatio: 28.2, marketCapB: 8 },
+    fundamentals: { dividendYield: 1.27, payoutRatio: 28.2, marketCapB: 8 },
     signals: { technical: -38, momentum: -48, sentiment: 86, news: 0, policy: 0, profile: 15, valuation: 1 }
   },
   {
@@ -5262,7 +5262,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.62, payoutRatio: 28.7, marketCapB: 12 },
+    fundamentals: { dividendYield: 2.63, payoutRatio: 28.7, marketCapB: 12 },
     signals: { technical: 40, momentum: 24, sentiment: 28, news: 0, policy: 0, profile: 25, valuation: 23 }
   },
   {
@@ -5273,7 +5273,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.71, payoutRatio: 32.8, marketCapB: 10 },
+    fundamentals: { dividendYield: 1.72, payoutRatio: 32.8, marketCapB: 10 },
     signals: { technical: 38, momentum: 56, sentiment: 77, news: 0, policy: 0, profile: 10, valuation: 26 }
   },
   {
@@ -5328,7 +5328,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 4.87, payoutRatio: 89.4, marketCapB: 12 },
+    fundamentals: { dividendYield: 4.92, payoutRatio: 89.4, marketCapB: 12 },
     signals: { technical: 42, momentum: 26, sentiment: 5, news: 0, policy: 0, profile: 0, valuation: 10 }
   },
   {
@@ -5373,7 +5373,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0, payoutRatio: 0, marketCapB: 6 },
-    signals: { technical: -43, momentum: -53, sentiment: 7, news: 0, policy: 0, profile: -25, valuation: 24 }
+    signals: { technical: -43, momentum: -53, sentiment: 7, news: 0, policy: 0, profile: -25, valuation: 25 }
   },
   {
     ticker: "SJM", name: "The J. M. Smucker Company", sector: "Consumer Defensive",
@@ -5406,7 +5406,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0, payoutRatio: 0, marketCapB: 10 },
-    signals: { technical: -36, momentum: -93, sentiment: 25, news: 0, policy: 0, profile: -10, valuation: 31 }
+    signals: { technical: -36, momentum: -93, sentiment: 31, news: 0, policy: 0, profile: -10, valuation: 31 }
   },
   {
     ticker: "GTLS", name: "Chart Industries, Inc.", sector: "Industrials",
@@ -5427,7 +5427,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 5.66, payoutRatio: 15.3, marketCapB: 9 },
+    fundamentals: { dividendYield: 5.55, payoutRatio: 15.3, marketCapB: 9 },
     signals: { technical: -36, momentum: -33, sentiment: 34, news: 0, policy: 0, profile: 35, valuation: 48 }
   },
   {
@@ -5493,7 +5493,7 @@ window.STOCK_UNIVERSE = [
       sources: ["AFSC Investigate", "Federal contracts database", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.12, payoutRatio: 36.0, marketCapB: 13 },
+    fundamentals: { dividendYield: 2.15, payoutRatio: 36.0, marketCapB: 13 },
     signals: { technical: 46, momentum: 100, sentiment: 22, news: 0, policy: 0, profile: 0, valuation: 11 }
   },
   {
@@ -5526,7 +5526,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 3.25, payoutRatio: 42.2, marketCapB: 11 },
+    fundamentals: { dividendYield: 3.26, payoutRatio: 42.2, marketCapB: 11 },
     signals: { technical: 34, momentum: 37, sentiment: 25, news: 0, policy: 0, profile: 25, valuation: 28 }
   },
   {
@@ -5537,7 +5537,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 4.96, payoutRatio: 139.5, marketCapB: 10 },
+    fundamentals: { dividendYield: 5.02, payoutRatio: 139.5, marketCapB: 10 },
     signals: { technical: 41, momentum: 35, sentiment: 31, news: 0, policy: 0, profile: 35, valuation: -18 }
   },
   {
@@ -5548,7 +5548,7 @@ window.STOCK_UNIVERSE = [
       sources: ["(auto-default: tidak ada laporan spesifik ditemukan)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 3.77, payoutRatio: 19.3, marketCapB: 6 },
+    fundamentals: { dividendYield: 3.79, payoutRatio: 19.3, marketCapB: 6 },
     signals: { technical: -45, momentum: -3, sentiment: 29, news: 0, policy: 0, profile: 15, valuation: 37 }
   },
   {
@@ -5559,7 +5559,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.88, payoutRatio: 27.0, marketCapB: 10 },
+    fundamentals: { dividendYield: 1.91, payoutRatio: 27.0, marketCapB: 10 },
     signals: { technical: 42, momentum: 49, sentiment: 35, news: 0, policy: 0, profile: 35, valuation: 28 }
   },
   {
@@ -5603,7 +5603,7 @@ window.STOCK_UNIVERSE = [
       sources: ["(auto-default: tidak ada laporan spesifik ditemukan)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.24, payoutRatio: 30.3, marketCapB: 7 },
+    fundamentals: { dividendYield: 1.25, payoutRatio: 30.3, marketCapB: 7 },
     signals: { technical: -40, momentum: -51, sentiment: 31, news: 0, policy: 0, profile: 10, valuation: 19 }
   },
   {
@@ -5669,7 +5669,7 @@ window.STOCK_UNIVERSE = [
       sources: ["(auto-default: tidak ada laporan spesifik ditemukan)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.97, payoutRatio: 38.2, marketCapB: 8 },
+    fundamentals: { dividendYield: 2.98, payoutRatio: 38.2, marketCapB: 8 },
     signals: { technical: 36, momentum: -31, sentiment: 68, news: 0, policy: 0, profile: 15, valuation: 21 }
   },
   {
@@ -5680,7 +5680,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 10.68, payoutRatio: 26.8, marketCapB: 6 },
+    fundamentals: { dividendYield: 10.25, payoutRatio: 26.8, marketCapB: 6 },
     signals: { technical: -45, momentum: -27, sentiment: 50, news: 0, policy: 0, profile: 5, valuation: 50 }
   },
   {
@@ -5691,7 +5691,7 @@ window.STOCK_UNIVERSE = [
       sources: ["(auto-default: tidak ada laporan spesifik ditemukan)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.5, payoutRatio: 40.2, marketCapB: 8 },
+    fundamentals: { dividendYield: 2.54, payoutRatio: 40.2, marketCapB: 8 },
     signals: { technical: 43, momentum: -1, sentiment: 7, news: 0, policy: 0, profile: 25, valuation: 12 }
   },
   {
@@ -5713,7 +5713,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 6.4, payoutRatio: 364.7, marketCapB: 5 },
+    fundamentals: { dividendYield: 6.35, payoutRatio: 364.7, marketCapB: 5 },
     signals: { technical: -42, momentum: -69, sentiment: 5, news: 0, policy: 0, profile: -30, valuation: 40 }
   },
   {
@@ -5735,7 +5735,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 4.84, payoutRatio: 606.1, marketCapB: 7 },
+    fundamentals: { dividendYield: 4.79, payoutRatio: 606.1, marketCapB: 7 },
     signals: { technical: -38, momentum: 50, sentiment: 29, news: 0, policy: 0, profile: 10, valuation: -6 }
   },
   {
@@ -5758,7 +5758,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0, payoutRatio: 0, marketCapB: 8 },
-    signals: { technical: -39, momentum: -97, sentiment: 42, news: 0, policy: 0, profile: -25, valuation: 31 }
+    signals: { technical: -39, momentum: -97, sentiment: 42, news: 0, policy: 0, profile: -25, valuation: 27 }
   },
   {
     ticker: "NUVL", name: "Nuvalent, Inc.", sector: "Healthcare",
@@ -5791,7 +5791,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0, payoutRatio: 0, marketCapB: 10 },
-    signals: { technical: -42, momentum: -2, sentiment: 30, news: 0, policy: 0, profile: 5, valuation: 6 }
+    signals: { technical: -42, momentum: -2, sentiment: 30, news: 0, policy: 0, profile: 5, valuation: 11 }
   },
   {
     ticker: "VFC", name: "V.F. Corporation", sector: "Consumer Cyclical",
@@ -5801,7 +5801,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.08, payoutRatio: 39.1, marketCapB: 7 },
+    fundamentals: { dividendYield: 2.1, payoutRatio: 39.1, marketCapB: 7 },
     signals: { technical: 34, momentum: 24, sentiment: 29, news: 0, policy: 0, profile: -5, valuation: 23 }
   },
   {
@@ -5845,7 +5845,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 7.22, payoutRatio: 689.5, marketCapB: 7 },
+    fundamentals: { dividendYield: 7.59, payoutRatio: 689.5, marketCapB: 7 },
     signals: { technical: -37, momentum: -67, sentiment: -22, news: 0, policy: 0, profile: -25, valuation: 0 }
   },
   {
@@ -5867,8 +5867,8 @@ window.STOCK_UNIVERSE = [
       sources: ["Company HQ: Tel Aviv, Israel", "Who Profits", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 4.16, payoutRatio: 82.4, marketCapB: 6 },
-    signals: { technical: -38, momentum: -24, sentiment: 0, news: 0, policy: 0, profile: 10, valuation: 30 }
+    fundamentals: { dividendYield: 4.17, payoutRatio: 82.4, marketCapB: 0 },
+    signals: { technical: -38, momentum: -24, sentiment: 0, news: 0, policy: 0, profile: -10, valuation: 30 }
   },
   {
     ticker: "RIOT", name: "Riot Platforms, Inc.", sector: "Financial Services",
@@ -5911,7 +5911,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 5.26, payoutRatio: 79.6, marketCapB: 6 },
+    fundamentals: { dividendYield: 5.2, payoutRatio: 79.6, marketCapB: 6 },
     signals: { technical: -45, momentum: 3, sentiment: -21, news: 0, policy: 0, profile: -15, valuation: 32 }
   },
   {
@@ -5955,7 +5955,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 0.59, payoutRatio: 14.3, marketCapB: 11 },
+    fundamentals: { dividendYield: 0.6, payoutRatio: 14.3, marketCapB: 11 },
     signals: { technical: 38, momentum: 100, sentiment: 19, news: 0, policy: 0, profile: 25, valuation: 10 }
   },
   {
@@ -5977,7 +5977,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 4.84, payoutRatio: 147.9, marketCapB: 6 },
+    fundamentals: { dividendYield: 4.8, payoutRatio: 147.9, marketCapB: 6 },
     signals: { technical: 33, momentum: -14, sentiment: -15, news: 0, policy: 0, profile: 10, valuation: 25 }
   },
   {
@@ -6010,7 +6010,7 @@ window.STOCK_UNIVERSE = [
       sources: ["(auto-default: tidak ada laporan spesifik ditemukan)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 3.04, payoutRatio: 82.5, marketCapB: 7 },
+    fundamentals: { dividendYield: 3.1, payoutRatio: 82.5, marketCapB: 7 },
     signals: { technical: 43, momentum: 33, sentiment: 31, news: 0, policy: 0, profile: -5, valuation: 18 }
   },
   {
@@ -6021,7 +6021,7 @@ window.STOCK_UNIVERSE = [
       sources: ["(auto-default: tidak ada laporan spesifik ditemukan)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.32, payoutRatio: 18.8, marketCapB: 6 },
+    fundamentals: { dividendYield: 2.31, payoutRatio: 18.8, marketCapB: 6 },
     signals: { technical: -35, momentum: -18, sentiment: -15, news: 0, policy: 0, profile: 35, valuation: 35 }
   },
   {
@@ -6098,7 +6098,7 @@ window.STOCK_UNIVERSE = [
       sources: ["(auto-default: tidak ada laporan spesifik ditemukan)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 5.1, payoutRatio: 41.9, marketCapB: 5 },
+    fundamentals: { dividendYield: 5.13, payoutRatio: 41.9, marketCapB: 5 },
     signals: { technical: 37, momentum: 1, sentiment: 9, news: 0, policy: 0, profile: 25, valuation: 44 }
   },
   {
@@ -6131,7 +6131,7 @@ window.STOCK_UNIVERSE = [
       sources: ["(auto-default: tidak ada laporan spesifik ditemukan)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.03, payoutRatio: 33.8, marketCapB: 8 },
+    fundamentals: { dividendYield: 1.09, payoutRatio: 33.8, marketCapB: 8 },
     signals: { technical: 37, momentum: 2, sentiment: 34, news: 0, policy: 0, profile: 25, valuation: 0 }
   },
   {
@@ -6143,7 +6143,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0, payoutRatio: 0, marketCapB: 6 },
-    signals: { technical: 32, momentum: 14, sentiment: 19, news: 0, policy: 0, profile: 25, valuation: 37 }
+    signals: { technical: 32, momentum: 14, sentiment: 19, news: 0, policy: 0, profile: 25, valuation: 36 }
   },
   {
     ticker: "DLB", name: "Dolby Laboratories, Inc.", sector: "Industrials",
@@ -6153,7 +6153,7 @@ window.STOCK_UNIVERSE = [
       sources: ["(auto-default: tidak ada laporan spesifik ditemukan)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 3.23, payoutRatio: 53.3, marketCapB: 4 },
+    fundamentals: { dividendYield: 3.28, payoutRatio: 53.3, marketCapB: 4 },
     signals: { technical: -14, momentum: -4, sentiment: 62, news: 0, policy: 0, profile: 25, valuation: 28 }
   },
   {
@@ -6165,7 +6165,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0, payoutRatio: 0, marketCapB: 8 },
-    signals: { technical: 50, momentum: 59, sentiment: 19, news: 0, policy: 0, profile: -15, valuation: 14 }
+    signals: { technical: 50, momentum: 59, sentiment: 19, news: 0, policy: 0, profile: -15, valuation: 12 }
   },
   {
     ticker: "TGTX", name: "TG Therapeutics, Inc.", sector: "Healthcare",
@@ -6241,7 +6241,7 @@ window.STOCK_UNIVERSE = [
       sources: ["(auto-default: tidak ada laporan spesifik ditemukan)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 4.41, payoutRatio: 27.4, marketCapB: 4 },
+    fundamentals: { dividendYield: 4.47, payoutRatio: 27.4, marketCapB: 4 },
     signals: { technical: -43, momentum: -79, sentiment: 8, news: 0, policy: 0, profile: 10, valuation: 38 }
   },
   {
@@ -6252,7 +6252,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.52, payoutRatio: 53.8, marketCapB: 4 },
+    fundamentals: { dividendYield: 2.55, payoutRatio: 53.8, marketCapB: 4 },
     signals: { technical: -40, momentum: -30, sentiment: 50, news: 0, policy: 0, profile: 10, valuation: 21 }
   },
   {
@@ -6274,7 +6274,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 7.43, payoutRatio: 89.1, marketCapB: 6 },
+    fundamentals: { dividendYield: 7.38, payoutRatio: 89.1, marketCapB: 6 },
     signals: { technical: 32, momentum: 61, sentiment: 22, news: 0, policy: 0, profile: 25, valuation: 12 }
   },
   {
@@ -6406,7 +6406,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 4.15, payoutRatio: 73.1, marketCapB: 3 },
+    fundamentals: { dividendYield: 4.06, payoutRatio: 73.1, marketCapB: 3 },
     signals: { technical: -41, momentum: -61, sentiment: 69, news: 0, policy: 0, profile: 10, valuation: 40 }
   },
   {
@@ -6429,7 +6429,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0, payoutRatio: 0, marketCapB: 2 },
-    signals: { technical: -42, momentum: -77, sentiment: 86, news: 0, policy: 0, profile: -25, valuation: -100 }
+    signals: { technical: -42, momentum: -77, sentiment: 90, news: 0, policy: 0, profile: -25, valuation: 0 }
   },
   {
     ticker: "TDW", name: "Tidewater Inc.", sector: "Energy",
@@ -6494,7 +6494,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 6.23, payoutRatio: 102.7, marketCapB: 4 },
+    fundamentals: { dividendYield: 6.36, payoutRatio: 102.7, marketCapB: 4 },
     signals: { technical: 43, momentum: 7, sentiment: 25, news: 0, policy: 0, profile: 35, valuation: 0 }
   },
   {
@@ -6571,7 +6571,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 6.06, payoutRatio: 22.1, marketCapB: 3 },
+    fundamentals: { dividendYield: 6.18, payoutRatio: 22.1, marketCapB: 3 },
     signals: { technical: -20, momentum: -100, sentiment: 14, news: 0, policy: 0, profile: 25, valuation: 45 }
   },
   {
@@ -6659,7 +6659,7 @@ window.STOCK_UNIVERSE = [
       sources: ["(auto-default: tidak ada laporan spesifik ditemukan)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.11, payoutRatio: 37.9, marketCapB: 5 },
+    fundamentals: { dividendYield: 1.12, payoutRatio: 37.9, marketCapB: 5 },
     signals: { technical: 37, momentum: 27, sentiment: 41, news: 0, policy: 0, profile: 25, valuation: -34 }
   },
   {
@@ -6670,7 +6670,7 @@ window.STOCK_UNIVERSE = [
       sources: ["(auto-default: tidak ada laporan spesifik ditemukan)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.78, payoutRatio: 49.3, marketCapB: 2 },
+    fundamentals: { dividendYield: 2.79, payoutRatio: 49.3, marketCapB: 2 },
     signals: { technical: -43, momentum: -100, sentiment: -3, news: 0, policy: 0, profile: -5, valuation: 28 }
   },
   {
@@ -6714,7 +6714,7 @@ window.STOCK_UNIVERSE = [
       sources: ["(auto-default: tidak ada laporan spesifik ditemukan)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.87, payoutRatio: 56.4, marketCapB: 4 },
+    fundamentals: { dividendYield: 2.89, payoutRatio: 56.4, marketCapB: 4 },
     signals: { technical: 40, momentum: 14, sentiment: 62, news: 0, policy: 0, profile: 15, valuation: 27 }
   },
   {
@@ -6747,7 +6747,7 @@ window.STOCK_UNIVERSE = [
       sources: ["(auto-default: tidak ada laporan spesifik ditemukan)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 12.79, payoutRatio: 61.3, marketCapB: 4 },
+    fundamentals: { dividendYield: 12.8, payoutRatio: 61.3, marketCapB: 4 },
     signals: { technical: 41, momentum: 100, sentiment: 75, news: 0, policy: 0, profile: 25, valuation: 44 }
   },
   {
@@ -6791,8 +6791,8 @@ window.STOCK_UNIVERSE = [
       sources: ["(auto-default: tidak ada laporan spesifik ditemukan)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 9.5, payoutRatio: 17.0, marketCapB: 4 },
-    signals: { technical: 10, momentum: 100, sentiment: 12, news: 0, policy: 0, profile: 15, valuation: 48 }
+    fundamentals: { dividendYield: 9.35, payoutRatio: 17.0, marketCapB: 4 },
+    signals: { technical: 10, momentum: 100, sentiment: 12, news: 0, policy: 0, profile: 15, valuation: 44 }
   },
   {
     ticker: "BB", name: "BlackBerry Limited", sector: "Technology",
@@ -6858,7 +6858,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0, payoutRatio: 0, marketCapB: 2 },
-    signals: { technical: -33, momentum: -100, sentiment: 50, news: 0, policy: 0, profile: -20, valuation: 17 }
+    signals: { technical: -33, momentum: -100, sentiment: 50, news: 0, policy: 0, profile: -20, valuation: 16 }
   },
   {
     ticker: "AWR", name: "American States Water Company", sector: "Utilities",
@@ -6868,7 +6868,7 @@ window.STOCK_UNIVERSE = [
       sources: ["(auto-default: tidak ada laporan spesifik ditemukan)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.43, payoutRatio: 56.4, marketCapB: 3 },
+    fundamentals: { dividendYield: 2.44, payoutRatio: 56.4, marketCapB: 3 },
     signals: { technical: 46, momentum: 24, sentiment: 17, news: 0, policy: 0, profile: 35, valuation: -8 }
   },
   {
@@ -6945,7 +6945,7 @@ window.STOCK_UNIVERSE = [
       sources: ["(auto-default: tidak ada laporan spesifik ditemukan)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.94, payoutRatio: 65.8, marketCapB: 3 },
+    fundamentals: { dividendYield: 1.96, payoutRatio: 65.8, marketCapB: 3 },
     signals: { technical: 43, momentum: -25, sentiment: 75, news: 0, policy: 0, profile: 25, valuation: -32 }
   },
   {
@@ -6967,7 +6967,7 @@ window.STOCK_UNIVERSE = [
       sources: ["(auto-default: tidak ada laporan spesifik ditemukan)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 13.58, payoutRatio: 36.9, marketCapB: 2 },
+    fundamentals: { dividendYield: 13.49, payoutRatio: 36.9, marketCapB: 2 },
     signals: { technical: -45, momentum: -33, sentiment: 22, news: 0, policy: 0, profile: 15, valuation: 47 }
   },
   {
@@ -6978,8 +6978,8 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.53, payoutRatio: 40.4, marketCapB: 3 },
-    signals: { technical: 33, momentum: 62, sentiment: 38, news: 0, policy: 0, profile: -15, valuation: 19 }
+    fundamentals: { dividendYield: 2.57, payoutRatio: 40.4, marketCapB: 3 },
+    signals: { technical: 33, momentum: 62, sentiment: 38, news: 0, policy: 0, profile: -15, valuation: 20 }
   },
   {
     ticker: "SLNO", name: "Soleno Therapeutics, Inc.", sector: "Healthcare",
@@ -7011,7 +7011,7 @@ window.STOCK_UNIVERSE = [
       sources: ["(auto-default: tidak ada laporan spesifik ditemukan)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 5.95, payoutRatio: 100.9, marketCapB: 2 },
+    fundamentals: { dividendYield: 5.88, payoutRatio: 100.9, marketCapB: 2 },
     signals: { technical: -43, momentum: -32, sentiment: 84, news: 0, policy: 0, profile: 25, valuation: 26 }
   },
   {
@@ -7165,7 +7165,7 @@ window.STOCK_UNIVERSE = [
       sources: ["(auto-default: tidak ada laporan spesifik ditemukan)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 3.26, payoutRatio: 67.7, marketCapB: 3 },
+    fundamentals: { dividendYield: 3.27, payoutRatio: 67.7, marketCapB: 3 },
     signals: { technical: -36, momentum: -27, sentiment: 69, news: 0, policy: 0, profile: 25, valuation: 1 }
   },
   {
@@ -7242,7 +7242,7 @@ window.STOCK_UNIVERSE = [
       sources: ["(auto-default: tidak ada laporan spesifik ditemukan)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 24.85, payoutRatio: 5760.0, marketCapB: 2 },
+    fundamentals: { dividendYield: 24.87, payoutRatio: 5760.0, marketCapB: 2 },
     signals: { technical: -37, momentum: -96, sentiment: 34, news: 0, policy: 0, profile: -35, valuation: 47 }
   },
   {
@@ -7264,7 +7264,7 @@ window.STOCK_UNIVERSE = [
       sources: ["(auto-default: tidak ada laporan spesifik ditemukan)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.59, payoutRatio: 11.2, marketCapB: 3 },
+    fundamentals: { dividendYield: 2.6, payoutRatio: 11.2, marketCapB: 3 },
     signals: { technical: 38, momentum: 86, sentiment: 100, news: 0, policy: 0, profile: 35, valuation: 41 }
   },
   {
@@ -7319,7 +7319,7 @@ window.STOCK_UNIVERSE = [
       sources: ["(auto-default: tidak ada laporan spesifik ditemukan)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.84, payoutRatio: 51.5, marketCapB: 1 },
+    fundamentals: { dividendYield: 2.77, payoutRatio: 51.5, marketCapB: 1 },
     signals: { technical: -41, momentum: -13, sentiment: 45, news: 0, policy: 0, profile: -10, valuation: 30 }
   },
   {
@@ -7330,7 +7330,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 12.25, payoutRatio: 127.1, marketCapB: 1 },
+    fundamentals: { dividendYield: 11.89, payoutRatio: 127.1, marketCapB: 1 },
     signals: { technical: -35, momentum: -95, sentiment: 22, news: 0, policy: 0, profile: -15, valuation: 45 }
   },
   {
@@ -7385,7 +7385,7 @@ window.STOCK_UNIVERSE = [
       sources: ["(auto-default: tidak ada laporan spesifik ditemukan)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 5.16, payoutRatio: 23.1, marketCapB: 2 },
+    fundamentals: { dividendYield: 5.26, payoutRatio: 23.1, marketCapB: 2 },
     signals: { technical: 45, momentum: 51, sentiment: 25, news: 0, policy: 0, profile: 35, valuation: -25 }
   },
   {
@@ -7561,7 +7561,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 17.26, payoutRatio: 171.2, marketCapB: 1 },
+    fundamentals: { dividendYield: 18.64, payoutRatio: 171.2, marketCapB: 1 },
     signals: { technical: -14, momentum: -100, sentiment: 43, news: 0, policy: 0, profile: 5, valuation: 32 }
   },
   {
@@ -7605,7 +7605,7 @@ window.STOCK_UNIVERSE = [
       sources: ["(auto-default: tidak ada laporan spesifik ditemukan)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 36.21, payoutRatio: 866.7, marketCapB: 1 },
+    fundamentals: { dividendYield: 35.9, payoutRatio: 866.7, marketCapB: 1 },
     signals: { technical: -38, momentum: -100, sentiment: -100, news: 0, policy: 0, profile: -15, valuation: 48 }
   },
   {
@@ -7671,7 +7671,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 2.83, payoutRatio: 96.1, marketCapB: 2 },
+    fundamentals: { dividendYield: 2.75, payoutRatio: 96.1, marketCapB: 2 },
     signals: { technical: 8, momentum: 100, sentiment: 5, news: 0, policy: 0, profile: -25, valuation: -1 }
   },
   {
@@ -7683,7 +7683,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0, payoutRatio: 0, marketCapB: 0 },
-    signals: { technical: -41, momentum: -100, sentiment: 30, news: 0, policy: 0, profile: -45, valuation: 0 }
+    signals: { technical: -41, momentum: -100, sentiment: 30, news: 0, policy: 0, profile: -45, valuation: -75 }
   },
   {
     ticker: "TDOC", name: "Teladoc Health, Inc.", sector: "Healthcare",
@@ -7726,7 +7726,7 @@ window.STOCK_UNIVERSE = [
       sources: ["(auto-default: tidak ada laporan spesifik ditemukan)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 24.0, payoutRatio: 546.7, marketCapB: 1 },
+    fundamentals: { dividendYield: 23.12, payoutRatio: 546.7, marketCapB: 1 },
     signals: { technical: -39, momentum: -100, sentiment: 100, news: 0, policy: 0, profile: -45, valuation: 55 }
   },
   {
@@ -7814,7 +7814,7 @@ window.STOCK_UNIVERSE = [
       sources: ["Company filings", "(auto-klasifikasi, perlu verifikasi)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 3.53, payoutRatio: 240.0, marketCapB: 0 },
+    fundamentals: { dividendYield: 3.6, payoutRatio: 240.0, marketCapB: 0 },
     signals: { technical: -38, momentum: -100, sentiment: 75, news: 0, policy: 0, profile: -25, valuation: -100 }
   },
   {
@@ -8023,7 +8023,7 @@ window.STOCK_UNIVERSE = [
       sources: ["(auto-default: tidak ada laporan spesifik ditemukan)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 4.77, payoutRatio: 24.9, marketCapB: 0 },
+    fundamentals: { dividendYield: 4.92, payoutRatio: 24.9, marketCapB: 0 },
     signals: { technical: -49, momentum: -100, sentiment: 84, news: 0, policy: 0, profile: -5, valuation: 40 }
   },
   {
@@ -8067,7 +8067,7 @@ window.STOCK_UNIVERSE = [
       sources: ["(auto-default: tidak ada laporan spesifik ditemukan)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 1.79, payoutRatio: 28.3, marketCapB: 1 },
+    fundamentals: { dividendYield: 1.78, payoutRatio: 28.3, marketCapB: 1 },
     signals: { technical: 20, momentum: 100, sentiment: 25, news: 0, policy: 0, profile: 15, valuation: -3 }
   },
   {
@@ -8111,7 +8111,7 @@ window.STOCK_UNIVERSE = [
       sources: ["(auto-default: tidak ada laporan spesifik ditemukan)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 17.04, payoutRatio: 388.6, marketCapB: 0 },
+    fundamentals: { dividendYield: 16.96, payoutRatio: 388.6, marketCapB: 0 },
     signals: { technical: 39, momentum: 89, sentiment: 0, news: 0, policy: 0, profile: -45, valuation: 25 }
   },
   {
@@ -8244,7 +8244,7 @@ window.STOCK_UNIVERSE = [
       palestineSupport: "none"
     },
     fundamentals: { dividendYield: 0, payoutRatio: 0, marketCapB: 0 },
-    signals: { technical: -52, momentum: -100, sentiment: 0, news: 0, policy: 0, profile: -60, valuation: 0 }
+    signals: { technical: -53, momentum: -100, sentiment: 0, news: 0, policy: 0, profile: -60, valuation: 0 }
   },
   {
     ticker: "ARQQ", name: "Arqit Quantum Inc.", sector: "Technology",
@@ -8309,7 +8309,7 @@ window.STOCK_UNIVERSE = [
       sources: ["(auto-default: tidak ada laporan spesifik ditemukan)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 3.19, payoutRatio: 0, marketCapB: 0 },
+    fundamentals: { dividendYield: 3.27, payoutRatio: 0, marketCapB: 0 },
     signals: { technical: -30, momentum: -33, sentiment: 50, news: 0, policy: 0, profile: -35, valuation: 0 }
   },
   {
@@ -8562,7 +8562,7 @@ window.STOCK_UNIVERSE = [
       sources: ["ETF classification (auto)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 0.43, payoutRatio: 4.3, marketCapB: 22 },
+    fundamentals: { dividendYield: 0.44, payoutRatio: 4.3, marketCapB: 22 },
     signals: { technical: 41, momentum: -11, sentiment: 14, news: 0, policy: 0, profile: 35, valuation: 32 }
   },
   {
@@ -8584,7 +8584,7 @@ window.STOCK_UNIVERSE = [
       sources: ["ETF classification (auto)"],
       palestineSupport: "none"
     },
-    fundamentals: { dividendYield: 16.24, payoutRatio: 153.5, marketCapB: 0 },
+    fundamentals: { dividendYield: 16.62, payoutRatio: 153.5, marketCapB: 0 },
     signals: { technical: -4, momentum: -69, sentiment: 0, news: 0, policy: 0, profile: 5, valuation: 0 }
   },
   {
